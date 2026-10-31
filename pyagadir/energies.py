@@ -620,6 +620,12 @@ class EnergyCalculator(PrecomputeParams):
             # N1-N4 cell, which is already a positional value.
             if col == "Ncen" and c_dist <= 3 and AA in C_TERM_OFFSET:
                 energy[idx] += C_TERM_OFFSET[AA][c_dist - 1]
+            # A neutral Glu takes Gln's last-turn offset, weighted by its helix-state neutral fraction (Petukhov et al.
+            # did not walk the charged residues): the protonated carboxyl has Gln's shape and, like the amide, can bond
+            # to the backbone in the distorted C1-C3 geometry; Glu- keeps its interior cell (params/README.md).
+            if AA == "E" and col == "Ncen" and c_dist <= 3:
+                q_glu = abs(float(self.modified_seq_ionization_hel[idx]))
+                energy[idx] += (1.0 - q_glu) * C_TERM_OFFSET["Q"][c_dist - 1]
 
         # Munoz & Serrano 1995-III eq. (9): dG_Int = -t (dS_ref + dCp ln(t/t_ref)),
         # i.e. dG_ref * t/t_ref - t * dCp * ln(t/t_ref).  t_ref = 0 C (T_REF).
