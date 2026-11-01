@@ -1971,7 +1971,7 @@
     "source_pdf": "doc/1990_merutka_Effect-of-central-residue-replacements-on-the-helical-stability-of-a-monomeric-peptide.pdf",
     "source_table": "Fig. 2 (17 peptides digitised) and the text's printed C and R values. Figs. 3-5 not read.",
     "extractor": "reasoning/evidence/scripts/extract_n270_merutka1990c.py",
-    "transcription_method": "Scanned page 3 at 600 dpi; y ticks detected (residual < 1 px); markers by n115 markers() and assigned to their letter labels by eye (marker pixel positions in the extractor).",
+    "transcription_method": "Scanned page 3 at 600 dpi; y ticks detected (residual < 1 px); markers by n115 markers(), matched to the letters printed beside them (marker pixel positions in the extractor). N312: re-read independently on the native 300-dpi image (n312_merutka_reread.py), within 11-125 deg; marker classes match the legend.",
     "validation": "Digitised C 7,540 and R 23,300 vs the text's 7,700 and 23,100 (+-200, ~0.6 helix points). Order consistent with the corpus's Park 1993 dG for the same hosts (Ala most, Gly/Cys least helical).",
     "conditions_quote": "Fig. 2 legend: 'The ordinate is the measured mean residue ellipticity of each peptide except P at 222 nm and 0 C in 10 mM NaCl and 1 mM phosphate buffer, pH 7.0.' Methods: 'Solutions of peptides containing either cysteine or methionine included 0.5 mM dithiothreitol'.",
     "conversion_quote": "None printed for Fig. 2 (theta only); the laboratory's frame (corpus _STL_OWN: helix -35,600, coil +300 at 0 C, Park 1993 eq 1) is registered.",
@@ -1981,7 +1981,8 @@
     "n_printed_rows": 2,
     "n_digitised_rows": 17,
     "conditions_verified_against_source": true,
-    "flags_note": "label_assigned_by_eye; dtt for Cys/Met; aromatic_cd=Y (Tyr1) and the F/W/Y guests.",
+    "flags_note": "dtt for Cys/Met; aromatic_cd=Y (Tyr1) and the F/W/Y guests; La/Ma/Qa sample identity, V internal_conflict (N312).",
+    "sample_identity": "N312 (owner, 2026-11-01: 'do A'): the points printed L, M, Q are stored as La, Ma, Qa = Ac-YEAAAEKAXAKEAAAKA-NH2. Stellwagen et al. 1992 (Biopolymers 32, 1193) Methods: 'The three peptides previously synthesized having two antagonistic ion pairs are ... La, Ma, and Qa' and 'The peptides newly synthesized for this study, L, M, N, P, Q, and V ... Peptides N and V were resynthesized because of irregularities in the near-uv spectra of the prior samples.' Supports: levels 15,140/11,970/11,520 vs La/Ma/Qa 13,500/12,400/11,400 (correct L/M/Q 22,100/21,100/20,400); this paper's Fig. 4 'L' pH profile (least helical at neutral pH) is La's (Stellwagen Fig. 2B), opposite to correct L. A deduction: no paper states it. V's replaced sample (10,710 vs 13,700) is stored with internal_conflict (not scored).",
     "why_it_matters": "All 19 central guests of the Stellwagen host at 10 mM NaCl (the corpus has them at no added salt as two-state dG): a salt contrast for every guest (N251) and the propensity scale in one host.",
     "n_data_rows": 19
   },
