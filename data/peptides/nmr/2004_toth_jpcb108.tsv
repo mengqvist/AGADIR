@@ -1,0 +1,171 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Y0	AAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.57		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y0	AAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.65		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y1	YAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.53		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y1;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y1	YAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	1.48		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y1;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y2	AYAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.47		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y2;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y2	AYAAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.65		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y2;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y3	AAYAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.58		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y3;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y3	AAYAAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.57		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y3;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y4	AAAYAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.58		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y4;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y4	AAAYAAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.86		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y4;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y5	AAAAYAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.23		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y5;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y5	AAAAYAAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.75		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y5;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y6	AAAAAYAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_3J	0.23		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y6;whole peptide (position empty); FH3J 'up to +-13%';helix 3J = 4.2 Hz, coil 3J from a Boltzmann distribution (Lacroix 1998 method)
+Y6	AAAAAYAEAAKA	Ac	Am	12				1.85	0.0903	helix_fraction_nmr_dCaH	0.63		fraction	Table 1	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O;pH not stated;2-3 mM peptide;aromatic_cd=Y6;whole peptide (position empty);Tyr ring current NOT corrected ('up to 15%'); Y1 1.48 is unphysical
+Y0	AAAAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	4.9	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y0	AAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	4.9		Hz	Table 3	printed mean row 'av' (position empty)
+Y1	YAAAAAAEAAKA	Ac	Am	12	1	Y		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y1	YAAAAAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	5.0		Hz	Table 3	printed mean row 'av' (position empty)
+Y2	AYAAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	2	Y		1.85	0.0903	3J_HNHa_Hz	6.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	4.6	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	4.8	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	6.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y2	AYAAAAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	5.1		Hz	Table 3	printed mean row 'av' (position empty)
+Y3	AAYAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	4.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	3	Y		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y3	AAYAAAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	4.9		Hz	Table 3	printed mean row 'av' (position empty)
+Y4	AAAYAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	3.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	4	Y		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	5.5	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	4.8	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	4.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y4	AAAYAAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	4.9		Hz	Table 3	printed mean row 'av' (position empty)
+Y5	AAAAYAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	5	Y		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	6.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	6.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y5	AAAAYAAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	5.5		Hz	Table 3	printed mean row 'av' (position empty)
+Y6	AAAAAYAEAAKA	Ac	Am	12	1	A		1.85	0.0903	3J_HNHa_Hz	4.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	2	A		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	3	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	4	A		1.85	0.0903	3J_HNHa_Hz	5.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	5	A		1.85	0.0903	3J_HNHa_Hz	5.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	6	Y		1.85	0.0903	3J_HNHa_Hz	6.3	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	7	A		1.85	0.0903	3J_HNHa_Hz	5.6	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	8	E		1.85	0.0903	3J_HNHa_Hz	6.1	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	9	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	10	A		1.85	0.0903	3J_HNHa_Hz	5.4	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	11	K		1.85	0.0903	3J_HNHa_Hz	6.0	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12	12	A		1.85	0.0903	3J_HNHa_Hz	5.7	0.3	Hz	Table 3	1H NMR 500 MHz, 275 K;0.1 M NaCl + 0.1 mM Na2HPO4, 9:1 with D2O
+Y6	AAAAAYAEAAKA	Ac	Am	12				1.85	0.0903	3J_HNHa_Hz_mean	5.5		Hz	Table 3	printed mean row 'av' (position empty)
+Y0	AAAAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-13.0		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-13.0		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.2		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-7.0		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	HN_temp_coeff_ppb_per_K			ppb/K	Table 4	printed as one range '-5.2 to -3.8' over residues 5-7 (overlap)
+Y0	AAAAAAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	HN_temp_coeff_ppb_per_K			ppb/K	Table 4	printed as one range '-5.2 to -3.8' over residues 5-7 (overlap)
+Y0	AAAAAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	HN_temp_coeff_ppb_per_K			ppb/K	Table 4	printed as one range '-5.2 to -3.8' over residues 5-7 (overlap)
+Y0	AAAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-1.6		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-1.6		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-0.4		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	4.8		ppb/K	Table 4	275, 280, 285 K
+Y0	AAAAAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	4.7		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	1	Y		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.4		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-8.2		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.0		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-8.2		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.4		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-1.4		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.8		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-0.6		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	2.8		ppb/K	Table 4	275, 280, 285 K
+Y1	YAAAAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-0.6		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-13.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	2	Y		1.85	0.0903	HN_temp_coeff_ppb_per_K	-15.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-7.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-9.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-2.0		ppb/K	Table 4	275, 280, 285 K
+Y2	AYAAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	1.0		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.8		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.4		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	3	Y		1.85	0.0903	HN_temp_coeff_ppb_per_K	-11.0		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	4	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.8		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.4		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-5.0		ppb/K	Table 4	275, 280, 285 K
+Y3	AAYAAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	1.0		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-13.9		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-15.2		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.9		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	4	Y		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.0		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	5	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-5.5		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.0		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.0		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-5.5		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-2.0		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	1.5		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	5.6		ppb/K	Table 4	275, 280, 285 K
+Y4	AAAYAAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	2.5		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.4		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.0		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.2		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	6	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-6.8		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	7	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-2.8		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-1.6		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	9	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-5.2		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.8		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	-0.6		ppb/K	Table 4	275, 280, 285 K
+Y5	AAAAYAAEAAKA	Ac	Am	12	12	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-3.6		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	1	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.7		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	2	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-12.9		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	3	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-10.3		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	4	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-5.6		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	5	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.9		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	6	Y		1.85	0.0903	HN_temp_coeff_ppb_per_K	-7.1		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	7	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-6.6		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	8	E		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.4		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	9	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.9		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	10	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.9		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	11	K		1.85	0.0903	HN_temp_coeff_ppb_per_K	-4.4		ppb/K	Table 4	275, 280, 285 K
+Y6	AAAAAYAEAAKA	Ac	Am	12	12	A		1.85	0.0903	HN_temp_coeff_ppb_per_K	-2.9		ppb/K	Table 4	275, 280, 285 K

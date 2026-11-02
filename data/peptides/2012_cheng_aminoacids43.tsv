@@ -1,0 +1,7 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+NArg01	RAAAAKAAAAKAAAAKGGY	Ac	Am	19	7.0	0.0	1.0072	minus_theta222	18500	200	deg cm2 dmol-1	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y19
+NArg01	RAAAAKAAAAKAAAAKGGY	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.529	0.006	fraction	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y19
+CArg19	YGGKAAAAKAAAAKAAAAR	Ac	Am	19	7.0	0.0	1.0072	minus_theta222	18100	200	deg cm2 dmol-1	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y1
+CArg19	YGGKAAAAKAAAAKAAAAR	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.517	0.005	fraction	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y1
+ArgAla	YGGRAAAARAAAARAAAAR	Ac	Am	19	7.0	0.0	1.0072	minus_theta222	24400	200	deg cm2 dmol-1	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y1
+ArgAla	YGGRAAAARAAAARAAAAR	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.697	0.006	fraction	Table 2	1 M NaCl + 1 mM each phosphate/borate/citrate;aromatic_cd=Y1

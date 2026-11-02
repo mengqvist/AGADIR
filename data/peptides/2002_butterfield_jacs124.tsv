@@ -1,0 +1,11 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+A7A11	YGGKAAAAKAAAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	minus_theta222	18900		deg cm2 dmol-1	Table 1	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1
+A7A11	YGGKAAAAKAAAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	helix_fraction	0.55	0.03	fraction	Table 1	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1
+A7F11	YGGKAAAAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	minus_theta222	11000		deg cm2 dmol-1	Table 1	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F11
+A7F11	YGGKAAAAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	helix_fraction	0.33	0.03	fraction	Table 1	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F11
+F7F11	YGGKAAFAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	minus_theta222	6800		deg cm2 dmol-1	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F7,F11
+F7F11	YGGKAAFAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	helix_fraction	0.21	0.03	fraction	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F7,F11
+F6F11	YGGKAFAAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	minus_theta222	3400		deg cm2 dmol-1	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F6,F11
+F6F11	YGGKAFAAKAFAAKAAAAK	Ac	Am	19	7.5	0.5	0.1233	helix_fraction	0.11	0.03	fraction	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F6,F11
+cF13F17	YGGAKAAAAKAAFAKAFA	Ac	Am	18	7.5	0.5	0.1233	minus_theta222	9400		deg cm2 dmol-1	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F13,F17;F17 is the penultimate residue; no i,i+5 control at the C-terminus
+cF13F17	YGGAKAAAAKAAFAKAFA	Ac	Am	18	7.5	0.5	0.1233	helix_fraction	0.29	0.03	fraction	Table 2	10 mM sodium phosphate + 100 mM NaCl;T printed '0-1 C', stored 0.5;aromatic_cd=Y1,F13,F17;F17 is the penultimate residue; no i,i+5 control at the C-terminus

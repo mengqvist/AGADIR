@@ -1,0 +1,21 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+P53-WT	ETFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2741		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 7+-7 %, m 130+-50 cal/mol/%, % helix from the TFE-titration dG 16+-3
+P53-WT	ETFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	8.7		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 7+-7 %, m 130+-50 cal/mol/%, % helix from the TFE-titration dG 16+-3
+P53-E18	EEFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2380		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 14+-5 %, m 103+-42 cal/mol/%, % helix from the TFE-titration dG 7+-1
+P53-E18	EEFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	7.5		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 14+-5 %, m 103+-42 cal/mol/%, % helix from the TFE-titration dG 7+-1
+P53-D20	ETFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2811		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 25+-3 %, m 74+-32 cal/mol/%, % helix from the TFE-titration dG 4+-2
+P53-D20	ETFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	9.0		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 25+-3 %, m 74+-32 cal/mol/%, % helix from the TFE-titration dG 4+-2
+P53-E18-D20	EEFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2100		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 15+-1 %, m 135+-18 cal/mol/%, % helix from the TFE-titration dG 3+-1
+P53-E18-D20	EEFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	6.6		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 15+-1 %, m 135+-18 cal/mol/%, % helix from the TFE-titration dG 3+-1
+P53-E18-D20-E24-E25	EEFDDLWEELPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	-142.7		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-E18-D20-E24-E25	EEFDDLWEELPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	0.0		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-E18-E20	EEFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2757		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 24.5+-0.9 %, m 420+-390 cal/mol/%, % helix from the TFE-titration dG 1
+P53-E18-E20	EEFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	8.7		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 24.5+-0.9 %, m 420+-390 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18	EDFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	3313		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 12.0+-0.7 %, m 383+-142 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18	EDFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	10.5		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 12.0+-0.7 %, m 383+-142 cal/mol/%, % helix from the TFE-titration dG 1
+P53-E20	ETFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2911		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 25+-2 %, m 231+-141 cal/mol/%, % helix from the TFE-titration dG 1
+P53-E20	ETFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	9.2		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 25+-2 %, m 231+-141 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18-E20	EDFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	3597		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 33+-5 %, m 112+-70 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18-E20	EDFEDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	11.4		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 33+-5 %, m 112+-70 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18-D20	EDFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2811		deg cm2 dmol-1	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 9.8+-0.8 %, m 263+-47 cal/mol/%, % helix from the TFE-titration dG 1
+P53-D18-D20	EDFDDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	9.0		%	Table 1	50 mM sodium phosphate;aromatic_cd=F3,W7;also printed: [TFE]1/2 9.8+-0.8 %, m 263+-47 cal/mol/%, % helix from the TFE-titration dG 1

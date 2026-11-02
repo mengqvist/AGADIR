@@ -1,0 +1,7 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+R266G	PNDVDQSHLDSSDMFDVDELLGDLNGDD			28			7.0	25.0	0.1355	SCS_CA_avg_D262_R266_ppm	0.2		ppm	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15
+R266G	PNDVDQSHLDSSDMFDVDELLGDLNGDD			28			7.0	25.0	0.1355	helix_percent_nmr_SCS_D262_R266	6		%	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15
+WT	PNDVDQSHLDSSDMFDVDELLRDLNGDD			28			7.0	25.0	0.1355	SCS_CA_avg_D262_R266_ppm	0.5		ppm	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15
+WT	PNDVDQSHLDSSDMFDVDELLRDLNGDD			28			7.0	25.0	0.1355	helix_percent_nmr_SCS_D262_R266	17		%	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15
+D267L	PNDVDQSHLDSSDMFDVDELLRLLNGDD			28			7.0	25.0	0.1355	SCS_CA_avg_D262_R266_ppm	1.6		ppm	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15
+D267L	PNDVDQSHLDSSDMFDVDELLRLLNGDD			28			7.0	25.0	0.1355	helix_percent_nmr_SCS_D262_R266	51		%	text	13Ca SCS averaged over D262-R266 (5 residues), 3.1 ppm = 100 %;20 mM phosphate + 100 mM NaCl;residues 245-272 (244 not printed);aromatic_cd=F15

@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+R5F5M	AAKRAAAAFAAAAMKGY	Ac	Am	17	7.4	0.0	0.0211	helix_percent	24	3	%	Table 2	5 mM sodium phosphate + 10 mM NaCl;aromatic_cd=F9,Y17;peptide_id from the text (Table 2 prints no names: R5F5M is the control, R4F4M the 63 % peptide)
+R4F5M	AAKARAAAFAAAAMKGY	Ac	Am	17	7.4	0.0	0.0211	helix_percent	32	3	%	Table 2	5 mM sodium phosphate + 10 mM NaCl;aromatic_cd=F9,Y17;peptide_id from the text (Table 2 prints no names: R5F5M is the control, R4F4M the 63 % peptide)
+R5F4M	AAKRAAAAFAAAMAKGY	Ac	Am	17	7.4	0.0	0.0211	helix_percent	36	3	%	Table 2	5 mM sodium phosphate + 10 mM NaCl;aromatic_cd=F9,Y17;peptide_id from the text (Table 2 prints no names: R5F5M is the control, R4F4M the 63 % peptide)
+R4F4M	AAKARAAAFAAAMAKGY	Ac	Am	17	7.4	0.0	0.0211	helix_percent	63	3	%	Table 2	5 mM sodium phosphate + 10 mM NaCl;aromatic_cd=F9,Y17;peptide_id from the text (Table 2 prints no names: R5F5M is the control, R4F4M the 63 % peptide)

@@ -1,0 +1,6 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+KPff6	YGGKAXAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.32	0.008	fraction	Table 1	nonstandard_residue=pentafluorophenylalanine (Z in the paper; X here);1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KPff11	YGGKAAAAKAXAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.264	0.006	fraction	Table 1	nonstandard_residue=pentafluorophenylalanine (Z in the paper; X here);1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KPff16	YGGKAAAAKAAAAKAXAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.391	0.013	fraction	Table 1	nonstandard_residue=pentafluorophenylalanine (Z in the paper; X here);1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+NCapPff	XAKAAAAKAAAAKAAGGY	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.377	0.011	fraction	Table 1	nonstandard_residue=pentafluorophenylalanine (Z in the paper; X here);1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y18
+CCapPff	YGGAAKAAAAKAAAAKAX	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.402	0.013	fraction	Table 1	nonstandard_residue=pentafluorophenylalanine (Z in the paper; X here);1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1

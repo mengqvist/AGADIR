@@ -1,0 +1,27 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+KAla	YGGKAAAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.549	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG' (same caps and conditions; that value 0.677)
+KAla	YGGKAAAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.677		fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG' (same caps and conditions; that value 0.677);reprint=1994_chakrabartty_protsci3_table1 (column 'f_helix Baldwin')
+KGly6	YGGKAGAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.349	0.01	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KGly11	YGGKAAAAKAGAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.176	0.005	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KGly16	YGGKAAAAKAAAAKAGAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.289	0.004	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu6	YGGKALAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.513	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu11	YGGKAAAAKALAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.502	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG-1L' (same caps and conditions; that value 0.546)
+KLeu11	YGGKAAAAKALAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.546		fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG-1L' (same caps and conditions; that value 0.546);reprint=1994_chakrabartty_protsci3_table1 (column 'f_helix Baldwin')
+KLeu16	YGGKAAAAKAAAAKALAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.616	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu611	YGGKALAAKALAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.467	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu616	YGGKALAAKAAAAKALAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.557	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu1116	YGGKAAAAKALAAKALAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.561	0.01	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+KLeu61116	YGGKALAAKALAAKALAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.469	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG-3L' (same caps and conditions; that value 0.492)
+KLeu61116	YGGKALAAKALAAKALAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.492		fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1;re-measurement of Chakrabartty 1994 'YGG-3L' (same caps and conditions; that value 0.492);reprint=1994_chakrabartty_protsci3_table1 (column 'f_helix Baldwin')
+KPhe6	YGGKAFAAKAAAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.455	0.007	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1,F6
+KPhe11	YGGKAAAAKAFAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.426	0.008	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1,F11;re-measurement of Chakrabartty 1994 'YGG-1F' (same caps and conditions; that value 0.426)
+KPhe11	YGGKAAAAKAFAAKAAAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.426		fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1,F11;re-measurement of Chakrabartty 1994 'YGG-1F' (same caps and conditions; that value 0.426);reprint=1994_chakrabartty_protsci3_table1 (column 'f_helix Baldwin')
+KPhe16	YGGKAAAAKAAAAKAFAAK	Ac	Am	19	7.0	0.0	1.0072	helix_fraction	0.494	0.006	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1,F16
+NCapAla	AAKAAAAKAAAAKAAGGY	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.573	0.011	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y18
+CCapAla	YGGAAKAAAAKAAAAKAA	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.576	0.017	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+NCapGly	GAKAAAAKAAAAKAAGGY	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.512	0.009	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y18
+CCapGly	YGGAAKAAAAKAAAAKAG	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.421	0.012	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+NCapLeu	LAKAAAAKAAAAKAAGGY	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.459	0.009	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y18
+CCapLeu	YGGAAKAAAAKAAAAKAL	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.543	0.013	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1
+NCapPhe	FAKAAAAKAAAAKAAGGY	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.502	0.011	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=F1,Y18
+CCapPhe	YGGAAKAAAAKAAAAKAF	Ac	Am	18	7.0	0.0	1.0072	helix_fraction	0.388	0.008	fraction	Table 1	1 M NaCl + 1 mM each phosphate/citrate/borate;aromatic_cd=Y1,F18

@@ -1,0 +1,7 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+P53-pTpS	EXFXDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	2547		deg cm2 dmol-1	Table 1	nonstandard_residue=phospho (pThr18,pSer20; X);50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-pTpS	EXFXDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	8.1		%	Table 1	nonstandard_residue=phospho (pThr18,pSer20; X);50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-pT	EXFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	3213		deg cm2 dmol-1	Table 1	nonstandard_residue=phospho (pThr18; X);50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-pT	EXFSDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	10.2		%	Table 1	nonstandard_residue=phospho (pThr18; X);50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-pS	ETFXDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	minus_theta222	4614		deg cm2 dmol-1	Table 1	nonstandard_residue=phospho (pSer20; X);50 mM sodium phosphate;aromatic_cd=F3,W7
+P53-pS	ETFXDLWKLLPEN	Ac	Am	13	6.8	5.0	0.0785	helix_percent	14.6		%	Table 1	nonstandard_residue=phospho (pSer20; X);50 mM sodium phosphate;aromatic_cd=F3,W7
