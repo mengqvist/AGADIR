@@ -3091,5 +3091,30 @@
     "conditions_quote": "As the Table 1 NMR (10 C, pH 6.8).",
     "notes": "Peak d2D helicity 6.89 % (WT) / 8.39 % (P9/21A) at F15; means 2.33 / 3.45 % (Table 1: 2 / 3).",
     "n_data_rows": 118
+  },
+  "unscorable/1995_merutka_jbnmr5_fig4": {
+    "citation": "Merutka, G., Dyson, H.J. & Wright, P.E. (1995). 'Random coil' 1H chemical shifts obtained as a function of temperature and trifluoroethanol concentration for the peptide series GGXGG. J. Biomol. NMR 5, 14-24.",
+    "source_pdf": "doc/1995_merutka_Random-coil-1H-chemical-shifts-obtained-as-a-function-of-temperature-and-trifluoroethanol-concentration.pdf",
+    "source_table": "Fig. 4 (CD molar ellipticity at 222 nm of H-GGAGG-OH: (a) vs temperature at 0 and 50 mol % TFE; (b) vs TFE at 274 K)",
+    "conditions_quote": "'CD spectra of samples in water and water-TFE mixtures were recorded as previously described (Waltho et al., 1993). All TFE concentrations are calculated as mole percent TFE. Peptide concentrations for CD spectroscopy were 10-20 uM.' NMR samples 'adjusted to pH 5.0 +- 0.1'.",
+    "conditions_verified_against_source": true,
+    "key_values": "theta222 (as printed) at 0 mol % TFE: -209 (1 C), -285 (10), -338 (20), -367 (30), -454 (40), -599 (50), -755 (60); fitted slope -8.6 per C (text: -8.4). 50 mol % TFE: -598 (1 C) ... -937 (60 C); slope -5.6 (text: -4.9; the drawn line ~-5.7). 274 K vs TFE: -183/-77 (0) ... -1162 (95 mol %); slope -9.5 (text: -9.6).",
+    "reason_unscorable": "coil peptide (no helix): a coil-baseline calibration, not a helicity measurement; per-residue normalisation not stated.",
+    "transcription_method": "1-bit page scan (~300 dpi): panel frames from the longest ink lines, markers as blobs after hole filling and a 9 x 9 opening (removes the fit lines); series by vertical order at each T.",
+    "validation": "all 22 markers found (overlay evidence/data/digitise/n340_merutka1995_fig4_overlay.png); fitted slopes -8.6 / -9.5 vs printed -8.4 / -9.6; the 50 % series -5.6 vs printed -4.9 (the printed line itself runs at ~-5.7: a text value that does not match its own figure).",
+    "extractor": "reasoning/evidence/scripts/extract_n340_merutka1995_fig4.py",
+    "n_data_rows": 22
+  },
+  "nmr/1997_fernandezrecio_jmb267_fig8": {
+    "citation": "Fernandez-Recio, J., Vazquez, A., Civera, C., Sevilla, P. & Sancho, J. (1997). The tryptophan/histidine interaction in alpha-helices. J. Mol. Biol. 267, 184-197.",
+    "source_pdf": "doc/1997_fernandez-recio_The-Tryptophan-Histidine-interaction-in-alpha-helices.pdf",
+    "source_table": "Fig. 8 (conformational CaH shifts of WH4 vs random coil: (a) 0 %, (b) 15 %, (c) 30 % TFE; 5 C, pH 4.3); text p. 190 (helical contents 28 / 37 / 53 %)",
+    "conditions_quote": "'Aqueous samples were prepared by dissolving lyophilised peptide in 90%H2O/10%2H2O ... final peptide concentrations were between 1.0 and 1.5 mM ... adjusted to 4.3 ... Sodium 3-(trimethylsilyl) propionate-2,2,3,3 was used as an internal reference. All spectra were recorded at 5C'",
+    "conditions_verified_against_source": true,
+    "key_values": "0 % TFE: A1 +0.07, A2 +0.08, R3 -0.18, A4 -0.09, W5 -0.32, E6 -0.15, A7 -0.23, A8 -0.17, H9 -0.11, A10 -0.07, R11 -0.06, A12 -0.07 ppm (mean -0.108 -> 27.8 % at -0.39; printed 28 %).",
+    "transcription_method": "figure image xref 160 (1-bit): panel frames and zero lines from the white lines; 12 equal bar slots; bar end = last row of halftone density > 0.2 in the slot's central third.",
+    "validation": "panel means at -0.39 ppm over all 12 residues: 27.8 / 37.1 / 52.4 % vs printed 28 / 37 / 53 %; every bar within 0.002 ppm of a round hundredth.",
+    "extractor": "reasoning/evidence/scripts/extract_n340_fernandezrecio1997_fig8.py",
+    "n_data_rows": 39
   }
 }
