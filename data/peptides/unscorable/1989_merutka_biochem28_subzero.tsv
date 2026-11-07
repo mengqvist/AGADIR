@@ -1,0 +1,8 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+AAAKF	AETAAAKFLRQHM	Ac	Am	13	5.0	-30.5	5.0063	minus_theta222	23810		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -30.25 C;subzero (5 M NaCl solution)
+AAAKF	AETAAAKFLRQHM	Ac	Am	13	5.0	-24.5	5.0063	minus_theta222	21990		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -24.25 C;subzero (5 M NaCl solution)
+AAAKF	AETAAAKFLRQHM	Ac	Am	13	5.0	-12.5	5.0063	minus_theta222	17200		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -12.36 C;subzero (5 M NaCl solution)
+AAAKF	AETAAAKFLRQHM	Ac	Am	13	5.0	-1.0	5.0063	minus_theta222	13080		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -0.98 C;subzero (5 M NaCl solution)
+SSSRY	AETSSSRYLRQHM	Ac	Am	13	5.0	-24.0	5.0063	minus_theta222	11770		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -23.78 C;subzero (5 M NaCl solution)
+SSSRY	AETSSSRYLRQHM	Ac	Am	13	5.0	-14.5	5.0063	minus_theta222	10050		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -14.55 C;subzero (5 M NaCl solution)
+SSSRY	AETSSSRYLRQHM	Ac	Am	13	5.0	-8.0	5.0063	minus_theta222	9000		deg cm2 dmol-1	Fig. 5A	digitised;NaCl 5 M;10 mM acetate pH 5.0;21-120 uM;T read -8.06 C;subzero (5 M NaCl solution)

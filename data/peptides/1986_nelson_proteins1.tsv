@@ -1,0 +1,17 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	1.6	0.0	0.1	minus_theta222	5730		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 1.62
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.35	0.0	0.1	minus_theta222	5510		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 2.34
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.95	0.0	0.1	minus_theta222	5720		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 2.96
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	3.55	0.0	0.1	minus_theta222	5990		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 3.54
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	4.15	0.0	0.1	minus_theta222	6130		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 4.13
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	4.7	0.0	0.1	minus_theta222	5330		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 4.72
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	5.3	0.0	0.1	minus_theta222	4800		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 5.28
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	6.0	0.0	0.1	minus_theta222	4390		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 5.99
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	6.65	0.0	0.1	minus_theta222	3420		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 6.63
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	7.4	0.0	0.1	minus_theta222	2590		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 7.38
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	8.05	0.0	0.1	minus_theta222	2670		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 8.03
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	9.6	0.0	0.1	minus_theta222	2990		deg cm2 dmol-1	Fig. 2	digitised;25-26 uM peptide strand, 10 mm cell;NaClO4 0.1 M;0 mol % TFE;pH* read 9.61
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.07	0.0	0.1	minus_theta222	3650		deg cm2 dmol-1	Fig. 4	digitised;25-26 uM peptide strand, 10 mm cell;NaCl 0.1 M;0.01 N HCl (pH* 2.07; HCl not counted in ionic_strength_M);0 mol % TFE;TFE read 0.00 mol %;stacked_cluster_read_by_eye (+-0.25e3)
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.07	25.0	0.1	minus_theta222	3150		deg cm2 dmol-1	Fig. 4	digitised;25-26 uM peptide strand, 10 mm cell;NaCl 0.1 M;0.01 N HCl (pH* 2.07; HCl not counted in ionic_strength_M);0 mol % TFE;TFE read 0.00 mol %;stacked_cluster_read_by_eye (+-0.25e3)
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.07	50.0	0.1	minus_theta222	2650		deg cm2 dmol-1	Fig. 4	digitised;25-26 uM peptide strand, 10 mm cell;NaCl 0.1 M;0.01 N HCl (pH* 2.07; HCl not counted in ionic_strength_M);0 mol % TFE;TFE read 0.00 mol %;stacked_cluster_read_by_eye (+-0.25e3)
+S-peptide(1-19)	KETAAAKFERQHMDSSTSA			19	2.07	75.0	0.1	minus_theta222	2300		deg cm2 dmol-1	Fig. 4	digitised;25-26 uM peptide strand, 10 mm cell;NaCl 0.1 M;0.01 N HCl (pH* 2.07; HCl not counted in ionic_strength_M);0 mol % TFE;TFE read 0.00 mol %;stacked_cluster_read_by_eye (+-0.25e3)

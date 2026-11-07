@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+LamB WT	MMITLRKLPLAVAVAAGVMSAQAMA			25	7.3	5.0	0.0106	helix_percent_20molpct_TFE	60		%	text p. 8555	printed;50 % (v/v) TFE = 20 mol % TFE;5 mM phosphate pH 7.3 (Methods);10 uM peptide;caps_as_notated;Chen et al. 1974 theta222 conversion (25-residue peptide)
+LamB WT	MMITLRKLPLAVAVAAGVMSAQAMA			25	7.3	25.0	0.0106	helix_percent_20molpct_TFE	52		%	text p. 8555	printed;50 % (v/v) TFE = 20 mol % TFE;5 mM phosphate pH 7.3 (Methods);10 uM peptide;caps_as_notated;Chen et al. 1974 theta222 conversion (25-residue peptide)
+LamB WT	MMITLRKLPLAVAVAAGVMSAQAMA			25	7.3	50.0	0.0106	helix_percent_20molpct_TFE	39		%	text p. 8555	printed;50 % (v/v) TFE = 20 mol % TFE;5 mM phosphate pH 7.3 (Methods);10 uM peptide;caps_as_notated;Chen et al. 1974 theta222 conversion (25-residue peptide)
+LamB WT	MMITLRKLPLAVAVAAGVMSAQAMA			25	7.3	25.0	0.0106	helix_percent_cd_shape_20molpct_TFE	55		%	text p. 8555	printed;50 % (v/v) TFE = 20 mol % TFE;5 mM phosphate pH 7.3 (Methods);10 uM peptide;caps_as_notated;Greenfield-Fasman polylysine reference fit (55 % helix, 45 % coil)

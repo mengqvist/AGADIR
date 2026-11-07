@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+C-helix (Mhr 69-87)	EVVPHKKMHKDFLEKIGGL			19	5.1	5.0	0.0	minus_theta222	310		deg cm2 dmol-1	Fig. 5b	digitised;caps_as_notated;109 uM (legend: 100 uM);no buffer or salt stated (pH 5.1 water);0 % (v/v) TFE

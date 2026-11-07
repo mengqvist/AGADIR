@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+C-helix (Mhr 69-87)	EVVPHKKMHKDFLEKIGGL			19	5.1	5.0	0.0	minus_theta222_20volpct_TFE	7090		deg cm2 dmol-1	Fig. 5b	digitised;caps_as_notated;109 uM (legend: 100 uM);no buffer or salt stated (pH 5.1 water);20 % (v/v) TFE
+C-helix (Mhr 69-87)	EVVPHKKMHKDFLEKIGGL			19	5.1	5.0	0.0	minus_theta222_30volpct_TFE	12850		deg cm2 dmol-1	Fig. 5b	digitised;caps_as_notated;109 uM (legend: 100 uM);no buffer or salt stated (pH 5.1 water);30 % (v/v) TFE
+C-helix (Mhr 69-87)	EVVPHKKMHKDFLEKIGGL			19	5.1	5.0	0.0	minus_theta222_40volpct_TFE	14980		deg cm2 dmol-1	Fig. 5b	digitised;caps_as_notated;109 uM (legend: 100 uM);no buffer or salt stated (pH 5.1 water);40 % (v/v) TFE
+C-helix (Mhr 69-87)	EVVPHKKMHKDFLEKIGGL			19	5.1	5.0	0.0	minus_theta222_60volpct_TFE	15650		deg cm2 dmol-1	Fig. 5b	digitised;caps_as_notated;109 uM (legend: 100 uM);no buffer or salt stated (pH 5.1 water);60 % (v/v) TFE
