@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Mb-G19	PIKYLEFISEAIIHVLHSR	Ac	Am	19	5.0	5.0	0.0	minus_theta222	2200		deg cm2 dmol-1	Fig. 1c	read_by_eye (+-0.3e3) at 0 % TFE;pH 5.0 +- 0.1;no buffer or salt stated (CD 'as described previously (Waltho et al., 1993)');17 uM
+Mb-H27	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.0	5.0	0.0	minus_theta222	9850		deg cm2 dmol-1	Fig. 1c	read_by_eye (+-0.3e3) at 0 % TFE;pH 5.0 +- 0.1;no buffer or salt stated (CD 'as described previously (Waltho et al., 1993)');15 uM
+Mb-GH51	PIKYLEAKSEAIIHVLHSRHPGDFGADAQGAKNKALELYRKDIAAKYKELG	Ac	Am	51	5.0	5.0	0.0	minus_theta222	4700		deg cm2 dmol-1	Fig. 1c	read_by_eye (+-0.3e3) at 0 % TFE;pH 5.0 +- 0.1;no buffer or salt stated (CD 'as described previously (Waltho et al., 1993)');58 uM

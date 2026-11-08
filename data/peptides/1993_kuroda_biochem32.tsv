@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+N-ter	GDVEKGKKIFVQKAA	Ac	Am	15	6.4	5.0	0.0318	minus_theta222	1200		deg cm2 dmol-1	Table II	25 mM phosphate;~5 uM, 0.5 cm cell;printed (10^3 units);paper 3 %
+61-75	EETLMEYLENPKKYI	Ac	Am	15	6.4	5.0	0.0318	minus_theta222	2700		deg cm2 dmol-1	Table II	25 mM phosphate;~5 uM, 0.5 cm cell;printed (10^3 units);paper 7 %
+C-ter	TEREDLIAYLKKATN	Ac	Am	15	6.4	5.0	0.0318	minus_theta222	10900		deg cm2 dmol-1	Table II	25 mM phosphate;~5 uM, 0.5 cm cell;printed (10^3 units);paper 27 %

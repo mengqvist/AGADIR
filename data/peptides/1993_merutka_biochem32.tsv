@@ -1,0 +1,15 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	2.0	0.001	minus_theta222	27910		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 1.82 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	6.0	0.001	minus_theta222	25860		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 6.32 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	10.0	0.001	minus_theta222	22770		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 9.78 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	14.0	0.001	minus_theta222	19690		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 14.11 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	18.0	0.001	minus_theta222	17810		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 18.09 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	22.0	0.001	minus_theta222	16100		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 21.9 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	26.0	0.001	minus_theta222	14300		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 26.06 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	30.0	0.001	minus_theta222	12760		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 30.21 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	35.0	0.001	minus_theta222	11170		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 34.88 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	40.0	0.001	minus_theta222	9590		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 39.9 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	45.0	0.001	minus_theta222	8560		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 44.92 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	55.0	0.001	minus_theta222	6850		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 54.79 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	65.0	0.001	minus_theta222	5740		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 64.66 C, stored at the nominal grid value
+Q4L9	WEAQAREALAKEAAARA	Ac	Am	17	5.0	75.0	0.001	minus_theta222	5220		deg cm2 dmol-1	Fig. 1B	1 mM phosphate;15 uM (Trp absorbance in 6 M GdnHCl);digitised;T read 74.87 C, stored at the nominal grid value

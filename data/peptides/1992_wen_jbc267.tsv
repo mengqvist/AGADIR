@@ -1,0 +1,9 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+S00	DTASDAAAAAALTAANAKAAAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	36089		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 98.1 % helix, Tm 27.7 C;~0.1 mM (0.5 mg/ml)
+S04	DTASDAAAAAATLAANAKAAAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	37004		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 100.7 % helix, Tm 25.5 C;~0.1 mM (0.5 mg/ml)
+S11	DTASDAAAAAALTAANAKAAAELTAAAAANAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	35228		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 95.5 % helix, Tm 24.7 C;~0.1 mM (0.5 mg/ml)
+S23	DTASDAAAAAALNAATAKAAAELTAAAAANAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	35112		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 95.3 % helix, Tm 22.6 C;~0.1 mM (0.5 mg/ml)
+S22	DTASDAAAAAANLAATAKAAAELTAAAAANAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	35513		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 96.4 % helix, Tm 23.3 C;~0.1 mM (0.5 mg/ml)
+S21	DTASADAAAAANLAANAKAAAELTAAAAANAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	38802		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 106.2 % helix, Tm 24.5 C;~0.1 mM (0.5 mg/ml)
+S40	DTASDAAAAAAATAANAKAAAEATAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	38119		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 104.0 % helix, Tm 25.1 C;~0.1 mM (0.5 mg/ml)
+S12	DTASDAAAAAALTAANAKAPAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	22096		deg cm2 dmol-1	Table III	0.1 M ammonium bicarbonate;printed;paper 56.7 % helix, Tm 6.1 C;~0.1 mM (0.5 mg/ml)

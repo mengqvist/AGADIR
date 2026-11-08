@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+P235-254	RERIDLLWKIARAGARSAVG			20	3.5	2.0	0.0096	minus_theta222_20volpct_TFE	2600		deg cm2 dmol-1	Fig. 5	10 mM potassium phosphate;~70 uM, 0.2 cm cell;digitised (curve crossing at 222 nm, zero-line referenced);free termini (Merrifield resin; caps_as_notated);20 % TFE
+P235-254	RERIDLLWKIARAGARSAVG			20	3.5	2.0	0.0096	minus_theta222_40volpct_TFE	8470		deg cm2 dmol-1	Fig. 5	10 mM potassium phosphate;~70 uM, 0.2 cm cell;digitised (curve crossing at 222 nm, zero-line referenced);free termini (Merrifield resin; caps_as_notated);40 % TFE
+P235-254	RERIDLLWKIARAGARSAVG			20	3.5	2.0	0.0096	minus_theta222_6M_GdnHCl	-800		deg cm2 dmol-1	Fig. 5	10 mM potassium phosphate;~70 uM, 0.2 cm cell;digitised (curve crossing at 222 nm, zero-line referenced);free termini (Merrifield resin; caps_as_notated);6 M GdnHCl;read at 223 nm (dash gap at 222)

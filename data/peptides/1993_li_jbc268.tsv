@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+ALA	SKSKALAALAWALAKSKSKS			20	7.0	25.0	0.0277	minus_theta222	6050		deg cm2 dmol-1	Fig. 1a	10 mM sodium phosphate;NaCl 0.01 M;30 uM;digitised (222-nm column of Fig. 1a);free termini;same sequence and conditions as Li & Deber 1992 peptide 3A (Table I -10,200): this figure reads 4.2e3 less (not a reprint)
+AAA	SKSKAAAAAAWAAAKSKSKS			20	7.0	25.0	0.0277	minus_theta222	5030		deg cm2 dmol-1	Fig. 1a	10 mM sodium phosphate;NaCl 0.01 M;30 uM;digitised (222-nm column of Fig. 1a);free termini
+AGA	SKSKAGAAGAWAGAKSKSKS			20	7.0	25.0	0.0277	minus_theta222	-400		deg cm2 dmol-1	Fig. 1a	10 mM sodium phosphate;NaCl 0.01 M;30 uM;digitised (222-nm column of Fig. 1a);free termini;merged with ALG on the zero line (+-0.5e3)
+ALG	SKSKALGALGWALGKSKSKS			20	7.0	25.0	0.0277	minus_theta222	-400		deg cm2 dmol-1	Fig. 1a	10 mM sodium phosphate;NaCl 0.01 M;30 uM;digitised (222-nm column of Fig. 1a);free termini;merged with AGA on the zero line (+-0.5e3);same sequence as Li & Deber 1992 GGG (3G, Table I -740)

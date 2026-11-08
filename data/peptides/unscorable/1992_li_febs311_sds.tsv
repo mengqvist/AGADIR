@@ -1,0 +1,11 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+AAA (3A)	SKSKALAALAWALAKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	31400		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+GAA	SKSKALGALAWALAKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	31000		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+AGA	SKSKALAALGWALAKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	30800		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+AAG	SKSKALAALAWALGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	31200		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+GGA	SKSKALGALGWALAKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	30800		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+GAG	SKSKALGALAWALGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	30000		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+AGG	SKSKALAALGWALGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	30500		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+GGG (3G)	SKSKALGALGWALGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	28900		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+3G3I	SKSKAIGAIGWAIGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	29400		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
+3G3V	SKSKAVGAVGWAVGKSKSKS			20	7.0	25.0	0.0277	minus_theta222_10mM_SDS	29100		deg cm2 dmol-1	Table I	10 mM sodium phosphate;NaCl 0.01 M;25-50 uM (amino acid analysis);printed; mean of 6 scans;10 mM SDS
