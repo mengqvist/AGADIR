@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Ac-(AAKAA)4Y-NH2	AAKAAAAKAAAAKAAAAKAAY	Ac	Am	21	7.0	5.0	1.0089	minus_theta222	27500		deg cm2 dmol-1	text	NaCl 1 M;5 mM sodium phosphate;pH_assumed_7.0 (CD pH not stated in the paper);printed (data not shown);paper: no titratable groups with pKa 1-5, stability pH-independent there

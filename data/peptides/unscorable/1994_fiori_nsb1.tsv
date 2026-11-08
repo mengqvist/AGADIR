@@ -1,0 +1,6 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+3K	AAACKACAAKAAAAKA	Ac	Am	16	7.1	1.0		minus_theta222	23000		deg cm2 dmol-1	Table II	5 mM MOPS;printed;C4, C7 = Cys-S-S-MTSSL nitroxide spin labels (not natural residues);0.5-1.5 mM (ESR samples; CD concentration not stated)
+RKK	AAACRACAAKAAAAKA	Ac	Am	16	7.1	1.0		minus_theta222	23500		deg cm2 dmol-1	Table II	5 mM MOPS;printed;C4, C7 = Cys-S-S-MTSSL nitroxide spin labels (not natural residues);0.5-1.5 mM (ESR samples; CD concentration not stated)
+KRK	AAACKACAARAAAAKA	Ac	Am	16	7.1	1.0		minus_theta222	26000		deg cm2 dmol-1	Table II	5 mM MOPS;printed;C4, C7 = Cys-S-S-MTSSL nitroxide spin labels (not natural residues);0.5-1.5 mM (ESR samples; CD concentration not stated)
+KKR	AAACKACAAKAAAARA	Ac	Am	16	7.1	1.0		minus_theta222	28000		deg cm2 dmol-1	Table II	5 mM MOPS;printed;C4, C7 = Cys-S-S-MTSSL nitroxide spin labels (not natural residues);0.5-1.5 mM (ESR samples; CD concentration not stated)
+3R	AAACRACAARAAAARA	Ac	Am	16	7.1	1.0		minus_theta222	30000		deg cm2 dmol-1	Table II	5 mM MOPS;printed;C4, C7 = Cys-S-S-MTSSL nitroxide spin labels (not natural residues);0.5-1.5 mM (ESR samples; CD concentration not stated)

@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	minus_theta222	3790		deg cm2 dmol-1	Table 2	10 mM potassium phosphate;printed 10.8 % (Chen 1974) x 35,100 (paper's 100 % for N = 23);50-800 uM (spectra concentration-independent);termini not stated (Boc/HF synthesis): stored free

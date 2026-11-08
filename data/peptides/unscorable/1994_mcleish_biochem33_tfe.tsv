@@ -1,0 +1,7 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_TFE10	16.6		percent	Table 2	printed (Chen 1974, -35,100 max);10 % TFE
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_TFE20	39.4		percent	Table 2	printed (Chen 1974, -35,100 max);20 % TFE
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_TFE30	53.0		percent	Table 2	printed (Chen 1974, -35,100 max);30 % TFE
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_TFE40	57.1		percent	Table 2	printed (Chen 1974, -35,100 max);40 % TFE
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_TFE50	55.8		percent	Table 2	printed (Chen 1974, -35,100 max);50 % TFE
+LYS(59-81)	TKDEAEKLFNQDVDAAVRGILRN			23	4.8	15.0	0.0101	helix_percent_chen_SDS200mM	32.0		percent	Table 2	printed (Chen 1974, -35,100 max);200 mM SDS

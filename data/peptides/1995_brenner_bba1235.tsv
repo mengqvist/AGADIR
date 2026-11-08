@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+SM-BC3	LNAVNTYATLAKAVLDAIQN		Am	20	7.2	20.0	0.02	minus_theta222	7790	200	deg cm2 dmol-1	text	10 mM sodium phosphate;0.3 mg/ml (mass, mean residue mass 115);recovered from the printed 18 % with the paper's % = (-theta - 2340)/30300;amphipathic pore-forming peptide: association not tested

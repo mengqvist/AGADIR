@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+93-112	AKTKLEEVRLDLDSDKTKLK	Ac	Am	20	2.6	25.0	0.0148	minus_theta222	5300		deg cm2 dmol-1	Fig. 2	20 mM potassium phosphate;50 uM;digitised: no-TFE spectrum at 222 nm (+-0.3e3; annotation arrow nearby);text: residual helix 'about 15%'

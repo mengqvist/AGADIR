@@ -1,0 +1,10 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+S00	DTASDAAAAAALTAANAKAAAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	36100		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 98 % helix, Tm 27.7 C;concentration by amino acid analysis (+-5 %);reprint=1992_wen_jbc267 (Table III, pH 8.5, 36089)
+S01	DTASDAAAAAALTAANAKAAAALTAENAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	33500		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 90 % helix, Tm 19.3 C;concentration by amino acid analysis (+-5 %)
+S14(2)	DTASDAAAAAALTAANAKAAAELTAANAAAAAAATAK		Am	37	8.5	1.0	0.1	minus_theta222	35900		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 97 % helix, Tm 22.8 C;concentration by amino acid analysis (+-5 %)
+S14(1)	TASDAAAAAALTAANAKAAAELTAANAAAAAAATAK		Am	36	8.5	1.0	0.1	minus_theta222	37800		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 103 % helix, Tm 22.0 C;concentration by amino acid analysis (+-5 %)
+S33	DTASDAAAAAALTAANAKAAAELTAANAAAAAAATAA		Am	37	8.5	1.0	0.1	minus_theta222	38700		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 106 % helix, Tm 25.4 C;concentration by amino acid analysis (+-5 %)
+S34	DTASDAAAAAALTAANAKAAAELTAANAAAAAAATAD		Am	37	8.5	1.0	0.1	minus_theta222	33700		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 91 % helix, Tm 20.8 C;concentration by amino acid analysis (+-5 %)
+S35	ATASDAAAAAALTAANAKAAAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	36500		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 99 % helix, Tm 24.1 C;concentration by amino acid analysis (+-5 %)
+S36	RTASDAAAAAALTAANAKAAAELTAANAAAAAAATAR		Am	37	8.5	1.0	0.1	minus_theta222	38300		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 105 % helix, Tm 25.5 C;concentration by amino acid analysis (+-5 %)
+S32	RTASDAAAAAALTAANAKAAAELTAANAAAAAAATAD		Am	37	8.5	1.0	0.1	minus_theta222	30000		deg cm2 dmol-1	Table II	0.1 M ammonium bicarbonate;printed;paper 80 % helix, Tm 17.2 C;concentration by amino acid analysis (+-5 %)

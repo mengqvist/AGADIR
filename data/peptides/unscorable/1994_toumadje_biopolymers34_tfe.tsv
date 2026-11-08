@@ -1,0 +1,9 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+HHH	VAEAKVAEAKVAEAK	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	30670		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -9.3;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+III	TSDSRTSDSRTSDSR	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	5610		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -1.7;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+HII	VAEAKTSDSRTSDSR	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	12860		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -3.9;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+IIH	TSDSRTSDSRVAEAK	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	10220		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -3.1;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+IHI	TSDSRVAEAKTSDSR	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	15830		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -4.8;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+HHI	VAEAKVAEAKTSDSR	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	21770		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -6.6;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+IHH	TSDSRVAEAKVAEAK	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	21110		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -6.4;x 3298;T_assumed_22C (measurement temperature not stated in the paper)
+HIH	VAEAKTSDSRVAEAK	Ac	Am	15	7.0	22.0		minus_theta222_80pct_TFE	18800		deg cm2 dmol-1	Table II	80 % TFE;printed Delta-eps222 -5.7;x 3298;T_assumed_22C (measurement temperature not stated in the paper)

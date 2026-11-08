@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+HM	AEAAAKEAWAKEAAAKA	Ac	Am	17	7.5	20.0	0.0023	minus_theta222	13500	1750	deg cm2 dmol-1	text	1 mM phosphate;recovered from the text's '~30%' with the paper's pair (-38,000 / -3,000);uM range, concentration-independent;Trp9 (fluorescence probe)

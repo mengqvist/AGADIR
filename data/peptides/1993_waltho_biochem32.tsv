@@ -1,0 +1,8 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	77.0	0.001	minus_theta222	4170		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	37.0	0.001	minus_theta222	4840		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	22.0	0.001	minus_theta222	6000		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	17.0	0.001	minus_theta222	6700		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	11.0	0.001	minus_theta222	7750		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-H	GADAQGAMNKALELFRKDIAAKYKELG	Ac	Am	27	5.08	5.0	0.001	minus_theta222	9180		deg cm2 dmol-1	Fig. 1a	1 mM sodium phosphate;14.5 uM;digitised: spectrum crossed at 222 nm (+-0.1e3)
+Mb-G	IKYLEFISQAIIHVLHSR	Ac	Am	18	4.92	5.0	0.001	minus_theta222	3000		deg cm2 dmol-1	text	1 mM sodium phosphate (Fig. 1b conditions);low concentration (monomer, 14-500 uM);printed: '[theta]222 = -3000 ... at 278 K, corresponding to less than 10% helix'
