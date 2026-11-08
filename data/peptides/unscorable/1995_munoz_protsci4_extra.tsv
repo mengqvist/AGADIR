@@ -1,0 +1,12 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+ComA-1	DHPAVMEGTKTILETDSNLS			20	7.0	5.0		minus_theta222_30pct_TFE	9262		deg cm2 dmol-1	Table 1	30 % TFE;printed;same value as the row above it in another peptide (ComA-1/Ara-2 -9262, ComA-3/Ara-3 -15,683): possible typesetting duplicate
+ComA-2	EPSEQFIKQHDFSSY			15	7.0	5.0		minus_theta222_30pct_TFE	26203		deg cm2 dmol-1	Table 1	30 % TFE;printed
+ComA-3	VNGMELSKQILQENPH			16	7.0	5.0		minus_theta222_30pct_TFE	15683		deg cm2 dmol-1	Table 1	30 % TFE;printed;same value as the row above it in another peptide (ComA-1/Ara-2 -9262, ComA-3/Ara-3 -15,683): possible typesetting duplicate
+ComA-4	EVEDYFEEAIRAGLH			15	2.5	5.0		minus_theta222_30pct_TFE	31343		deg cm2 dmol-1	Table 1	30 % TFE;printed
+ComA-5	TESKEKITQYIYHVLNGEIL			20	7.0	5.0	0.0089	minus_theta222	1219		deg cm2 dmol-1	Table 1	5 mM phosphate;free termini;printed;paper %Hel222 4.0;10 uM; spectrum concentration-dependent at every condition tried (association)
+ComA-5	TESKEKITQYIYHVLNGEIL			20	7.0	5.0		minus_theta222_30pct_TFE	18786		deg cm2 dmol-1	Table 1	30 % TFE;printed
+Ara-2	RFRAVTSAYYRGAVG			15	7.0	5.0		minus_theta222_30pct_TFE	9262		deg cm2 dmol-1	Table 1	30 % TFE;printed;same value as the row above it in another peptide (ComA-1/Ara-2 -9262, ComA-3/Ara-3 -15,683): possible typesetting duplicate
+Ara-3	TRRTTFESVGRWLDELKIHSD			21	7.0	5.0		minus_theta222_30pct_TFE	15683		deg cm2 dmol-1	Table 1	30 % TFE;printed;same value as the row above it in another peptide (ComA-1/Ara-2 -9262, ComA-3/Ara-3 -15,683): possible typesetting duplicate
+Ara-4	AVSVEEGKALAEEEGLF			17	7.0	5.0	0.0089	minus_theta222	456		deg cm2 dmol-1	Table 1	5 mM phosphate;free termini;printed;paper %Hel222 2.0;10 uM; spectrum concentration-dependent at every condition tried (association)
+Ara-4	AVSVEEGKALAEEEGLF			17	7.0	5.0		minus_theta222_30pct_TFE	11011		deg cm2 dmol-1	Table 1	30 % TFE;printed
+Ara-5	STNVKTAFEMVILDIYNNV			19	7.0	5.0		minus_theta222_30pct_TFE	14365		deg cm2 dmol-1	Table 1	30 % TFE;printed

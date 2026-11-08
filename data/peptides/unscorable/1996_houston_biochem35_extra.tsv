@@ -1,0 +1,11 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+2EKI linear	EIEALKKEIEALKK	Ac	Am	14	7.0	20.0	0.1887	minus_theta222	18600		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;data taken from Houston et al. 1995 (paper's footnote e);concentration-dependent (dimer; Fig. 2 -9.7e3 at low c to -18.5e3)
+2EKI lactam	EIEALKKEIEALKK	Ac	Am	14	7.0	20.0	0.1887	minus_theta222	30350		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;nonstandard: i,i+4 lactam bridges Glu3-Lys7 and Glu10-Lys14
+2EKI lactam	EIEALKKEIEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	32150		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE;nonstandard: lactam bridges
+2EKV lactam	EVEALKKEVEALKK	Ac	Am	14	7.0	20.0	0.1887	minus_theta222	24500		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;nonstandard: i,i+4 lactam bridges Glu3-Lys7 and Glu10-Lys14
+2EKV lactam	EVEALKKEVEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	31100		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE;nonstandard: lactam bridges
+2EKA lactam	EAEALKKEAEALKK	Ac	Am	14	7.0	20.0	0.1887	minus_theta222	29900		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;nonstandard: i,i+4 lactam bridges Glu3-Lys7 and Glu10-Lys14
+2EKA lactam	EAEALKKEAEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	31500		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE;nonstandard: lactam bridges
+2EKI linear	EIEALKKEIEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	30000		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE
+2EKV linear	EVEALKKEVEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	27500		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE
+2EKA linear	EAEALKKEAEALKK	Ac	Am	14	7.0	20.0		minus_theta222_50pct_TFE	28700		deg cm2 dmol-1	Table 1	50 mM KH2PO4 + 100 mM KCl;750 uM (amino acid analysis);printed;50 % TFE

@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+41-60	QATNRNTDGSTDYGILQINS	Ac	Am	20	2.0	25.0	0.0187	minus_theta222	154	40	deg cm2 dmol-1	Table 1	45 mM sodium phosphate;printed 0.5 % (eq 1 max -30800);error +-25 % of the value (Table 1 footnote);monomeric peptide at low concentration (Table 1 footnote a; associates > 30 uM at pH < 4);Ac/NH2 per Methods and the printed mass 2209.3
