@@ -3624,5 +3624,18 @@
     "source_table": "Table II: 2 M Na2SO4 and 4 M NaClO4 columns (monomers and dimers) and the dimer no-salt column.",
     "reason_unscorable": "Na2SO4 / NaClO4 (not NaCl) and disulfide-bridged dimers.",
     "n_data_rows": 18
+  },
+  "1990_vita_ijppr35": {
+    "citation": "Vita, C., Dalzoppo, D., De Filippis, V., Longhi, R., Manera, E., Pucci, P. & Fontana, A. (1990). Synthesis and conformational studies of peptides encompassing the carboxy-terminal helix of thermolysin. International Journal of Peptide and Protein Research 35, 396-405.",
+    "source_pdf": "doc/1990_vita_Synthesis-and-conformational-studies-of-peptides-encompassing-the-carboxy-terminal-helix-of-thermolysin.pdf",
+    "conditions_quote": "Text: 'As seen in Fig. 5, the CD spectrum of the peptide in 5 mM Tris-HCl buffer, 0.1 M NaCl, pH 7.5, is indicative of a polypeptide chain in random coil conformation ([theta]222nm -1700 +- 300 deg cm2 dmol-1) (54, 57). The CD spectrum of the fragment was not changed when measurements were performed at 4 C, nor by adding to the buffer 1 M NaCl or 0.5 M Na2SO4.' Methods: concentrations by quantitative amino acid analysis or, for Tyr peptides, Tyr absorbance; no measurement temperature is stated for the CD.",
+    "conditions_verified_against_source": true,
+    "source_table": "Text (Results): the printed -1700 +- 300 and the two 'not changed' statements.",
+    "sequence_note": "Fig. 1 and abstract: Tyr-Gly-Ser-Thr-Ser-Gln-Glu-Val-Ala-Ser-Val-Lys-Gln-Ala-Phe-Asp-Ala-Val-Gly-Val-Lys (thermolysin 296-316; Merrifield chloromethyl resin -> free acid). Residues 299-316 agree with Jimenez 1993.",
+    "temperature_assumption": "Owner, 2026-11-08: stored at an assumed 22 C (flag T_assumed_22C) because the paper states no CD temperature; the 4 C row uses the stated 4 C but carries the 22 C value per the text.",
+    "conversion_quote": "None (coil by the paper); stored theta converts on the common frame (Scholtz with T).",
+    "ionic_strength_derivation": "0.1 M NaCl + 5 mM Tris-HCl at pH 7.5 (~0.8 protonated) = 0.1025 M; + 0.9 M NaCl = 1.0025 M.",
+    "why_it_matters": "A natural thermolysin 21-mer (Tyr296, Phe310) that is coil in water at neutral pH, also its 299-316 piece in Jimenez 1993 (6 % at pH 2.5, 22 C) - a cross-lab coil check.",
+    "n_data_rows": 3
   }
 }
