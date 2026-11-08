@@ -1,9 +1,7 @@
 {
   "_provenance": {
-    "citation": "Munoz, V. & Serrano, L. (1997). Development of the multiple sequence approximation within the AGADIR model of alpha-helix formation: comparison with Zimm-Bragg and Lifson-Roig formalisms. Biopolymers. Volume and pages not legible in the copy under doc/.",
-    "doi": "10.1002/(SICI)1097-0282(19970415)41:5<495::AID-BIP2>3.0.CO;2-H",
-    "doi_note": "FROM validation.py's docstring, not printed in the copy under doc/. Internally consistent: it encodes Biopolymers vol. 41, issue 5, p. 495, 1997-04-15, and the paper's running text shows p. 505 and 'Received 16 April 1996'. Not independently confirmed.",
-    "source_text": "doc/1997_munoz_development-of-the-multiple-sequence-approximation-within-the-agadir-model-of-α-helix-formation.txt",
+    "citation": "Muñoz, V. & Serrano, L. (1997). Development of the multiple sequence approximation within the AGADIR model of α-helix formation: Comparison with Zimm-Bragg and Lifson-Roig formalisms. Biopolymers 41, 495-509.",
+    "doi": "10.1002/(sici)1097-0282(19970415)41:5<495::aid-bip2>3.0.co;2-h",
     "figure": "Figure 4A-C",
     "conditions_verified_against_source": false,
     "temperature_C": 0.0,

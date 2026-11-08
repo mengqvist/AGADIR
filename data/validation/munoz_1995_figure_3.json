@@ -1,9 +1,7 @@
 {
   "_provenance": {
-    "citation": "Munoz, V. & Serrano, L. (1995). Elucidating the folding problem of helical peptides using empirical parameters. III. Temperature and pH dependence. J. Mol. Biol. 245, 297-308.",
+    "citation": "Muñoz, V. & Serrano, L. (1995). Elucidating the Folding Problem of Helical Peptides using Empirical Parameters. III. Temperature and pH Dependence. Journal of Molecular Biology 245, 297-308.",
     "doi": "10.1006/jmbi.1994.0024",
-    "doi_note": "FROM validation.py's docstring. CAUTION, UNRESOLVED: this validation data is from paper III (J. Mol. Biol. 245, 297-308, 'Temperature and pH Dependence'), but paper II (245, 275-296) is the immediately preceding article and a 1994-numbered DOI could belong to either. Confirm the DOI resolves to paper III before relying on it.",
-    "source_text": "doc/1995_munoz_elucidating-the-folding-problem-of-helical-peptides-using-empirical-parameters.-iii.txt",
     "figure": "Figure 3A-C, 3E (Munoz & Serrano 1995-III) + Scholtz et al. 1991 Fig. 2 (six lengths) + Marqusee & Baldwin 1987 Fig. 3a (two peptides); the NPY panels 3D were removed (see removed_panels)",
     "conditions_verified_against_source": true,
     "temperature_C": null,

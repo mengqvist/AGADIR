@@ -1,9 +1,7 @@
 {
   "_provenance": {
-    "citation": "Lacroix, E., Viguera, A. R. & Serrano, L. (1998). Elucidating the folding problem of alpha-helices: local motifs, long-range electrostatics, ionic-strength dependence and prediction of NMR parameters. J. Mol. Biol. 284, 173-191.",
+    "citation": "Lacroix, E., Viguera, A.R. & Serrano, L. (1998). Elucidating the folding problem of α-helices: local motifs, long-range electrostatics, ionic-strength dependence and prediction of NMR parameters. Journal of Molecular Biology 284, 173-191.",
     "doi": "10.1006/jmbi.1998.2145",
-    "doi_note": "VERIFIED: matches the paper's own 'Article No. mb982145' (Academic Press article numbers map to 10.1006/jmbi.YYYY.NNNN). Also present in validation.py's docstring.",
-    "source_text": "doc/1998_lacroix_elucidating-the-folding-problem-of-aaa-helices.txt",
     "figure": "Figure 3B",
     "conditions_verified_against_source": true,
     "temperature_C": 5.0,
