@@ -123,8 +123,8 @@ class AGADIR(object):
         # check for valid temperature
         if not isinstance(T, (float, int)):
             raise ValueError("Temperature must be a number")
-        if T < 0.0:
-            raise ValueError("Temperature must be above zero degrees Celsius")
+        if T <= -273.15:   # below 0 C is allowed (supercooled / salted samples); see utils.is_valid_conditions
+            raise ValueError("Temperature must be above absolute zero (-273.15 degrees Celsius)")
 
         # check for valid molarity
         if not isinstance(M, (float, int)):

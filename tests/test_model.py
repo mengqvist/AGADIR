@@ -36,6 +36,9 @@ def test_invalid_model_parameters():
     
     with pytest.raises(ValueError):
         AGADIR(T=-274)  # Below absolute zero
+
+    with pytest.raises(ValueError):
+        AGADIR(T=-273.15)  # Absolute zero itself
         
     with pytest.raises(ValueError):
         AGADIR(M=-1)  # Negative molarity
@@ -147,3 +150,26 @@ def test_short_peptide_with_caps_is_accepted():
 def test_high_ionic_strength_is_accepted():
     """Measured data reach 4.8 M NaCl (Huyghues-Despointes 1993)."""
     AGADIR(method="1s", T=0.0, M=4.8, pH=7.0).predict("AAAAAAAAAA", ncap="Ac", ccap="Am")
+
+
+def test_subzero_temperatures_are_accepted():
+    """Samples are measured below 0 C (supercooled or salted, e.g. Merutka et al. 1989 down to -30.5 C in 5 M NaCl): the
+    model and the energy calculator accept them, and the prediction is continuous through 0 C."""
+    from pyagadir.energies import EnergyCalculator
+    seq = "AEAAAKEAAAKEAAAKA"
+    model = AGADIR(T=-30.5, M=5.0)
+    assert model.T_celsius == -30.5
+    EnergyCalculator(seq=seq, i=2, j=10, pH=7.0, T=-10.0, ionic_strength=0.1, ncap="Ac", ccap="Am")
+    h = {T: AGADIR(T=T, M=0.1).predict(seq, ncap="Ac", ccap="Am").percent_helix for T in (-10.0, -0.01, 0.0, 0.01)}
+    assert all(0 <= v <= 100 for v in h.values())
+    assert abs(h[-0.01] - h[0.0]) < 0.05 and abs(h[0.01] - h[0.0]) < 0.05
+    assert h[-10.0] > h[0.0]   # an Ala-based helix keeps gaining helicity on cooling below 0 C
+
+
+def test_energy_conditions_bounds():
+    """is_valid_conditions: temperature above absolute zero and at most 140 C."""
+    from pyagadir.utils import is_valid_conditions
+    is_valid_conditions(7.0, -25.0, 0.1)
+    for T in (-273.15, -300.0, 141.0):
+        with pytest.raises(ValueError):
+            is_valid_conditions(7.0, T, 0.1)

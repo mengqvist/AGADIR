@@ -51,8 +51,10 @@ def is_valid_conditions(pH: float, T: float, ionic_strength: float) -> None:
         raise ValueError("pH must be between 0 and 14.")
     if not isinstance(T, (int, float)):
         raise ValueError("Temperature must be a number.")
-    if not 0 <= T <= 140:
-        raise ValueError("Temperature must be between 0 and 140.")
+    # Lower bound: absolute zero only. Supercooled and salted samples are measured below 0 C (Merutka et al. 1989, down to
+    # -30.5 C in 5 M NaCl); every temperature term works in kelvin, so nothing changes at 0 C.
+    if not -273.15 < T <= 140:
+        raise ValueError("Temperature must be above absolute zero (-273.15 C) and at most 140 C.")
     if not isinstance(ionic_strength, (int, float)):
         raise ValueError("Ionic strength must be a number.")
     # Upper bound 10.0 M: measured data reach 4.8 M NaCl (Huyghues-Despointes 1993).  The
