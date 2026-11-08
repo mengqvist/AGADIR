@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+BPTI 1-15	RPDFSLEPPYTGPSK		Am	15	7.0	0.0	0.0018	minus_theta222	90		deg cm2 dmol-1	Table 1	1 mM phosphate (Methods);273 K;printed; paper <1 %;Cys -> Ser
+BPTI 16-28	ARIIRYFYNAKAG	Ac	Am	13	7.0	0.0	0.0018	minus_theta222	1010		deg cm2 dmol-1	Table 1	1 mM phosphate (Methods);273 K;printed; paper 3 %;Cys -> Ser
+BPTI 29-44	LSQTFVYGGSRAKRNN	Ac	Am	16	7.0	0.0	0.0018	minus_theta222	1250		deg cm2 dmol-1	Table 1	1 mM phosphate (Methods);273 K;printed; paper 4 %;Cys -> Ser
+BPTI 45-58	FKSAEDSMRTSGGA	Ac		14	7.0	0.0	0.0018	minus_theta222	1600		deg cm2 dmol-1	Table 1	1 mM phosphate (Methods);273 K;printed; paper 5 %;Cys -> Ser

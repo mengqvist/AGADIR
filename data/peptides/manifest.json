@@ -3043,14 +3043,14 @@
     "conditions_quote": "Table III footnote: 'All solvents except those at pH 2 and 10 contained 10 mM acetate buffer, pH 5.0. The mean residue ellipticity, [theta], has the units degrees centimeter squared per decimole x 10^-3. The thermal isodichroic point, TIDP, has the units nanometers. The concentration of 2,2,2-trifluoroethanol, TFE, is expressed in mole percent. The values for peptide VI were obtained from Mitchinson and Baldwin (1986) and those for peptide III from Shoemaker et al. (1987).' Fig. 4: 'All measurements were obtained by using a cell with an optical path of 10 mm and a solution containing 45 uM peptide in 0.1 M NaCl and 1 mM each of citrate, phosphate, and borate buffers.' Fig. 5: 'All solutions contained between 21 and 120 uM peptide, 5 M NaCl, and 10 mM acetate buffer, pH 5.0.' Fig. 6: 'All solutions contained between 182 and 190 uM peptide, 10 mM acetate, and the indicated concentrations of guanidinium chloride, GuHCl, adjusted to pH 5. ... All measurements were made in a cell having an optical path of 1 mm.' Methods: Aviv 60DS; concentration by ninhydrin after base hydrolysis; 'The dichroic spectrum of each peptide was independent of concentration over the range 5-235 uM.'",
     "conditions_verified_against_source": true,
     "sequence_note": "Text and Table I: AAAKF = 'acetylAETAAAKFLRQHMamide', SSSRY = 'acetylAETSSSRYLRQHMamide' (C-peptide analogues; Met13 kept as Met, not homoserine); FAB-MS [M+H]+ 1515 (AAAKF) and 1607 / [M+Na]+ 1629 (SSSRY).",
-    "source_table": "Table III (2 C rows: 0.1 M NaCl pH 2/5/10, 5 M NaCl pH 5; printed), Fig. 4A (pH at 2 C), Fig. 4B (AAAKF vs T at pH 10.6), Fig. 5A (vs T in 5 M NaCl, -30 to 80 C); digitised. Other Table III rows, Fig. 6 and the GuHCl coil limit are in unscorable/1989_merutka_biochem28_cosolvent. Fig. 5A rows below 0 C are in unscorable/1989_merutka_biochem28_subzero.",
+    "source_table": "Table III (2 C rows: 0.1 M NaCl pH 2/5/10, 5 M NaCl pH 5; printed), Fig. 4A (pH at 2 C), Fig. 4B (AAAKF vs T at pH 10.6), Fig. 5A (vs T in 5 M NaCl, -30 to 80 C); digitised. Other Table III rows, Fig. 6 and the GuHCl coil limit are in unscorable/1989_merutka_biochem28_cosolvent. Fig. 5A includes the seven points below 0 C (5 M NaCl; flag subzero), scored since the model accepts T < 0 C.",
     "conversion_quote": "None applied. Fig. 5 legend (van't Hoff analysis only): 'assuming a two-state transition having a limiting value for the coil form of -4400 and 4700 for peptides SSSRY and AAAKF, respectively, and a limiting value for the helical form of -38 500 for both peptides.' Recorded, not applied: theta rows convert on the common frame (Scholtz with T).",
     "ionic_strength_derivation": "DERIVED: stated NaCl + the stated buffer at the row's pH (n360_digitise.buffer_I): Table III pH 5 and Fig. 5 with 10 mM acetate; Table III pH 2/10 NaCl only; Fig. 4 with 1 mM each citrate, phosphate, borate.",
     "transcription_method": "Table III: text layer, checked on the page render. Figures: scanned print at 400 dpi (reasoning/evidence/scripts/n360_merutka1989.py with n360_digitise.py), axes from the tick labels (residual <= 115 deg on Fig. 4's three labels), markers after a disk-11 opening, series by fill; merged blobs near the Fig. 4A minimum and above 25 C in Fig. 5A read by eye on gridded zooms (flagged +-0.2e3).",
     "validation": "Fig. 4A at pH 2 and ~9.5-10 reproduces Table III within 0.2e3 (AAAKF -10.89 / -10.57 vs -10.9 / -10.5; SSSRY -5.04 / -4.45 vs -5.2 / -4.6). At pH 5 SSSRY agrees (-8.72 vs -8.8) but AAAKF's Fig. 4A minimum reads -16.5e3 against Table III's -14.8e3 (Table III's pH-5 rows carry 10 mM acetate, Fig. 4 1 mM citrate/phosphate/borate; the three markers merge into one blob whose extent bounds them to -15.9..-16.8).",
     "values_note": "Table III values as printed (x 10^3, sign flipped to minus_theta222). Figure values read to about +-100 deg (+-200 flagged); pH rounded to 0.05, T to 0.5 C. Fig. 5A rows below 0 C are measured (5 M NaCl lowers the freezing point; flag subzero).",
     "why_it_matters": "Two C-peptide analogues differing in five residues incl. Phe8 vs Tyr8, measured at 2 C across pH, at pH 10.6 across T, and in 5 M NaCl from -30 to 80 C; their high-temperature limits (-4.4 to -6.1e3 at > 65 C) are a composition-dependent coil baseline far below the common frame's +640 - 45T.",
-    "n_data_rows": 51
+    "n_data_rows": 58
   },
   "unscorable/1989_merutka_biochem28_cosolvent": {
     "citation": "Merutka, G. & Stellwagen, E. (1989). Analysis of peptides for helical prediction. Biochemistry 28, 352-357.",
@@ -3181,19 +3181,6 @@
     "caution": "Absolute scale: the 0 mol % Ala6 Hb (1.284) and Thr3 Hg (1.144) lie ~0.09 ppm below Rico et al. 1986's fitted coil shifts (1.372, 1.239; TSP, 1 M NaCl, pD 5.4) although helix shifts both downfield; a referencing offset of this size between the two papers is likely. TFE-induced changes are unaffected.",
     "why_it_matters": "The NMR half of a same-laboratory CD/NMR pair on the internally aromatic S-peptide: Nelson & Kallenbach 1986 (`1986_nelson_proteins1`, Fig. 4) measured [theta]222 at the same 0 C, pH* 2.07, 0.1 M NaCl / 0.01 M HCl solvent and the same TFE levels.",
     "n_data_rows": 235
-  },
-  "unscorable/1989_merutka_biochem28_subzero": {
-    "citation": "Merutka, G. & Stellwagen, E. (1989). Analysis of peptides for helical prediction. Biochemistry 28, 352-357.",
-    "doi": "10.1021/bi00427a048",
-    "conditions_quote": "Table III footnote: 'All solvents except those at pH 2 and 10 contained 10 mM acetate buffer, pH 5.0. The mean residue ellipticity, [theta], has the units degrees centimeter squared per decimole x 10^-3. The thermal isodichroic point, TIDP, has the units nanometers. The concentration of 2,2,2-trifluoroethanol, TFE, is expressed in mole percent. The values for peptide VI were obtained from Mitchinson and Baldwin (1986) and those for peptide III from Shoemaker et al. (1987).' Fig. 4: 'All measurements were obtained by using a cell with an optical path of 10 mm and a solution containing 45 uM peptide in 0.1 M NaCl and 1 mM each of citrate, phosphate, and borate buffers.' Fig. 5: 'All solutions contained between 21 and 120 uM peptide, 5 M NaCl, and 10 mM acetate buffer, pH 5.0.' Fig. 6: 'All solutions contained between 182 and 190 uM peptide, 10 mM acetate, and the indicated concentrations of guanidinium chloride, GuHCl, adjusted to pH 5. ... All measurements were made in a cell having an optical path of 1 mm.' Methods: Aviv 60DS; concentration by ninhydrin after base hydrolysis; 'The dichroic spectrum of each peptide was independent of concentration over the range 5-235 uM.'",
-    "conditions_verified_against_source": true,
-    "sequence_note": "Text and Table I: AAAKF = 'acetylAETAAAKFLRQHMamide', SSSRY = 'acetylAETSSSRYLRQHMamide' (C-peptide analogues; Met13 kept as Met, not homoserine); FAB-MS [M+H]+ 1515 (AAAKF) and 1607 / [M+Na]+ 1629 (SSSRY).",
-    "source_table": "Fig. 5A (5 M NaCl, 10 mM acetate pH 5.0): the seven points below 0 C (AAAKF -30.5, -24.5, -12.5, -1.0 C; SSSRY -24.0, -14.5, -8.0 C).",
-    "reason_unscorable": "Measured below 0 C (5 M NaCl solution); the model rejects temperatures at or below 0 C. Otherwise as 1989_merutka_biochem28 Fig. 5A (same digitisation, same flags).",
-    "ionic_strength_derivation": "DERIVED: 5 M NaCl + 10 mM acetate at pH 5.0 (n360_digitise.buffer_I).",
-    "transcription_method": "Table III: text layer, checked on the page render. Figures: scanned print at 400 dpi (reasoning/evidence/scripts/n360_merutka1989.py with n360_digitise.py), axes from the tick labels (residual <= 115 deg on Fig. 4's three labels), markers after a disk-11 opening, series by fill; merged blobs near the Fig. 4A minimum and above 25 C in Fig. 5A read by eye on gridded zooms (flagged +-0.2e3).",
-    "values_note": "Table III values as printed (x 10^3, sign flipped to minus_theta222). Figure values read to about +-100 deg (+-200 flagged); pH rounded to 0.05, T to 0.5 C. Fig. 5A rows below 0 C are measured (5 M NaCl lowers the freezing point; flag subzero).",
-    "n_data_rows": 7
   },
   "1991_precheur_ejb196": {
     "citation": "Prêcheur, B., Siffert, O., Bârzu, O. & Craescu, C.T. (1991). NMR and circular dichroic studies on the solution conformation of a synthetic peptide derived from the calmodulin-binding domain of Bordetella pertussis adenylate cyclase. European Journal of Biochemistry 196, 67-72.",
@@ -3536,11 +3523,11 @@
     "doi": "10.1021/bi00039a019",
     "conditions_verified_against_source": true,
     "conditions_quote": "'All cysteine residues were replaced by serine; the termini corresponding to internal positions were blocked with acetyl or amide groups at the N- and C-termini, respectively.' 'The CD samples were buffered with 1 mM phosphate buffer at pH 7.0 prior to adding the TFE. CD measurements were made at 273 K'. Fig. 1: '0.5 mM phosphate buffer, pH 7.0, and the temperature 273 K' (50 % TFE). Table 1 footnote: '% alpha = 100(theta222/theta222max), theta222max = -40000[1 - (2.5/n)]'. 29-44 was resynthesised with the N-acetyl missing in Kemmink 1993.",
-    "source_table": "Table 1 (no TFE and 50 % TFE).",
+    "source_table": "Table 1, 50 % TFE; the water values are in 1995_kemmink_biochem34.",
     "sequence_note": "BPTI RPDFCLEPPYTGPCKARIIRYFYNAKAGLCQTFVYGGCRAKRNNFKSAEDCMRTCGGA with Cys5/14/30/38/51/55 -> Ser; P1-15 free N-terminus (BPTI's own), C-amide; P45-58 Ac, free C-terminus (BPTI's own).",
     "key_values": "Water at 0 C: -0.09/-1.01/-1.25/-1.60e3 (all <= 5 %); the aromatic-rich 16-28 (Tyr21-Phe22-Tyr23) and 29-44 (Phe33, Tyr35) sit at -1.0/-1.25e3; the frame coil at 0 C is +0.64e3.",
-    "reason_unscorable": "273 K (0 C): the model rejects T <= 0 C; TFE rows.",
-    "n_data_rows": 8
+    "reason_unscorable": "50 % (v/v) TFE (the model has no cosolvent term).",
+    "n_data_rows": 4
   },
   "1994_mcleish_biochem33": {
     "citation": "McLeish, M.J., Nielsen, K.J., Najbar, L.V., Wade, J.D., Lin, F., Doughty, M.B. & Craik, D.J. (1994). Conformation of a Peptide Corresponding to T4 Lysozyme Residues 59-81 by NMR and CD Spectroscopy. Biochemistry 33, 11174-11183.",
@@ -3613,7 +3600,7 @@
     "validation": "Mb-H 0 C crossing -10.74e3 vs the text's -11,000; Shin 1993 (stored) Mb-H27 at 5 C, pH 5.0 by eye 9.85e3 vs this 9.18e3 (different measurement).",
     "transcription_method": "n380_figs.waltho: column 222 nm (+-3 px agree within 0.05e3) on a 400-dpi render; labelled ticks; legend order top to bottom.",
     "why_it_matters": "The open N370 data request (Shin 1993's companion): a natural 27-mer melt 5-77 C (~30 % at 0 C) with Phe138/Tyr146 and a same-paper NMR shift table at 5 C.",
-    "n_data_rows": 7
+    "n_data_rows": 8
   },
   "unscorable/1993_waltho_biochem32_extra": {
     "citation": "Waltho, J.P., Feher, V.A., Merutka, G., Dyson, H.J. & Wright, P.E. (1993). Peptide models of protein folding initiation sites. 1. Secondary structure formation by peptides corresponding to the G- and H-helixes of myoglobin. Biochemistry 32, 6337-6347.",
@@ -3622,8 +3609,8 @@
     "conditions_quote": "Fig. 1: '(a) Mb-H, 14.5 uM in 1 mM sodium phosphate buffer, pH 5.08, in a 10-mm cell. (b) Mb-G, 16.9 uM in 1 mM sodium phosphate buffer, pH 4.92' (curves 77/37/22/17/11/5/0 C and 0/5/10/17/27/37/47/60 C). Text: 'The CD spectrum is independent of concentration for Mb-H over the concentration range 100 uM to 1 mM and for Mb-G over the concentration range 14-500 uM. For low concentrations of Mb-H, the ellipticity at 222 nm [theta222] is -11 000 deg cm2 dmol-1 at 0 C ... At a Mb-H concentration of 6.5 mM ... -29 000' (tetramer). 'The CD spectrum of Mb-G at low concentration and low temperature shows little evidence for helix formation ([theta222] = -3000 deg cm2 dmol-1 at 278 K, corresponding to less than 10% helix). As the temperature is increased, the CD spectrum changes, apparently with formation of beta-structure or polyproline II-type helix ... probably due to association processes'. Concentrations by quantitative amino acid analysis.",
     "sequence_note": "'Mb-H' sperm whale Mb 124-150 GADAQGAMNKALELFRKDIAAKYKELG; 'Mb-G' 101-118 IKYLEFISQAIIHVLHSR (Gln109 for Glu109, inadvertent; Table I confirms); both 'blocked at the N-terminus with an acetyl group and at the C-terminus with a primary amide group'.",
     "source_table": "Fig. 1a Mb-H at 0 C; Fig. 1b Mb-G at 0-60 C.",
-    "reason_unscorable": "0 C (model rejects T <= 0 C); Mb-G heating series is association (beta/PPII), not helix-coil.",
-    "n_data_rows": 9
+    "reason_unscorable": "Mb-G heating series is association (beta/PPII), not helix-coil.",
+    "n_data_rows": 8
   },
   "nmr/1993_waltho_biochem32": {
     "citation": "Waltho, J.P., Feher, V.A., Merutka, G., Dyson, H.J. & Wright, P.E. (1993). Peptide models of protein folding initiation sites. 1. Secondary structure formation by peptides corresponding to the G- and H-helixes of myoglobin. Biochemistry 32, 6337-6347.",
@@ -4145,5 +4132,16 @@
     "transcription_method": "Table 2 from the text layer; sequences from a 300-dpi render of the 1994 Fig. 1.",
     "why_it_matters": "Three natural 32-37-residue nebulin repeats (Tyr/His-rich, SDxxYK motif) at 5-6 % helix, 20 C.",
     "n_data_rows": 3
+  },
+  "1995_kemmink_biochem34": {
+    "citation": "Kemmink, J. & Creighton, T.E. (1995). Effects of trifluoroethanol on the conformations of peptides representing the entire sequence of bovine pancreatic trypsin inhibitor. Biochemistry 34, 12630-12635.",
+    "doi": "10.1021/bi00039a019",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "'All cysteine residues were replaced by serine; the termini corresponding to internal positions were blocked with acetyl or amide groups at the N- and C-termini, respectively.' 'The CD samples were buffered with 1 mM phosphate buffer at pH 7.0 prior to adding the TFE. CD measurements were made at 273 K'. Fig. 1: '0.5 mM phosphate buffer, pH 7.0, and the temperature 273 K' (50 % TFE). Table 1 footnote: '% alpha = 100(theta222/theta222max), theta222max = -40000[1 - (2.5/n)]'. 29-44 was resynthesised with the N-acetyl missing in Kemmink 1993.",
+    "source_table": "Table 1, water (no TFE), 273 K; the 50 % TFE values are in unscorable/1995_kemmink_biochem34.",
+    "sequence_note": "BPTI RPDFCLEPPYTGPCKARIIRYFYNAKAGLCQTFVYGGCRAKRNNFKSAEDCMRTCGGA with Cys5/14/30/38/51/55 -> Ser; P1-15 free N-terminus (BPTI's own), C-amide; P45-58 Ac, free C-terminus (BPTI's own).",
+    "key_values": "Water at 0 C: -0.09/-1.01/-1.25/-1.60e3 (all <= 5 %); the aromatic-rich 16-28 (Tyr21-Phe22-Tyr23) and 29-44 (Phe33, Tyr35) sit at -1.0/-1.25e3; the frame coil at 0 C is +0.64e3.",
+    "n_data_rows": 4,
+    "why_it_matters": "Four natural BPTI fragments (Cys -> Ser) at 0 C in 1 mM phosphate pH 7.0, printed theta: coil-level helicities (2-7 % on the common frame) at the cold end of the corpus."
   }
 }
