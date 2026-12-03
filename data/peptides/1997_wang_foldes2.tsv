@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+alpha2	GYADGKMVNEALVRQGLAK			19	5.3	32.0	0.0155	minus_theta222	4700		deg cm2 dmol-1	Fig. 2	20 mM Na acetate pH 5.3;1 mg/ml;termini not stated (stored free);digitised (+-0.4e3);paper 'a helical content of 20%' (eq. 1) = -6.2e3; the figure reads -4.7e3;monomeric: theta222 within 10 % over 10 ug/ml - 1 mg/ml
+tau1	GYADGKMG			8	5.3	32.0	0.0155	minus_theta222	-580		deg cm2 dmol-1	Fig. 2	20 mM Na acetate pH 5.3;1 mg/ml;termini not stated (stored free);digitised (+-0.4e3);paper: no significant residual structure
+tau2	QRTDKYGRGLA			11	5.3	32.0	0.0155	minus_theta222	-230		deg cm2 dmol-1	Fig. 2	20 mM Na acetate pH 5.3;1 mg/ml;termini not stated (stored free);digitised (+-0.4e3);paper: no significant residual structure

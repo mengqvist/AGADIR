@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+alpha-MSH	SYSMEHFRWGKPV	Ac	Am	13	7.4	25.0	0.1113	minus_theta222	790		deg cm2 dmol-1	Fig. 1	0.05 M phosphate pH 7.4;25 C (Methods);37 uM;digitised spectrum at 222 nm (+-0.1e3);traces assigned by the legend's order of decreasing theta222;paper: predominantly random coil in buffer; unchanged on 10-fold dilution

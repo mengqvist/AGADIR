@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+S1 pH 11	SAAAAEAAARAAAAR		Am	15			11.0	0.0	0.0	mean_dCO_obs_minus_coil_ppm	1.88		ppm	Table I	13C carbonyl, selectively enriched residues; mean over the peptide's enriched residues (Fig. 7);D2O, pH meter reading;5-10 mM;+-0.01 ppm per shift
+S1 pH 6	SAAAAEAAARAAAAR		Am	15			6.0	0.0	0.0	mean_dCO_obs_minus_coil_ppm	1.59		ppm	Table I	13C carbonyl, selectively enriched residues; mean over the peptide's enriched residues (Fig. 7);D2O, pH meter reading;5-10 mM;+-0.01 ppm per shift
+A1 pH 11	AAAAAEAAARAAAAR		Am	15			11.0	0.0	0.0	mean_dCO_obs_minus_coil_ppm	1.53		ppm	Table I	13C carbonyl, selectively enriched residues; mean over the peptide's enriched residues (Fig. 7);D2O, pH meter reading;5-10 mM;+-0.01 ppm per shift
+A1 pH 6	AAAAAEAAARAAAAR		Am	15			6.0	0.0	0.0	mean_dCO_obs_minus_coil_ppm	1.16		ppm	Table I	13C carbonyl, selectively enriched residues; mean over the peptide's enriched residues (Fig. 7);D2O, pH meter reading;5-10 mM;+-0.01 ppm per shift;Table I 'predicted' column fixes this value at 1.16 (parenthesised) - observed equals it

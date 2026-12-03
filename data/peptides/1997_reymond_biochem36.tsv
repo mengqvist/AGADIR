@@ -1,0 +1,3 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+MDC	SAPVDAKNVDYAKEWLVNHIKGTDFKYKGKL			31	4.5	5.0	0.01	minus_theta222	4570		deg cm2 dmol-1	Fig. 1	10 mM K phosphate pH 4.5;17-25 uM (Methods);digitised 0 % TFE trace at 222 nm (+-0.2e3);text: 'Theta222 of -5000 ... about 10-15% helix'; 17 uM (Fig. 1)
+D(C99A)-helix	AKNVDYAKEWLVNHIK	Ac	Am	16	4.5	5.0	0.01	minus_theta222	9520		deg cm2 dmol-1	Fig. 1	10 mM K phosphate pH 4.5;17-25 uM (Methods);digitised 0 % TFE trace at 222 nm (+-0.2e3);text: Theta222 'about twice that of MDC, giving a population of helix of about 25%'

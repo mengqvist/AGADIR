@@ -1,0 +1,6 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+B-helix	DVAGHGQDILIRLFKS	Ac	Am	16	5.0	5.0	0.0101	helix_percent	10		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %
+CCD-domain	HPETLEKFDRFKHLK	Ac	Am	15	5.0	5.0	0.0101	helix_percent	5		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %
+D-helix	TEAEMKA	Ac	Am	7	5.0	5.0	0.0101	helix_percent	18		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;7-residue peptide; Fig. 1 0-% spectrum reads ~-7e3 at 222 nm (a broad negative band, not a two-minimum helix spectrum);Table 3 marks D and F with footnote a (meaning unclear)
+E-helix	SEDLKKHGVTVLTALGAILK	Ac	Am	20	5.0	5.0	0.0101	helix_percent	8		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %
+F-helix	ELKPLAQSHA	Ac	Am	10	5.0	5.0	0.0101	helix_percent	0		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;Table 3 marks D and F with footnote a (meaning unclear)

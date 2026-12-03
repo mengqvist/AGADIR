@@ -1,0 +1,6 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+B-helix	DVAGHGQDILIRLFKS	Ac	Am	16	5.0	5.0		helix_percent_30pct_TFE	53		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;30 % TFE (column header; table title says 20 %)
+CCD-domain	HPETLEKFDRFKHLK	Ac	Am	15	5.0	5.0		helix_percent_30pct_TFE	55		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;30 % TFE (column header; table title says 20 %)
+D-helix	TEAEMKA	Ac	Am	7	5.0	5.0		helix_percent_30pct_TFE	43		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;30 % TFE (column header; table title says 20 %)
+E-helix	SEDLKKHGVTVLTALGAILK	Ac	Am	20	5.0	5.0		helix_percent_30pct_TFE	88		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;30 % TFE (column header; table title says 20 %)
+F-helix	ELKPLAQSHA	Ac	Am	10	5.0	5.0		helix_percent_30pct_TFE	18		percent	Table 3	10 mM phosphate pH 5;~15 uM (Methods; Fig. 1: 10-15 uM);printed %;30 % TFE (column header; table title says 20 %)
