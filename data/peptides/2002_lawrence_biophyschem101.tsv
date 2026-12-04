@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+X = K	YVAEAKTSKSRVAEAK	Ac	Am	16	7.0	2.0	0.0018	minus_theta222	-3400	170	deg cm2 dmol-1	Fig. 1	1 mM Na phosphate pH 7.0 (final, after dilution of the 10 mM stock), 2 C, 1 mm cell, 0.20-0.47 mM in amide;Delta-epsilon per amide +1.03 at 222 nm read on the figure (+-0.05); x 3298 -> theta;positive at 222 nm: no helix (authors: 'completely non-helical at 0% and 10% TFE')

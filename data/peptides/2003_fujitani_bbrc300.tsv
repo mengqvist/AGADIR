@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+N33np	GKAENYELYQVELGPGPSGDMAAKMSKKKAGRG			33	4.0	25.0	0.0099	helix_percent	3.8		percent	text p. 224	10 mM phosphate, 25 C, 0.02-2.0 mM (CD independent of concentration);termini not stated (stored free);pH_from_NMR_samples: CD pH not stated; the NMR samples are pH 4.0 in 10 mM phosphate;printed 3.8 % 'by the method of Chen et al.' (fH = -([theta]222 + 2340)/30,300 -> theta -3,491);Fig. 5A water trace reads -3,525 at 222 nm (agrees)

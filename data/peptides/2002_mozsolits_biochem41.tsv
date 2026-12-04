@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+AT	LGKKFKKYFLQLLKYIPPKAK			21	6.8	25.0	0.0314	minus_theta222	200	150	deg cm2 dmol-1	Fig. 3A	0.02 M phosphate pH 6.8, 25 C, 20 uM, 0.1 cm;termini not stated (stored free);read on the raster: 222-224 nm hidden by an arrowhead; interpolated between -248 (221 nm) and -99 (225 nm);authors: 'AT did not adopt any structure in phosphate buffer'

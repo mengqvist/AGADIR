@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+KID29	TDSQKRREILSRRPSYRKILNDLSSDAPG			29	7.0	27.0	0.0089	minus_theta222	4300	300	deg cm2 dmol-1	Fig. 4B	5 mM K phosphate pH 7.0, 27 C, 40-50 uM, 2 mm cell;termini not stated (stored free);0 % TFE marker of Fig. 4B read by eye on a 4x zoom of the 150-dpi raster (+-0.3e3; six series within 3e3);text: KID29's TFE titration is 'virtually identical' to pKID29's

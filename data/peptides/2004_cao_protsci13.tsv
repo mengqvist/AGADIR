@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Ala-14	SSNAKADQASSDAQTANAKADQASNDANAARSDAQAAKDDAARANQRADNAA			52	7.0	0.0	0.2387	minus_theta222	6260	150	deg cm2 dmol-1	Fig. 2B	PBS (50 mM Na phosphate pH 7.0 + 150 mM NaCl), 10 mg/ml, 0 C;0 M GdmCl circles read at 220-224 nm (+-150);text: 'Ala-14 contains ~20% alpha-helical structure' at 0 C;recombinant (E. coli); termini as expressed, stored free;AUC: monomer at 4 C (pH 5.8, ~6 mg/ml); the crystal is a coiled-coil trimer

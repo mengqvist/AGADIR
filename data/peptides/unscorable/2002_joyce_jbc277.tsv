@@ -1,0 +1,6 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+DP178	YTSLIHSLIEESQNQQEKNEQELLELDKWASLWNWF			36	7.3	25.0		minus_theta222_30pct_TFE	18386		deg cm2 dmol-1	Table I	30 % TFE (neat TFE added to the aqueous sample), 35 uM;printed;paper: 49 %
+C34DP178	WMEWDREINNYTSLIHSLIEESQNQQEKNEQELLELDKWASLWNWF			46	7.3	25.0		minus_theta222_30pct_TFE	20167		deg cm2 dmol-1	Table I	30 % TFE (neat TFE added to the aqueous sample), 35 uM;printed;paper: 53 %
+(LZ)10DP178	VARLKKLVGEYTSLIHSLIEESQNQQEKNEQELLELDKWASLWNWF			46	7.3	25.0		minus_theta222_30pct_TFE	22775		deg cm2 dmol-1	Table I	30 % TFE (neat TFE added to the aqueous sample), 35 uM;printed;paper: 60 %
+(LZ)15DP178	HLENEVARLKKLVGEYTSLIHSLIEESQNQQEKNEQELLELDKWASLWNWF			51	7.3	25.0		minus_theta222_30pct_TFE	27033		deg cm2 dmol-1	Table I	30 % TFE (neat TFE added to the aqueous sample), 35 uM;printed;paper: 71 %
+DP178mut	LESLIESLKEEIENLKEKIEQLKLELDKWASLWNWF			36	7.3	25.0		minus_theta222_30pct_TFE	30502		deg cm2 dmol-1	Table I	30 % TFE (neat TFE added to the aqueous sample), 35 uM;printed;paper: 82 %

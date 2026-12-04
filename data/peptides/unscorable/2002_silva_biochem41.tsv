@@ -1,0 +1,7 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+AKA	AAAAKAAAAKAAAAKAAAAKAAAAY	Ac	Am	25				Tm_C_ECD_R222_208	41.8		C	Fig. 2 / text	melting temperature from the ECD ratio R = theta222/theta208 (0-75 C), '~' printed
+AKA	AAAAKAAAAKAAAAKAAAAKAAAAY	Ac	Am	25				Tm_C_IR_amideI_D2O	42.8		C	Fig. 4 / text	IR amide I' frequency melt in D2O, 7-9 mM, '~' printed
+LKA	LLLLKAAAAKAAAAKAAAAKAAAAY	Ac	Am	25				Tm_C_ECD_R222_208	34.8		C	Fig. 2 / text	melting temperature from the ECD ratio R = theta222/theta208 (0-75 C), '~' printed
+LKA	LLLLKAAAAKAAAAKAAAAKAAAAY	Ac	Am	25				Tm_C_IR_amideI_D2O	35.8		C	Fig. 4 / text	IR amide I' frequency melt in D2O, 7-9 mM, '~' printed
+AKL	AAAAKAAAAKAAAAKAAAAKLLLLY	Ac	Am	25				Tm_C_ECD_R222_208	44.5		C	Fig. 2 / text	melting temperature from the ECD ratio R = theta222/theta208 (0-75 C), '~' printed
+AKL	AAAAKAAAAKAAAAKAAAAKLLLLY	Ac	Am	25				Tm_C_IR_amideI_D2O	45.7		C	Fig. 4 / text	IR amide I' frequency melt in D2O, 7-9 mM, '~' printed
