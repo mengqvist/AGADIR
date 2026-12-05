@@ -1,0 +1,1381 @@
+[
+  {
+    "key": "2012_makowska_biopolymers97",
+    "pdf": "doc/2011_makowska_Like-charged-residues-at-the-ends-of-oligoalanine-sequences-might-induce-a-chain-reversal.pdf",
+    "doi": "10.1002/bip.22013",
+    "paper_byline": [
+      {
+        "family": "Makowska",
+        "given": "Joanna",
+        "suffix": ""
+      },
+      {
+        "family": "Liwo",
+        "given": "Adam",
+        "suffix": ""
+      },
+      {
+        "family": "Żmudzińska",
+        "given": "Wioletta",
+        "suffix": ""
+      },
+      {
+        "family": "Lewandowska",
+        "given": "Agnieszka",
+        "suffix": ""
+      },
+      {
+        "family": "Chmurzyński",
+        "given": "Lech",
+        "suffix": ""
+      },
+      {
+        "family": "Scheraga",
+        "given": "Harold A.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "97",
+      "first_page_or_article": "240"
+    },
+    "review_note": "PDF filename uses online year 2011; PDF and Crossref print year is 2012.",
+    "filename_year": "2011",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2011_polzien_bba1810",
+    "pdf": "doc/2011_polzien_Pore-forming-activity-of-BAD-is-regulated-by-specific-phosphorylation-and-structural-transitions-of-the-C-terminal-part.pdf",
+    "doi": "10.1016/j.bbagen.2010.11.002",
+    "paper_byline": [
+      {
+        "family": "Polzien",
+        "given": "Lisa",
+        "suffix": ""
+      },
+      {
+        "family": "Baljuls",
+        "given": "Angela",
+        "suffix": ""
+      },
+      {
+        "family": "Roth",
+        "given": "Heide-Marie",
+        "suffix": ""
+      },
+      {
+        "family": "Kuper",
+        "given": "Jochen",
+        "suffix": ""
+      },
+      {
+        "family": "Benz",
+        "given": "Roland",
+        "suffix": ""
+      },
+      {
+        "family": "Schweimer",
+        "given": "Kristian",
+        "suffix": ""
+      },
+      {
+        "family": "Hekman",
+        "given": "Mirko",
+        "suffix": ""
+      },
+      {
+        "family": "Rapp",
+        "given": "Ulf R.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2011",
+      "volume": "1810",
+      "first_page_or_article": "162"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2011",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2011_rangel_toxicon57",
+    "pdf": "doc/2011_rangel_Chemical-and-biological-characterization-of-four-new-linear-cationic-alpha-helical-peptides-from-the-venoms-of-two-solitary-eumenine-wasps.pdf",
+    "doi": "10.1016/j.toxicon.2011.04.014",
+    "paper_byline": [
+      {
+        "family": "Rangel",
+        "given": "Marisa",
+        "suffix": ""
+      },
+      {
+        "family": "dos Santos Cabrera",
+        "given": "Marcia Perez",
+        "suffix": ""
+      },
+      {
+        "family": "Kazuma",
+        "given": "Kohei",
+        "suffix": ""
+      },
+      {
+        "family": "Ando",
+        "given": "Kenji",
+        "suffix": ""
+      },
+      {
+        "family": "Wang",
+        "given": "Xiaoyu",
+        "suffix": ""
+      },
+      {
+        "family": "Kato",
+        "given": "Manabu",
+        "suffix": ""
+      },
+      {
+        "family": "Nihei",
+        "given": "Ken-ichi",
+        "suffix": ""
+      },
+      {
+        "family": "Hirata",
+        "given": "Izaura Yoshico",
+        "suffix": ""
+      },
+      {
+        "family": "Cross",
+        "given": "Tyra J.",
+        "suffix": ""
+      },
+      {
+        "family": "Garcia",
+        "given": "Angélica Nunes",
+        "suffix": ""
+      },
+      {
+        "family": "Faquim-Mauro",
+        "given": "Eliana L.",
+        "suffix": ""
+      },
+      {
+        "family": "Franzolin",
+        "given": "Marcia Regina",
+        "suffix": ""
+      },
+      {
+        "family": "Fuchino",
+        "given": "Hiroyuki",
+        "suffix": ""
+      },
+      {
+        "family": "Mori-Yasumoto",
+        "given": "Kanami",
+        "suffix": ""
+      },
+      {
+        "family": "Sekita",
+        "given": "Setsuko",
+        "suffix": ""
+      },
+      {
+        "family": "Kadowaki",
+        "given": "Makoto",
+        "suffix": ""
+      },
+      {
+        "family": "Satake",
+        "given": "Motoyoshi",
+        "suffix": ""
+      },
+      {
+        "family": "Konno",
+        "given": "Katsuhiro",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2011",
+      "volume": "57",
+      "first_page_or_article": "1081"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2011",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2014_tinoco_bba1844",
+    "pdf": "doc/2014_tinoco_Structural-characterization-of-a-neuroblast-specific-phosphorylated-region-of-MARCKS.pdf",
+    "doi": "10.1016/j.bbapap.2014.02.016",
+    "paper_byline": [
+      {
+        "family": "Tinoco",
+        "given": "Luzineide W.",
+        "suffix": ""
+      },
+      {
+        "family": "Fraga",
+        "given": "Jully L.",
+        "suffix": ""
+      },
+      {
+        "family": "AnoBom",
+        "given": "Cristiane D.",
+        "suffix": ""
+      },
+      {
+        "family": "Zolessi",
+        "given": "Flavio R.",
+        "suffix": ""
+      },
+      {
+        "family": "Obal",
+        "given": "Gonzalo",
+        "suffix": ""
+      },
+      {
+        "family": "Toledo",
+        "given": "Andrea",
+        "suffix": ""
+      },
+      {
+        "family": "Pritsch",
+        "given": "Otto",
+        "suffix": ""
+      },
+      {
+        "family": "Arruti",
+        "given": "Cristina",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "1844",
+      "first_page_or_article": "837"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2012_haerteis_cellphysiolbiochem29",
+    "pdf": "doc/2012_haerteis_An-Inhibitory-Peptide-Derived-from-the-a-subunit-of-the-Epithelial-Sodium-Channel-ENaC-Shows-a-Helical-Conformation.pdf",
+    "doi": "10.1159/000312590",
+    "paper_byline": [
+      {
+        "family": "Haerteis",
+        "given": "Silke",
+        "suffix": ""
+      },
+      {
+        "family": "Schaal",
+        "given": "Daniel",
+        "suffix": ""
+      },
+      {
+        "family": "Brauer",
+        "given": "Felix",
+        "suffix": ""
+      },
+      {
+        "family": "Brüschke",
+        "given": "Stefan",
+        "suffix": ""
+      },
+      {
+        "family": "Schweimer",
+        "given": "Kristian",
+        "suffix": ""
+      },
+      {
+        "family": "Rauh",
+        "given": "Robert",
+        "suffix": ""
+      },
+      {
+        "family": "Sticht",
+        "given": "Heinrich",
+        "suffix": ""
+      },
+      {
+        "family": "Rösch",
+        "given": "Paul",
+        "suffix": ""
+      },
+      {
+        "family": "Schwarzinger",
+        "given": "Stephan",
+        "suffix": ""
+      },
+      {
+        "family": "Korbmacher",
+        "given": "Christoph",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "29",
+      "first_page_or_article": "761"
+    },
+    "review_note": "Crossref and PDF filename use Latin a-subunit; first-page title prints Greek alpha. Preserve α in bibliography.",
+    "filename_year": "2012",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2012_ebbinghaus_biophysj103",
+    "pdf": "doc/2012_ebbinghaus_Functional-Importance-of-Short-Range-Binding-and-Long-Range-Solvent-Interactions-in-Helical-Antifreeze-Peptides.pdf",
+    "doi": "10.1016/j.bpj.2012.06.013",
+    "paper_byline": [
+      {
+        "family": "Ebbinghaus",
+        "given": "Simon",
+        "suffix": ""
+      },
+      {
+        "family": "Meister",
+        "given": "Konrad",
+        "suffix": ""
+      },
+      {
+        "family": "Prigozhin",
+        "given": "Maxim B.",
+        "suffix": ""
+      },
+      {
+        "family": "DeVries",
+        "given": "Arthur L.",
+        "suffix": ""
+      },
+      {
+        "family": "Havenith",
+        "given": "Martina",
+        "suffix": ""
+      },
+      {
+        "family": "Dzubiella",
+        "given": "Joachim",
+        "suffix": ""
+      },
+      {
+        "family": "Gruebele",
+        "given": "Martin",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "103",
+      "first_page_or_article": "L20"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2012",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2012_huang_ijms13",
+    "pdf": "doc/2012_huang_Role-of-Helicity-on-the-Anticancer-Mechanism-of-Action-of-Cationic-Helical-Peptides.pdf",
+    "doi": "10.3390/ijms13066849",
+    "paper_byline": [
+      {
+        "family": "Huang",
+        "given": "Yi-Bing",
+        "suffix": ""
+      },
+      {
+        "family": "He",
+        "given": "Li-Yan",
+        "suffix": ""
+      },
+      {
+        "family": "Jiang",
+        "given": "Hong-Yu",
+        "suffix": ""
+      },
+      {
+        "family": "Chen",
+        "given": "Yu-Xin",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "13",
+      "first_page_or_article": "6849"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2012",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2014_huang_proteincell",
+    "pdf": "doc/2014_huang_Role-of-helicity-of-alpha-helical-antimicrobial-peptides-to-improve-specificity.pdf",
+    "doi": "10.1007/s13238-014-0061-0",
+    "paper_byline": [
+      {
+        "family": "Huang",
+        "given": "Yibing",
+        "suffix": ""
+      },
+      {
+        "family": "He",
+        "given": "Liyan",
+        "suffix": ""
+      },
+      {
+        "family": "Li",
+        "given": "Guirong",
+        "suffix": ""
+      },
+      {
+        "family": "Zhai",
+        "given": "Naicui",
+        "suffix": ""
+      },
+      {
+        "family": "Jiang",
+        "given": "Hongyu",
+        "suffix": ""
+      },
+      {
+        "family": "Chen",
+        "given": "Yuxin",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Early-view PDF has no final volume or pages. Crossref supplies 5:631-642.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2014_elbaum_biochem53",
+    "pdf": "doc/2014_elbaum_OGlcNAcylation-and-Phosphorylation-Have-Similar-Structural-Effects-in-alpha-Helices-Post-Translational-Modifications-as-Inducible-Start-and-Stop-Signals-in-alpha-Helices-with-Greater-Structural-Effects-on-Threonine-Modification.pdf",
+    "doi": "10.1021/bi500117c",
+    "paper_byline": [
+      {
+        "family": "Elbaum",
+        "given": "Michael B.",
+        "suffix": ""
+      },
+      {
+        "family": "Zondlo",
+        "given": "Neal J.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "53",
+      "first_page_or_article": "2242"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2013_walavalkar_jbc288",
+    "pdf": "doc/2013_walavalkar_Unique-Features-of-the-Anti-parallel-Heterodimeric-Coiled-coil-Interaction-between-Methyl-cytosine-Binding-Domain-2-MBD2-Homologues-and-GATA-Zinc-Finger-Domain-Containing-2A-GATAD2Ap66alpha.pdf",
+    "doi": "10.1074/jbc.m112.431346",
+    "paper_byline": [
+      {
+        "family": "Walavalkar",
+        "given": "Ninad M.",
+        "suffix": ""
+      },
+      {
+        "family": "Gordon",
+        "given": "Nathaniel",
+        "suffix": ""
+      },
+      {
+        "family": "Williams",
+        "given": "David C.",
+        "suffix": "Jr."
+      }
+    ],
+    "paper_fields": {
+      "year": "2013",
+      "volume": "288",
+      "first_page_or_article": "3419"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2013",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2012_vermeer_jbc287",
+    "pdf": "doc/2012_vermeer_Conformational-Flexibility-Determines-Selectivity-and-Antibacterial-Antiplasmodial-and-Anticancer-Potency-of-Cationic-alpha-Helical-Peptides.pdf",
+    "doi": "10.1074/jbc.m112.359067",
+    "paper_byline": [
+      {
+        "family": "Vermeer",
+        "given": "Louic S.",
+        "suffix": ""
+      },
+      {
+        "family": "Lan",
+        "given": "Yun",
+        "suffix": ""
+      },
+      {
+        "family": "Abbate",
+        "given": "Vincenzo",
+        "suffix": ""
+      },
+      {
+        "family": "Ruh",
+        "given": "Emrah",
+        "suffix": ""
+      },
+      {
+        "family": "Bui",
+        "given": "Tam T.",
+        "suffix": ""
+      },
+      {
+        "family": "Wilkinson",
+        "given": "Louise J.",
+        "suffix": ""
+      },
+      {
+        "family": "Kanno",
+        "given": "Tokuwa",
+        "suffix": ""
+      },
+      {
+        "family": "Jumagulova",
+        "given": "Elmira",
+        "suffix": ""
+      },
+      {
+        "family": "Kozlowska",
+        "given": "Justyna",
+        "suffix": ""
+      },
+      {
+        "family": "Patel",
+        "given": "Jayneil",
+        "suffix": ""
+      },
+      {
+        "family": "McIntyre",
+        "given": "Caitlin A.",
+        "suffix": ""
+      },
+      {
+        "family": "Yam",
+        "given": "W. C.",
+        "suffix": ""
+      },
+      {
+        "family": "Siu",
+        "given": "Gilman",
+        "suffix": ""
+      },
+      {
+        "family": "Atkinson",
+        "given": "R. Andrew",
+        "suffix": ""
+      },
+      {
+        "family": "Lam",
+        "given": "Jenny K. W.",
+        "suffix": ""
+      },
+      {
+        "family": "Bansal",
+        "given": "Sukhvinder S.",
+        "suffix": ""
+      },
+      {
+        "family": "Drake",
+        "given": "Alex F.",
+        "suffix": ""
+      },
+      {
+        "family": "Mitchell",
+        "given": "Graham H.",
+        "suffix": ""
+      },
+      {
+        "family": "Mason",
+        "given": "A. James",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "287",
+      "first_page_or_article": "34120"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2012",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2014_rovo_biochem53",
+    "pdf": "doc/2014_rovo_Rational-Design-of-alpha-Helix-Stabilized-Exendin-4-Analogues.pdf",
+    "doi": "10.1021/bi500033c",
+    "paper_byline": [
+      {
+        "family": "Rovó",
+        "given": "Petra",
+        "suffix": ""
+      },
+      {
+        "family": "Farkas",
+        "given": "Viktor",
+        "suffix": ""
+      },
+      {
+        "family": "Stráner",
+        "given": "Pál",
+        "suffix": ""
+      },
+      {
+        "family": "Szabó",
+        "given": "Mária",
+        "suffix": ""
+      },
+      {
+        "family": "Jermendy",
+        "given": "Ágnes",
+        "suffix": ""
+      },
+      {
+        "family": "Hegyi",
+        "given": "Orsolya",
+        "suffix": ""
+      },
+      {
+        "family": "Tóth",
+        "given": "Gábor K.",
+        "suffix": ""
+      },
+      {
+        "family": "Perczel",
+        "given": "András",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "53",
+      "first_page_or_article": "3540"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2016_mercurio_chembiochem17",
+    "pdf": "doc/2016_mercurio_Targeting-EphA2-Sam-and-Its-Interactome-Design-and-Evaluation-of-Helical-Peptides-Enriched-in-Charged-Residues.pdf",
+    "doi": "10.1002/cbic.201600413",
+    "paper_byline": [
+      {
+        "family": "Mercurio",
+        "given": "Flavia A.",
+        "suffix": ""
+      },
+      {
+        "family": "Marasco",
+        "given": "Daniela",
+        "suffix": ""
+      },
+      {
+        "family": "Di Natale",
+        "given": "Concetta",
+        "suffix": ""
+      },
+      {
+        "family": "Pirone",
+        "given": "Luciano",
+        "suffix": ""
+      },
+      {
+        "family": "Costantini",
+        "given": "Susan",
+        "suffix": ""
+      },
+      {
+        "family": "Pedone",
+        "given": "Emilia M.",
+        "suffix": ""
+      },
+      {
+        "family": "Leone",
+        "given": "Marilisa",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "17",
+      "first_page_or_article": "1"
+    },
+    "review_note": "PDF explicitly says these are not final page numbers (1-11); Crossref supplies 17:2179-2188. Normalize thin space in Di Natale.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2016_migliolo_bbabiomembr",
+    "pdf": "doc/2016_migliolo_Structural-and-functional-evaluation-of-the-palindromic-alanine-rich-antimicrobial-peptide-Pa-MAP2.pdf",
+    "doi": "10.1016/j.bbamem.2016.04.003",
+    "paper_byline": [
+      {
+        "family": "Migliolo",
+        "given": "Ludovico",
+        "suffix": ""
+      },
+      {
+        "family": "Felício",
+        "given": "Mário R.",
+        "suffix": ""
+      },
+      {
+        "family": "Cardoso",
+        "given": "Marlon H.",
+        "suffix": ""
+      },
+      {
+        "family": "Silva",
+        "given": "Osmar N.",
+        "suffix": ""
+      },
+      {
+        "family": "Xavier",
+        "given": "Mary-Ann E.",
+        "suffix": ""
+      },
+      {
+        "family": "Nolasco",
+        "given": "Diego O.",
+        "suffix": ""
+      },
+      {
+        "family": "de Oliveira",
+        "given": "Adeliana Silva",
+        "suffix": ""
+      },
+      {
+        "family": "Roca-Subira",
+        "given": "Ignasi",
+        "suffix": ""
+      },
+      {
+        "family": "Teixeira",
+        "given": "Leandro D.",
+        "suffix": ""
+      },
+      {
+        "family": "Freitas",
+        "given": "Sonia M.",
+        "suffix": ""
+      },
+      {
+        "family": "Otero-Gonzalez",
+        "given": "Anselmo J.",
+        "suffix": ""
+      },
+      {
+        "family": "Gonçalves",
+        "given": "Sónia",
+        "suffix": ""
+      },
+      {
+        "family": "Santos",
+        "given": "Nuno C.",
+        "suffix": ""
+      },
+      {
+        "family": "Franco",
+        "given": "Octavio L.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Downloaded accepted manuscript cover and article first page have 14 authors. Published first page and Crossref have 15, adding Jordi Vila Estape after Ignasi Roca-Subira. Bibliography uses published byline, 1858:1488-1498. Normalize Pa -MAP2 to printed Pa-MAP2.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13",
+    "published_byline": [
+      {
+        "family": "Migliolo",
+        "given": "Ludovico",
+        "suffix": ""
+      },
+      {
+        "family": "Felício",
+        "given": "Mário R.",
+        "suffix": ""
+      },
+      {
+        "family": "Cardoso",
+        "given": "Marlon H.",
+        "suffix": ""
+      },
+      {
+        "family": "Silva",
+        "given": "Osmar N.",
+        "suffix": ""
+      },
+      {
+        "family": "Xavier",
+        "given": "Mary-Ann E.",
+        "suffix": ""
+      },
+      {
+        "family": "Nolasco",
+        "given": "Diego O.",
+        "suffix": ""
+      },
+      {
+        "family": "de Oliveira",
+        "given": "Adeliana Silva",
+        "suffix": ""
+      },
+      {
+        "family": "Roca-Subira",
+        "given": "Ignasi",
+        "suffix": ""
+      },
+      {
+        "family": "Vila Estape",
+        "given": "Jordi",
+        "suffix": ""
+      },
+      {
+        "family": "Teixeira",
+        "given": "Leandro D.",
+        "suffix": ""
+      },
+      {
+        "family": "Freitas",
+        "given": "Sonia M.",
+        "suffix": ""
+      },
+      {
+        "family": "Otero-Gonzalez",
+        "given": "Anselmo J.",
+        "suffix": ""
+      },
+      {
+        "family": "Gonçalves",
+        "given": "Sónia",
+        "suffix": ""
+      },
+      {
+        "family": "Santos",
+        "given": "Nuno C.",
+        "suffix": ""
+      },
+      {
+        "family": "Franco",
+        "given": "Octavio L.",
+        "suffix": ""
+      }
+    ],
+    "published_first_page_url": "https://www.sciencedirect.com/science/article/pii/S0005273616301298/pdf#page=1",
+    "published_first_page_fields": {
+      "year": "2016",
+      "volume": "1858",
+      "first_page_or_article": "1488"
+    },
+    "published_first_page_review": "Read publisher PDF first-page text via web; all 15 authors, order and full given names agree with Crossref. Local PDF retained as extraction source."
+  },
+  {
+    "key": "2016_ulaeto_aac",
+    "pdf": "doc/2016_ulaeto_Destabilization-of-alpha-Helical-Structure-in-Solution-Improves-Bactericidal-Activity-of-Antimicrobial-Peptides-Opposite-Effects-on-Bacterial-and-Viral-Targets.pdf",
+    "doi": "10.1128/aac.02146-15",
+    "paper_byline": [
+      {
+        "family": "Ulaeto",
+        "given": "David O.",
+        "suffix": ""
+      },
+      {
+        "family": "Morris",
+        "given": "Christopher J.",
+        "suffix": ""
+      },
+      {
+        "family": "Fox",
+        "given": "Marc A.",
+        "suffix": ""
+      },
+      {
+        "family": "Gumbleton",
+        "given": "Mark",
+        "suffix": ""
+      },
+      {
+        "family": "Beck",
+        "given": "Konrad",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Accepted manuscript title says Opposing Effects; published title and filename say Opposite Effects. Use published title. Crossref supplies 60:1984-1991.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2015_samejima_jbc290",
+    "pdf": "doc/2015_samejima_The-Inner-Centromere-Protein-INCENP-Coil-Is-a-Single-alpha-Helix-SAH-Domain-That-Binds-Directly-to-Microtubules-and-Is-Important-for-Chromosome-Passenger-Complex-CPC-Localization-and-Function-in-Mitosis.pdf",
+    "doi": "10.1074/jbc.m115.645317",
+    "paper_byline": [
+      {
+        "family": "Samejima",
+        "given": "Kumiko",
+        "suffix": ""
+      },
+      {
+        "family": "Platani",
+        "given": "Melpomeni",
+        "suffix": ""
+      },
+      {
+        "family": "Wolny",
+        "given": "Marcin",
+        "suffix": ""
+      },
+      {
+        "family": "Ogawa",
+        "given": "Hiromi",
+        "suffix": ""
+      },
+      {
+        "family": "Vargiu",
+        "given": "Giulia",
+        "suffix": ""
+      },
+      {
+        "family": "Knight",
+        "given": "Peter J.",
+        "suffix": ""
+      },
+      {
+        "family": "Peckham",
+        "given": "Michelle",
+        "suffix": ""
+      },
+      {
+        "family": "Earnshaw",
+        "given": "William C.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2015",
+      "volume": "290",
+      "first_page_or_article": "21460"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2015",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2015_zamoracarreras_chemeurj21",
+    "pdf": "doc/2015_zamoracarreras_Micelle-Triggered-beta-Hairpin-to-alpha-Helix-Transition-in-a-14-Residue-Peptide-from-a-Choline-Binding-Repeat-of-the-Pneumococcal-Autolysin-LytA.pdf",
+    "doi": "10.1002/chem.201500447",
+    "paper_byline": [
+      {
+        "family": "Zamora-Carreras",
+        "given": "Héctor",
+        "suffix": ""
+      },
+      {
+        "family": "Maestro",
+        "given": "Beatriz",
+        "suffix": ""
+      },
+      {
+        "family": "Strandberg",
+        "given": "Erik",
+        "suffix": ""
+      },
+      {
+        "family": "Ulrich",
+        "given": "Anne S.",
+        "suffix": ""
+      },
+      {
+        "family": "Sanz",
+        "given": "Jesús M.",
+        "suffix": ""
+      },
+      {
+        "family": "Jiménez",
+        "given": "M. Ángeles",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2015",
+      "volume": "21",
+      "first_page_or_article": "8076"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2015",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2016_harada_febslett",
+    "pdf": "doc/2016_harada_The-helical-propensity-of-the-extracellular-loop-is-responsible-for-the-substrate-specificity-of-FeIII-phytosiderophore-transporters.pdf",
+    "doi": "10.1002/1873-3468.12482",
+    "paper_byline": [
+      {
+        "family": "Harada",
+        "given": "Erisa",
+        "suffix": ""
+      },
+      {
+        "family": "Sugase",
+        "given": "Kenji",
+        "suffix": ""
+      },
+      {
+        "family": "Namba",
+        "given": "Kosuke",
+        "suffix": ""
+      },
+      {
+        "family": "Murata",
+        "given": "Yoshiko",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Accepted manuscript has no volume/pages; Crossref supplies 590:4617-4627.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2015_arai_pnas112",
+    "pdf": "doc/2015_arai_Conformational-propensities-of-intrinsically-disordered-proteins-influence-the-mechanism-of-binding-and-folding.pdf",
+    "doi": "10.1073/pnas.1512799112",
+    "paper_byline": [
+      {
+        "family": "Arai",
+        "given": "Munehito",
+        "suffix": ""
+      },
+      {
+        "family": "Sugase",
+        "given": "Kenji",
+        "suffix": ""
+      },
+      {
+        "family": "Dyson",
+        "given": "H. Jane",
+        "suffix": ""
+      },
+      {
+        "family": "Wright",
+        "given": "Peter E.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2015",
+      "volume": "",
+      "first_page_or_article": "1"
+    },
+    "review_note": "PNAS Early Edition PDF has 1 of 6 pagination and no volume; Crossref supplies 112:9614-9619.",
+    "filename_year": "2015",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "2012_crevenna_biophysj102",
+    "pdf": "doc/2012_crevenna_Effects-of-Hofmeister-Ions-on-the-alpha-Helical-Structure-of-Proteins.pdf",
+    "doi": "10.1016/j.bpj.2012.01.035",
+    "paper_byline": [
+      {
+        "family": "Crevenna",
+        "given": "Alvaro H.",
+        "suffix": ""
+      },
+      {
+        "family": "Naredi-Rainer",
+        "given": "Nikolaus",
+        "suffix": ""
+      },
+      {
+        "family": "Lamb",
+        "given": "Don C.",
+        "suffix": ""
+      },
+      {
+        "family": "Wedlich-Söldner",
+        "given": "Roland",
+        "suffix": ""
+      },
+      {
+        "family": "Dzubiella",
+        "given": "Joachim",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2012",
+      "volume": "102",
+      "first_page_or_article": "907"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2012",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "nmr/2013_iesmantavicius_jacs135",
+    "pdf": "doc/2013_iesmantavicius_Modulation-of-the-Intrinsic-Helix-Propensity-of-an-Intrinsically-Disordered-Protein-Reveals-Long-Range-Helix-Helix-Interactions.pdf",
+    "doi": "10.1021/ja4045532",
+    "paper_byline": [
+      {
+        "family": "Iešmantavičius",
+        "given": "Vytautas",
+        "suffix": ""
+      },
+      {
+        "family": "Jensen",
+        "given": "Malene Ringkjøbing",
+        "suffix": ""
+      },
+      {
+        "family": "Ozenne",
+        "given": "Valéry",
+        "suffix": ""
+      },
+      {
+        "family": "Blackledge",
+        "given": "Martin",
+        "suffix": ""
+      },
+      {
+        "family": "Poulsen",
+        "given": "Flemming M.",
+        "suffix": ""
+      },
+      {
+        "family": "Kjaergaard",
+        "given": "Magnus",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2013",
+      "volume": "135",
+      "first_page_or_article": "10155"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2013",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "nmr/2014_iesmantavicius_angew53",
+    "pdf": "doc/2014_iesmantavicius_Helical-Propensity-in-an-Intrinsically-Disordered-Protein-Accelerates-Ligand-Binding.pdf",
+    "doi": "10.1002/anie.201307712",
+    "paper_byline": [
+      {
+        "family": "Iešmantavičius",
+        "given": "Vytautas",
+        "suffix": ""
+      },
+      {
+        "family": "Dogan",
+        "given": "Jakob",
+        "suffix": ""
+      },
+      {
+        "family": "Jemth",
+        "given": "Per",
+        "suffix": ""
+      },
+      {
+        "family": "Teilum",
+        "given": "Kaare",
+        "suffix": ""
+      },
+      {
+        "family": "Kjaergaard",
+        "given": "Magnus",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "53",
+      "first_page_or_article": "1548"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "unscorable/2016_liang_plosone11",
+    "pdf": "doc/2016_liang_L17AF19A-Substitutions-Augment-the-alpha-Helicity-of-beta-Amyloid-Peptide-Discordant-Segment.pdf",
+    "doi": "10.1371/journal.pone.0154327",
+    "paper_byline": [
+      {
+        "family": "Liang",
+        "given": "Chu-Ting",
+        "suffix": ""
+      },
+      {
+        "family": "Huang",
+        "given": "Hsien-Bin",
+        "suffix": ""
+      },
+      {
+        "family": "Wang",
+        "given": "Chih-Ching",
+        "suffix": ""
+      },
+      {
+        "family": "Chen",
+        "given": "Yi-Ru",
+        "suffix": ""
+      },
+      {
+        "family": "Chang",
+        "given": "Chi-Fon",
+        "suffix": ""
+      },
+      {
+        "family": "Shiao",
+        "given": "Ming-Shi",
+        "suffix": ""
+      },
+      {
+        "family": "Chen",
+        "given": "Yi-Cheng",
+        "suffix": ""
+      },
+      {
+        "family": "Lin",
+        "given": "Ta-Hsien",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "11",
+      "first_page_or_article": "e0154327"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "unscorable/2016_ulrich_structure24",
+    "pdf": "doc/2016_ulrich_Scaffolding-in-the-Spliceosome-via-Single-alpha-Helices.pdf",
+    "doi": "10.1016/j.str.2016.09.007",
+    "paper_byline": [
+      {
+        "family": "Ulrich",
+        "given": "Alexander K.C.",
+        "suffix": ""
+      },
+      {
+        "family": "Seeger",
+        "given": "Martin",
+        "suffix": ""
+      },
+      {
+        "family": "Schütze",
+        "given": "Tonio",
+        "suffix": ""
+      },
+      {
+        "family": "Bartlick",
+        "given": "Natascha",
+        "suffix": ""
+      },
+      {
+        "family": "Wahl",
+        "given": "Markus C.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "24",
+      "first_page_or_article": "1"
+    },
+    "review_note": "In-press PDF uses 24:1-12; Crossref supplies final pagination 24:1972-1983.",
+    "filename_year": "2016",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  },
+  {
+    "key": "unscorable/2014_saenz_molimmunol57",
+    "pdf": "doc/2014_saenz_Activity-of-the-HMGB1-derived-immunostimulatory-peptide-Hp91-resides-in-the-helical-C-terminal-portion-and-is-enhanced-by-dimerization.pdf",
+    "doi": "10.1016/j.molimm.2013.09.007",
+    "paper_byline": [
+      {
+        "family": "Saenz",
+        "given": "R.",
+        "suffix": ""
+      },
+      {
+        "family": "Messmer",
+        "given": "B.",
+        "suffix": ""
+      },
+      {
+        "family": "Futalan",
+        "given": "D.",
+        "suffix": ""
+      },
+      {
+        "family": "Tor",
+        "given": "Y.",
+        "suffix": ""
+      },
+      {
+        "family": "Larsson",
+        "given": "M.",
+        "suffix": ""
+      },
+      {
+        "family": "Daniels",
+        "given": "G.",
+        "suffix": ""
+      },
+      {
+        "family": "Esener",
+        "given": "S.",
+        "suffix": ""
+      },
+      {
+        "family": "Messmer",
+        "given": "D.",
+        "suffix": ""
+      }
+    ],
+    "paper_fields": {
+      "year": "2014",
+      "volume": "57",
+      "first_page_or_article": "191"
+    },
+    "review_note": "Title, authors and publication fields agree after typography normalization.",
+    "filename_year": "2014",
+    "review_method": "read local PDF first-page text; rendered accents for indices 0, 16, 23; manuscript article byline also read for index 13"
+  }
+]

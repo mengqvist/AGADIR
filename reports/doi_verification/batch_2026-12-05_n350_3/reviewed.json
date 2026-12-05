@@ -1,0 +1,603 @@
+[
+  {
+    "citation_key": "Harada2016",
+    "doi": "10.1002/1873-3468.12482",
+    "data_keys": [
+      "2016_harada_febslett",
+      "unscorable/2016_harada_febslett"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Accepted manuscript has no volume/pages; Crossref supplies 590:4617-4627."
+  },
+  {
+    "citation_key": "Iesmantavicius2014",
+    "doi": "10.1002/anie.201307712",
+    "data_keys": [
+      "nmr/2014_iesmantavicius_angew53"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Makowska2012",
+    "doi": "10.1002/bip.22013",
+    "data_keys": [
+      "2012_makowska_biopolymers97",
+      "unscorable/2012_makowska_biopolymers97",
+      "nmr/2012_makowska_biopolymers97"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "PDF filename uses online year 2011; PDF and Crossref print year is 2012."
+  },
+  {
+    "citation_key": "Mercurio2016",
+    "doi": "10.1002/cbic.201600413",
+    "data_keys": [
+      "2016_mercurio_chembiochem17",
+      "nmr/2016_mercurio_chembiochem17"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "PDF explicitly says these are not final page numbers (1-11); Crossref supplies 17:2179-2188. Normalize thin space in Di Natale."
+  },
+  {
+    "citation_key": "ZamoraCarreras2015",
+    "doi": "10.1002/chem.201500447",
+    "data_keys": [
+      "2015_zamoracarreras_chemeurj21",
+      "unscorable/2015_zamoracarreras_chemeurj21",
+      "nmr/2015_zamoracarreras_chemeurj21",
+      "unscorable/2015_zamoracarreras_chemeurj21_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Huang2014",
+    "doi": "10.1007/s13238-014-0061-0",
+    "data_keys": [
+      "2014_huang_proteincell",
+      "unscorable/2014_huang_proteincell"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Early-view PDF has no final volume or pages. Crossref supplies 5:631-642."
+  },
+  {
+    "citation_key": "Polzien2011",
+    "doi": "10.1016/j.bbagen.2010.11.002",
+    "data_keys": [
+      "2011_polzien_bba1810",
+      "unscorable/2011_polzien_bba1810"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Migliolo2016",
+    "doi": "10.1016/j.bbamem.2016.04.003",
+    "data_keys": [
+      "2016_migliolo_bbabiomembr",
+      "unscorable/2016_migliolo_bbabiomembr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "Vila Estape",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "Local accepted manuscript has 14 authors; published first page has 15, adding Jordi Vila Estape. All 15 published authors agree with Crossref: https://www.sciencedirect.com/science/article/pii/S0005273616301298/pdf#page=1",
+      "title_override": "Crossref inserts a space in Pa -MAP2; accepted and published first-page titles print Pa-MAP2"
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Downloaded accepted manuscript cover and article first page have 14 authors. Published first page and Crossref have 15, adding Jordi Vila Estape after Ignasi Roca-Subira. Bibliography uses published byline, 1858:1488-1498. Normalize Pa -MAP2 to printed Pa-MAP2."
+  },
+  {
+    "citation_key": "Tinoco2014",
+    "doi": "10.1016/j.bbapap.2014.02.016",
+    "data_keys": [
+      "2014_tinoco_bba1844",
+      "unscorable/2014_tinoco_bba1844"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Crevenna2012",
+    "doi": "10.1016/j.bpj.2012.01.035",
+    "data_keys": [
+      "2012_crevenna_biophysj102",
+      "unscorable/2012_crevenna_biophysj102"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Ebbinghaus2012",
+    "doi": "10.1016/j.bpj.2012.06.013",
+    "data_keys": [
+      "2012_ebbinghaus_biophysj103",
+      "unscorable/2012_ebbinghaus_biophysj103"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Saenz2014",
+    "doi": "10.1016/j.molimm.2013.09.007",
+    "data_keys": [
+      "unscorable/2014_saenz_molimmunol57"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Ulrich2016",
+    "doi": "10.1016/j.str.2016.09.007",
+    "data_keys": [
+      "unscorable/2016_ulrich_structure24"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "In-press PDF uses 24:1-12; Crossref supplies final pagination 24:1972-1983."
+  },
+  {
+    "citation_key": "Rangel2011",
+    "doi": "10.1016/j.toxicon.2011.04.014",
+    "data_keys": [
+      "2011_rangel_toxicon57",
+      "unscorable/2011_rangel_toxicon57"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Rovo2014",
+    "doi": "10.1021/bi500033c",
+    "data_keys": [
+      "2014_rovo_biochem53",
+      "unscorable/2014_rovo_biochem53",
+      "nmr/2014_rovo_biochem53",
+      "unscorable/2014_rovo_biochem53_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Elbaum2014",
+    "doi": "10.1021/bi500117c",
+    "data_keys": [
+      "2014_elbaum_biochem53",
+      "unscorable/2014_elbaum_biochem53",
+      "nmr/2014_elbaum_biochem53",
+      "unscorable/2014_elbaum_biochem53_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Iesmantavicius2013",
+    "doi": "10.1021/ja4045532",
+    "data_keys": [
+      "nmr/2013_iesmantavicius_jacs135"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Arai2015",
+    "doi": "10.1073/pnas.1512799112",
+    "data_keys": [
+      "2015_arai_pnas112",
+      "nmr/2015_arai_pnas112"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "PNAS Early Edition PDF has 1 of 6 pagination and no volume; Crossref supplies 112:9614-9619."
+  },
+  {
+    "citation_key": "Vermeer2012",
+    "doi": "10.1074/jbc.m112.359067",
+    "data_keys": [
+      "2012_vermeer_jbc287"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Walavalkar2013",
+    "doi": "10.1074/jbc.m112.431346",
+    "data_keys": [
+      "2013_walavalkar_jbc288",
+      "unscorable/2013_walavalkar_jbc288"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Samejima2015",
+    "doi": "10.1074/jbc.m115.645317",
+    "data_keys": [
+      "2015_samejima_jbc290"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Ulaeto2016",
+    "doi": "10.1128/aac.02146-15",
+    "data_keys": [
+      "2016_ulaeto_aac",
+      "unscorable/2016_ulaeto_aac"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Accepted manuscript title says Opposing Effects; published title and filename say Opposite Effects. Use published title. Crossref supplies 60:1984-1991."
+  },
+  {
+    "citation_key": "Haerteis2012",
+    "doi": "10.1159/000312590",
+    "data_keys": [
+      "2012_haerteis_cellphysiolbiochem29",
+      "unscorable/2012_haerteis_cellphysiolbiochem29",
+      "unscorable/2012_haerteis_cellphysiolbiochem29_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref uses Latin a-subunit; the paper's first-page title prints Greek alpha"
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Crossref and PDF filename use Latin a-subunit; first-page title prints Greek alpha. Preserve α in bibliography."
+  },
+  {
+    "citation_key": "Liang2016",
+    "doi": "10.1371/journal.pone.0154327",
+    "data_keys": [
+      "unscorable/2016_liang_plosone11"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  },
+  {
+    "citation_key": "Huang2012",
+    "doi": "10.3390/ijms13066849",
+    "data_keys": [
+      "2012_huang_ijms13",
+      "unscorable/2012_huang_ijms13"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    },
+    "complete_byline_evidence": "authors_bidirectional_check.tsv",
+    "first_page_review_note": "Title, authors and publication fields agree after typography normalization."
+  }
+]

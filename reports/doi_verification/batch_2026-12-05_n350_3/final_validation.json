@@ -1,0 +1,22 @@
+{
+  "new_entries": 51,
+  "papers": 25,
+  "fresh_crossref_records": 25,
+  "bibliography_additions": 25,
+  "bibliography_total": 468,
+  "published_authors_checked": 185,
+  "local_pdf_authors_checked": 184,
+  "documented_author_version_differences": 1,
+  "citations_rebuilt": 51,
+  "citations_changed": 50,
+  "old_manifest_entries_unchanged": true,
+  "measurement_metadata_unchanged": true,
+  "validation_files_unchanged": true,
+  "pdf_map_preserved": true,
+  "all_manifest_doi_checks_pass": true,
+  "doi_entries_passing": 504,
+  "citation_records_passing": 311,
+  "all_new_paper_first_pages_checked": true,
+  "filename_online_year_vs_print_year": 1,
+  "citation_rerun_changes": 0
+}
