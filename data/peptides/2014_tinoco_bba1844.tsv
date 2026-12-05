@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+S25up (MARCKS 16-35)	EKPGEAVAASPSKANGQENG			20	7.2	22.0	0.04	minus_theta222	790		deg cm2 dmol-1	Fig. 1	20 mM phosphate buffer saline pH 7.2 (saline concentration not stated: I from phosphate only);100 uM, 2 mm cell;room temperature - room temperature stated, stored at 22 C (N370 room-T rule);termini not stated (stored free);vector path (dashed): -793 at 222 nm (path vertex interpolation);check: dashed minimum near 201 nm -6.8e3 = text 'S25up -7000'

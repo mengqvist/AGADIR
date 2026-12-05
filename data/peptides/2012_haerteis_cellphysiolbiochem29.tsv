@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+wt alpha-13-mer (aENaC 180-192)	LRGTLPHPLQRLR	Ac	Am	13	7.0	19.85	0.0177	minus_theta222	3410		deg cm2 dmol-1	Fig. 3A	10 mM potassium phosphate pH 7;0.1 cm cell;Ac / NH2;50 uM;digitised solid trace -3.41e3 at 222 nm (run rows 139-147 (cols 417-423: dashes need +-3); +-0.3e3)
