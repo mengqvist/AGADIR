@@ -1,0 +1,96 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_HNHa_Hz	5.68		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.13		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.84		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_CprimeCprime_Hz	0.25		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_HNCb_Hz	2.39		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	1J_NCa_Hz	11.34		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	2J_NCa_Hz	8.45		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	27.0	0.0	3J_HNCa_Hz	0.7		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_HNHa_Hz	7.94		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_HNCprime_Hz	0.58		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_HaCprime_Hz	2.42		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_CprimeCprime_Hz	0.34		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_HNCb_Hz	1.38		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	1J_NCa_Hz	10.8		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	2J_NCa_Hz	7.8		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Val3	VVV			3	2	V	2.0	27.0	0.0	3J_HNCa_Hz	0.77		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	3J_HNHa_Hz	5.89		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);Gly3: 3J(HN,Halpha) measured on the Halpha protons
+Gly3	GGG			3	2	G	2.0	27.0	0.0	3J_HNCprime_Hz	1.1		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	3J_HaCprime_Hz	4.01		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	3J_CprimeCprime_Hz	0.26		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	1J_NCa_Hz	12.17		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	2J_NCa_Hz	9.05		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Gly3	GGG			3	2	G	2.0	27.0	0.0	3J_HNCa_Hz	0.78		Hz	Table 1	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala4	AAAA			4	2	A	2.0	27.0	0.0	3J_HNHa_Hz	5.62		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala4	AAAA			4	2	A	2.0	27.0	0.0	2J_NCa_Hz	8.56		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala4	AAAA			4	3	A	2.0	27.0	0.0	3J_HNHa_Hz	5.89		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala4	AAAA			4	3	A	2.0	27.0	0.0	2J_NCa_Hz	8.37		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	2	A	2.0	27.0	0.0	3J_HNHa_Hz	5.59		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	2	A	2.0	27.0	0.0	2J_NCa_Hz	8.55		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	3	A	2.0	27.0	0.0	3J_HNHa_Hz	5.74		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	3	A	2.0	27.0	0.0	2J_NCa_Hz	8.4		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	4	A	2.0	27.0	0.0	3J_HNHa_Hz	5.98		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala5	AAAAA			5	4	A	2.0	27.0	0.0	2J_NCa_Hz	8.27		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	2	A	2.0	27.0	0.0	3J_HNHa_Hz	5.6		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	2	A	2.0	27.0	0.0	2J_NCa_Hz	8.52		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	3	A	2.0	27.0	0.0	3J_HNHa_Hz	5.67		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	3	A	2.0	27.0	0.0	2J_NCa_Hz	8.34		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	4	A	2.0	27.0	0.0	3J_HNHa_Hz	5.8		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	4	A	2.0	27.0	0.0	2J_NCa_Hz	8.26		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	5	A	2.0	27.0	0.0	3J_HNHa_Hz	6.02		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala6	AAAAAA			6	5	A	2.0	27.0	0.0	2J_NCa_Hz	8.18		Hz	Table 2	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	3J_HNHa_Hz	5.61		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.15		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.89		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	3J_HNCb_Hz	2.31		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	1J_NCa_Hz	11.37		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	2J_NCa_Hz	8.52		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	2	A	2.0	27.0	0.0	3J_HNCa_Hz	0.71		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	3J_HNHa_Hz	5.66		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.2		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.85		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	3J_HNCb_Hz	2.2		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	1J_NCa_Hz	11.27		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	2J_NCa_Hz	8.29		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	3	A	2.0	27.0	0.0	3J_HNCa_Hz	0.66		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	3J_HNHa_Hz	5.77		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.2		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.8		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	3J_HNCb_Hz	2.23		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	1J_NCa_Hz	11.22		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	2J_NCa_Hz	8.22		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	4	A	2.0	27.0	0.0	3J_HNCa_Hz	0.56		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	3J_HNHa_Hz	5.92		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.19		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.56		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	3J_HNCb_Hz	2.23		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	1J_NCa_Hz	11.29		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	5	A	2.0	27.0	0.0	2J_NCa_Hz	8.24		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	3J_HNHa_Hz	6.04		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	3J_HNCprime_Hz	1.1		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	3J_HaCprime_Hz	1.67		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	3J_HNCb_Hz	2.21		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	1J_NCa_Hz	11.29		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala7	AAAAAAA			7	6	A	2.0	27.0	0.0	2J_NCa_Hz	8.18		Hz	Table 3	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column)
+Ala3	AAA			3	2	A	2.0	1.85	0.0	3J_HNHa_Hz	5.33		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	3J_HNCprime_Hz	1.08		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	3J_HaCprime_Hz	1.84		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	3J_HNCb_Hz	2.28		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	1J_NCa_Hz	11.43		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	2J_NCa_Hz	8.45		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	1.85	0.0	3J_HNCa_Hz	0.73		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);275 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	3J_HNHa_Hz	6.02		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	3J_HNCprime_Hz	1.11		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	3J_HaCprime_Hz	2.04		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	3J_HNCb_Hz	2.22		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	1J_NCa_Hz	11.29		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	2J_NCa_Hz	8.42		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	51.85	0.0	3J_HNCa_Hz	0.75		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);325 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	3J_HNHa_Hz	6.29		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	3J_HNCprime_Hz	1.02		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	3J_HaCprime_Hz	2.23		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	3J_HNCb_Hz	2.13		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	1J_NCa_Hz	11.21		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	2J_NCa_Hz	8.34		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K
+Ala3	AAA			3	2	A	2.0	76.85	0.0	3J_HNCa_Hz	0.8		Hz	Table 4	water pH 2 with 10 % D2O (HCl; no buffer);free termini ('free of any N- or C-terminal modifications');experimental (Exp column);350 K

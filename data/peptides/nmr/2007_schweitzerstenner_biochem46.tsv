@@ -1,0 +1,18 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+AAKA	AAKA			4	2	A		25.0	0.0	3J_HNHa_Hz	5.18		Hz	Table 2	~5 mM in 90 % H2O / 10 % D2O (or D2O), 25 C;pH not stated for the NMR samples;printed;free termini
+AAKA	AAKA			4	3	K		25.0	0.0	3J_HNHa_Hz	6.46		Hz	Table 2	~5 mM in 90 % H2O / 10 % D2O (or D2O), 25 C;pH not stated for the NMR samples;printed;free termini
+AAKA	AAKA			4	4	A		25.0	0.0	3J_HNHa_Hz	6.72		Hz	Table 2	~5 mM in 90 % H2O / 10 % D2O (or D2O), 25 C;pH not stated for the NMR samples;printed;free termini
+AAAA	AAAA			4	2	A		22.0	0.0	3J_HNHa_Hz	5.5		Hz	Table 3	conditions as Table 1 (0.025 M, room temperature) assumed;pH not stated;printed;free termini
+AAAA	AAAA			4	3	A		22.0	0.0	3J_HNHa_Hz	6.03		Hz	Table 3	conditions as Table 1 (0.025 M, room temperature) assumed;pH not stated;printed;free termini
+AAAA	AAAA			4	4	A		22.0	0.0	3J_HNHa_Hz	6.92		Hz	Table 3	conditions as Table 1 (0.025 M, room temperature) assumed;pH not stated;printed;free termini
+AAAA	AAAA			4	1	A		22.0	0.0	CaH_shift_ppm	4.01		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	1	A		22.0	0.0	Hb_shift_ppm	1.46		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	2	A		22.0	0.0	HN_shift_ppm	8.53		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	2	A		22.0	0.0	CaH_shift_ppm	4.27		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	2	A		22.0	0.0	Hb_shift_ppm	1.34		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	3	A		22.0	0.0	HN_shift_ppm	8.36		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	3	A		22.0	0.0	CaH_shift_ppm	4.22		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	3	A		22.0	0.0	Hb_shift_ppm	1.32		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	4	A		22.0	0.0	HN_shift_ppm	7.88		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	4	A		22.0	0.0	CaH_shift_ppm	4.04		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini
+AAAA	AAAA			4	4	A		22.0	0.0	Hb_shift_ppm	1.26		ppm	Table 1	0.025 M aqueous solution, room temperature (stored 22 C);pH not stated;referenced to water at 4.75 ppm;printed;free termini

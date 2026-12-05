@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+HPr9-30	GWAEGLHARPASIFVRAATATG	Ac	Am	22	7.0	5.0	0.0177	minus_theta222	1030		deg cm2 dmol-1	Fig. 1B	10 mM phosphate pH 7, 278 K, 20 uM, 0.1 cm cell;digitised open square -1.033e3 (+-0.05e3; square outline coverage 0.68 at px 429,129)

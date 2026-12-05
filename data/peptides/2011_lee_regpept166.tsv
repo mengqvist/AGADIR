@@ -1,0 +1,3 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+#3.1	KKWLKKWLK		Am	9	6.7	20.0	0.0148	minus_theta222	-1830		deg cm2 dmol-1	Fig. 2A	10 mM sodium phosphate pH 6.7;50 uM, 0.2 cm cell, 20 C;C-terminal amide; N-terminus free (as synthesised);digitised vector trace 1.831e3 (mean of 221-223 nm; trace steps +-0.4e3: 221/222/223 nm: 1.49, 1.67, 2.33);positive 222-nm signal (Trp-Trp band near 225-230 nm)
+#4.2	LLKWLKKWLKK		Am	11	6.7	20.0	0.0148	minus_theta222	2100		deg cm2 dmol-1	Fig. 2A	10 mM sodium phosphate pH 6.7;50 uM, 0.2 cm cell, 20 C;C-terminal amide; N-terminus free (as synthesised);digitised vector trace -2.100e3 (mean of 221-223 nm; trace steps +-0.4e3: 221/222/223 nm: -2.56, -2.21, -1.53)

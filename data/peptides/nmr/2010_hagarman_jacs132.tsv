@@ -1,0 +1,39 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+GAG	GAG			3	2	A	2.0	25.0	0.0	3J_HNHa_Hz	6.11	0.02	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	3J_HNHa_Hz	7.46	0.08	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	3J_HNHa_Hz	7.45	0.02	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	3J_HNHa_Hz	6.99	0.07	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	3J_HNHa_Hz	6.99	0.02	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	3J_HNHa_Hz	6.78	0.01	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GKG	GKG			3	2	K	1.5	25.0	0.0	3J_HNHa_Hz	6.6	0.02	Hz	Table 1	0.1 M in 90 % H2O / 10 % D2O, pD 1.5 (DCl);temperature not stated for GKG / GMG (stored 25 C);free termini;printed
+GMG	GMG			3	2	M	1.5	25.0	0.0	3J_HNHa_Hz	7.08	0.02	Hz	Table 1	0.1 M in 90 % H2O / 10 % D2O, pD 1.5 (DCl);temperature not stated for GKG / GMG (stored 25 C);free termini;printed
+GAG	GAG			3	2	A	2.0	25.0	0.0	3J_HNCprime_Hz	1.18	0.07	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	3J_HNCprime_Hz	0.91	0.12	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	3J_HNCprime_Hz	0.88	0.15	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	3J_HNCprime_Hz	0.87	0.18	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	3J_HNCprime_Hz	0.94	0.11	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	3J_HNCprime_Hz	0.84	0.09	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GAG	GAG			3	2	A	2.0	25.0	0.0	3J_HaCprime_Hz	2.02	0.1	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	3J_HaCprime_Hz	2.33	0.15	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	3J_HaCprime_Hz	2.2	0.27	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	3J_HaCprime_Hz	2.77	0.32	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	3J_HaCprime_Hz	2.07	0.16	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	3J_HaCprime_Hz	2.45	0.03	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GAG	GAG			3	2	A	2.0	25.0	0.0	3J_HNCb_Hz	2.32	0.06	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	3J_HNCb_Hz	1.59	0.06	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	3J_HNCb_Hz	1.79	0.17	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	3J_HNCb_Hz	1.71	0.12	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	3J_HNCb_Hz	1.59	0.24	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	3J_HNCb_Hz	1.75	0.15	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GAG	GAG			3	2	A	2.0	25.0	0.0	1J_NCa_Hz	11.28	0.07	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	1J_NCa_Hz	11.24	0.02	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	1J_NCa_Hz	11.48	0.04	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	1J_NCa_Hz	11.73	0.05	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	1J_NCa_Hz	11.24	0.03	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	1J_NCa_Hz	10.96	0.1	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GAG	GAG			3	2	A	2.0	25.0	0.0	2J_NCa_Hz	8.51	0.03	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GVG	GVG			3	2	V	2.0	25.0	0.0	2J_NCa_Hz	8.01	0.02	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GFG	GFG			3	2	F	2.0	25.0	0.0	2J_NCa_Hz	8.28	0.04	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GSG	GSG			3	2	S	2.0	25.0	0.0	2J_NCa_Hz	7.86	0.06	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GEG	GEG			3	2	E	2.0	25.0	0.0	2J_NCa_Hz	8.38	0.04	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
+GLG	GLG			3	2	L	2.0	25.0	0.0	2J_NCa_Hz	8.24	0.09	Hz	Table 1	90 % H2O / 10 % D2O, pH 2 (HCl), 298 K;13C/15N-labelled central and flanking residues;free termini;printed
