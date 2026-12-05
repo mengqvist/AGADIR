@@ -1,0 +1,464 @@
+[
+  {
+    "citation_key": "Hudson2004",
+    "doi": "10.1002/bip.20126",
+    "data_keys": [
+      "2004_hudson_biopolymers76",
+      "unscorable/2004_hudson_biopolymers76"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Landon2006",
+    "doi": "10.1002/bip.20370",
+    "data_keys": [
+      "2006_landon_biopolymers81",
+      "unscorable/2006_landon_biopolymers81"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "DAbramo2006",
+    "doi": "10.1002/bip.20404",
+    "data_keys": [
+      "2006_dabramo_biopolymers81",
+      "unscorable/2006_dabramo_biopolymers81"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Wang2006",
+    "doi": "10.1002/bip.20558",
+    "data_keys": [
+      "2006_wang_biopolymers83",
+      "unscorable/2006_wang_biopolymers83",
+      "nmr/2006_wang_biopolymers83",
+      "unscorable/2006_wang_biopolymers83_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Arai2006",
+    "doi": "10.1002/prot.20675",
+    "data_keys": [
+      "2006_arai_proteins62",
+      "unscorable/2006_arai_proteins62"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Barrett2006",
+    "doi": "10.1002/prot.20819",
+    "data_keys": [
+      "2005_barrett_proteins60"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Baginska2008",
+    "doi": "10.1002/psc.923",
+    "data_keys": [
+      "unscorable/2008_baginska_jpeptsci14"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Maroun2005",
+    "doi": "10.1002/rcm.2093",
+    "data_keys": [
+      "2005_maroun_rcms19",
+      "unscorable/2005_maroun_rcms19"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Read2004",
+    "doi": "10.1016/j.colsurfb.2004.02.004",
+    "data_keys": [
+      "2004_read_colsurfb37"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Dastmalchi2004",
+    "doi": "10.1016/j.jsb.2004.01.004",
+    "data_keys": [
+      "2004_dastmalchi_jsb146",
+      "unscorable/2004_dastmalchi_jsb146",
+      "nmr/2004_dastmalchi_jsb146"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Satheeshkumar2004",
+    "doi": "10.1016/j.jsb.2004.05.006",
+    "data_keys": [
+      "unscorable/2004_satheeshkumar_jsb148"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Starzyk2005",
+    "doi": "10.1021/bi0481444",
+    "data_keys": [
+      "2005_starzyk_biochem44",
+      "unscorable/2005_starzyk_biochem44"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref includes a literal escaped thin-space sequence after the colon; first-page title confirms ordinary spacing"
+    }
+  },
+  {
+    "citation_key": "Lequin2006",
+    "doi": "10.1021/bi051711i",
+    "data_keys": [
+      "2006_lequin_biochem45",
+      "unscorable/2006_lequin_biochem45"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Tamburro2006",
+    "doi": "10.1021/bi060289i",
+    "data_keys": [
+      "2006_tamburro_biochem45",
+      "unscorable/2006_tamburro_biochem45"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref includes a literal escaped thin-space sequence after the colon; first-page title confirms ordinary spacing"
+    }
+  },
+  {
+    "citation_key": "Zondlo2006",
+    "doi": "10.1021/bi060309g",
+    "data_keys": [
+      "2006_zondlo_biochem45",
+      "unscorable/2006_zondlo_biochem45",
+      "nmr/2006_zondlo_biochem45"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref includes a literal escaped thin-space sequence after the colon; first-page title confirms ordinary spacing"
+    }
+  },
+  {
+    "citation_key": "Liu2005",
+    "doi": "10.1042/bj20050688",
+    "data_keys": [
+      "2005_liu_biochemj392",
+      "unscorable/2005_liu_biochemj392",
+      "nmr/2005_liu_biochemj392"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Knight2005",
+    "doi": "10.1074/jbc.m504887200",
+    "data_keys": [
+      "2005_knight_jbc280",
+      "unscorable/2005_knight_jbc280"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Saviano2005",
+    "doi": "10.1111/j.1399-3011.2005.00226.x",
+    "data_keys": [
+      "2005_saviano_jpeptres65",
+      "unscorable/2005_saviano_jpeptres65",
+      "unscorable/2005_saviano_jpeptres65_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref includes the title's asterisk linking to a dedication footnote; excluded per rendered first page"
+    }
+  },
+  {
+    "citation_key": "Chen2006",
+    "doi": "10.1111/j.1747-0285.2006.00349.x",
+    "data_keys": [
+      "2006_chen_cbdd67",
+      "unscorable/2006_chen_cbdd67"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Gallo2005",
+    "doi": "10.1177/039463200501800111",
+    "data_keys": [
+      "unscorable/2005_gallo_ijip18"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "Chiovitti",
+      "fp_title": 0.94,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "first-page OCR reads CHIOVITT1; rendered byline confirms K. CHIOVITTI and all 14 authors (2026-12-05)",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Jas2004",
+    "doi": "10.1529/biophysj.104.045419",
+    "data_keys": [
+      "2004_jas_biophysj87"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  }
+]
