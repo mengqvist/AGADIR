@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+PDCD5-(1-26)	GSADEELEALRRQRLAELQAKHGDPGD			27	6.5	25.0	0.0267	minus_theta222	18360		deg cm2 dmol-1	Fig. 2	20 mM phosphate pH 6.5;0.125 mg/ml (~40 uM), 1 mm cell;'room temperature (25 C)';digitised filled square at 222 nm (-18.36e3; 221/223 nm -18.15/-17.95);recombinant (His6-HR52 fusion, thrombin cleavage): Gly0-Ser1 replace Met1; free termini

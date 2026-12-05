@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+PDCD5-(1-26)	GSADEELEALRRQRLAELQAKHGDPGD			27	6.5	25.0	0.0267	helix_percent_CONTIN	54.4		%	text	CONTIN (CDPro) deconvolution of the Fig. 2 spectrum: 54.4 % helix, 28.4 % coil, 12.6 % turn, 4.6 % sheet;deconvolution fraction (not a 222-nm helicity);recombinant (His6-HR52 fusion, thrombin cleavage): Gly0-Ser1 replace Met1; free termini
