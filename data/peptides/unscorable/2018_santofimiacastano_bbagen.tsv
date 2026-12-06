@@ -1,0 +1,5 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+P-1	VKNWMTETLLRQ	Ac	Am	12				helix_percent_compiled	8.4		percent	Table 1	compiled: 'Data from (26)' = Domenech et al. 2011 Biomacromolecules 12, 3252 (not in the corpus); conditions not given here;printed (text layer)
+P-2	VKNWMTEYLLVQ	Ac	Am	12				helix_percent_compiled	5.7		percent	Table 1	compiled: 'Data from (26)' = Domenech et al. 2011 Biomacromolecules 12, 3252 (not in the corpus); conditions not given here;printed (text layer)
+P-3	VKNWMTEYLLRQ	Ac	Am	12				helix_percent_compiled	8.2		percent	Table 1	compiled: 'Data from (26)' = Domenech et al. 2011 Biomacromolecules 12, 3252 (not in the corpus); conditions not given here;printed (text layer)
+P-4	VKNWMTETLLVQ	Ac	Am	12				helix_percent_compiled	6.9		percent	Table 1	compiled: 'Data from (26)' = Domenech et al. 2011 Biomacromolecules 12, 3252 (not in the corpus); conditions not given here;printed (text layer)

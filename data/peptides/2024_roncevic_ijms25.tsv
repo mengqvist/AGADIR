@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+mesco-2	FFRRIGRAFSRVGRGIGRGFRQLGRLMPRGNYKICLGRCP			40	7.4	22.0	0.0223	minus_theta222	430		deg cm2 dmol-1	Fig. 4a	10 mM sodium phosphate ('neutral pH'; the paper's phosphate buffer 10 mM pH 7.4);T_assumed_22C: no temperature stated (N370 rev 4: stored at 22 C, OPT-IN);20 uM;termini not stated (stored free);Cys36 / Cys39 redox state of the synthetic peptide not stated;Fig. 4a trace at 222 nm (+-0.15e3); upper black run rows 307-308 (solid SPB)
