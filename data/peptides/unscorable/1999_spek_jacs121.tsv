@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+A22	AOOAAAAAAAAAAAAAOOAGGY	Ac	Am	22	7.0	4.0	0.0118	minus_theta222	13520		deg cm2 dmol-1	Fig. 3	nonstandard_residue=ornithine (O);10 mM KF + 1 mM phosphate pH 7 (I with KF as a 1:1 salt);50 uM (Tyr absorbance);raster read at 222 nm (+-0.2e3)
+K22	AOOAAAAAAKAAAAAAOOAGGY	Ac	Am	22	7.0	4.0	0.0118	minus_theta222	11670		deg cm2 dmol-1	Fig. 3	nonstandard_residue=ornithine (O);10 mM KF + 1 mM phosphate pH 7 (I with KF as a 1:1 salt);50 uM (Tyr absorbance);raster read at 222 nm (+-0.2e3);dotted trace (sparse at 222 nm)
+O22	AOOAAAAAAOAAAAAAOOAGGY	Ac	Am	22	7.0	4.0	0.0118	minus_theta222	7850		deg cm2 dmol-1	Fig. 3	nonstandard_residue=ornithine (O);10 mM KF + 1 mM phosphate pH 7 (I with KF as a 1:1 salt);50 uM (Tyr absorbance);raster read at 222 nm (+-0.2e3)
