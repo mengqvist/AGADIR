@@ -1,0 +1,32 @@
+--- before/n350_doi.py
++++ after/n350_doi.py
+@@ -137,6 +137,9 @@
+ # Paper-verified registry corrections, scoped to DOI and the exact normalized typo.
+ # N380 first-page review; also recorded in n350_citations.py AUTHOR_OVERRIDE.
+ AUTHOR_CORRECTIONS = {
++    "10.1021/ja00042a047": {
++        "kellenbach": ("Kallenbach", "Crossref Kellenbach is a typo; rendered first-page byline prints Kallenbach (N470 review)."),
++    },
+     "10.1002/(sici)1097-0282(1999)51:2<145::aid-bip4>3.0.co;2-4": {
+         "wthrich": ("Wüthrich", "Crossref W�thrich has a replacement character; rendered first-page byline prints Wüthrich (N420 review)."),
+     },
+--- before/n350_citations.py
++++ after/n350_citations.py
+@@ -313,6 +313,9 @@
+         "Crossref inserts a space in Pa -MAP2; accepted and published first-page titles print Pa-MAP2"),
+ })
+ PAGES_OVERRIDE = {"10.3389/fmicb.2011.00128": "128"}
++TITLE_OVERRIDE["10.1021/ja00003a041"] = (
++    "Analysis of Asymmetry in the Distribution of Helical Residues in Peptides by <sup>1</sup>H Nuclear Magnetic Resonance",
++    "Crossref substitutes proton; rendered first-page title prints 1H (N470, 2026-12-06)")
+ GIVEN_OVERRIDE = {
+     "10.2174/092986607780090784": {"Hurtado-Gomez": "Estefanía", "Neira": "José L."},  # first-page byline, N450
+     "10.1002/pro.435": {"Nørholm": "Ann-Beth"},  # normalize registry figure dash in hyphenated given name
+@@ -333,6 +336,7 @@
+ # Author family names where the registry record is wrong; the paper's first page decides (N380, 2026-11-08). Applied to new
+ # records only. All-capital families (small-capital journals: EJB, IJPPR) are title-cased separately (cap_family).
+ AUTHOR_OVERRIDE = {
++    "10.1021/ja00042a047": {"Kellenbach": "Kallenbach"},  # rendered first-page byline, N470
+     "10.1002/cbic.201600413": {"Di\u2005Natale": "Di Natale"},  # first-page byline uses ordinary spacing
+     "10.2174/092986607780090784": {"Hurtado-Gomez": "Hurtado-Gómez"},  # first-page accents, N450
+     "10.1002/pro.435": {"Hendus‒Altenburger": "Hendus-Altenburger"},

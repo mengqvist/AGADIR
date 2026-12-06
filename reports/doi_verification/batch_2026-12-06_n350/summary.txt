@@ -1,0 +1,64 @@
+DOI step completed 2026-12-06 (N470 / literature round 21).
+
+36 new manifest entries / 22 papers. All DOI mappings found by exact PDF stem
+in reports/missing_helicity_papers.tsv. doi_list_lookup.tsv records each lookup.
+22 fresh Crossref records are preserved in crossref_records/; URLs, fetch
+timestamps and SHA-256 hashes are in crossref_fetches.json.
+
+Added 22 records to reports/references.bib (now 490 records). Rebuilt all 36
+new manifest citations from the bibliography; 32 text changes and four already
+identical citations. Replaced source_pdf with doi in all 36 entries.
+key_to_pdf.tsv preserves their key / DOI / bibliography key / PDF relationships.
+The cumulative reasoning/evidence/n350_doi_check.tsv preserves all 540 mappings.
+
+Checked year, first author, volume, first page/article and title against each
+original citation, filename and article first page. Filenames do not encode
+volume/pages. identity_check.tsv distinguishes explicit matching coordinates
+from coordinates absent in accepted/early-view versions and supplied by Crossref.
+Eight papers gained final volume/pages: Wu 2019 (20:2118-2124), O'Shea 2017
+(292:512-527), Vasquez-Montes 2018 (1860:534-543), Goyal 2017 (23:431-437),
+Benetti 2019 (48:203-212), Santofimia-Castano 2018 (1862:1283-1295),
+Roncevic 2018 (61:2924-2936), and Aschi 2020 (1862:183055).
+O'Shea, Vasquez-Montes and Aschi have earlier dates in their local manuscripts
+(2016, 2017 and 2019) than their final print years (2017, 2018 and 2020).
+Today's Crossref records retain only the final print years for these three.
+
+All 129 authors in 22 complete bylines checked in both directions, with order
+and given names checked separately so repeated surnames cannot hide differences.
+Independent article-page transcriptions: first_page_review.json.
+Per-author comparisons: authors_individual_check.tsv.
+Per-paper membership/order checks: authors_bidirectional_check.tsv.
+
+Resolved differences:
+- Lyu 1992: Crossref says Kellenbach; rendered article byline says Kallenbach.
+  Corrected the bibliography and registered the DOI-specific correction in both
+  cumulative DOI/citation checkers.
+- Wu 2019: cover sheet reverses Shou-Ling and Shing-Jong Huang. Article first
+  page (PDF page 2) agrees with Crossref: Shing-Jong followed by Shou-Ling.
+  Used article order. Article prints Richard P. Cheng; cover expands Ping.
+  Final published title differs from the accepted title; used Crossref's final
+  title, which also matches the filename.
+- Liff 1991: rendered title prints 1H nuclear magnetic resonance; Crossref
+  substitutes proton. Preserved printed 1H via a DOI-specific title override.
+  Paper prints N. R. Kallenbach; registry expands N. to Neville.
+- Alves de Souza 2020: page prints Luis Mauricio T R Lima (with accents).
+  Crossref and PubMed both segment family as T R Lima, given as Luis Mauricio;
+  retained this segmentation, preserving the complete displayed name. The
+  original citation used Lima, L.M.T.R.; no author was added or omitted.
+- O'Shea 2017: final title/filename include Protein before Radical; local
+  accepted title omits it. Used final Crossref title.
+- Shalongo 1994 and Roncevic 2024: checked rendered pages to resolve OCR
+  omissions/misreads of isotope notation, Stellwagen and surname accents.
+
+Final checks: all 540 manifest DOI checks pass; all 333 used bibliography records
+pass the established citation checker; all 22 new article first pages reviewed;
+zero citation changes on a rebuild. Existing bibliography records and earlier
+manifest entries are unchanged. Every measurement/validation file is hash-
+identical to its pre-apply version, and all extraction metadata is unchanged.
+Detailed results: final_validation.json; reproducible checks: validate_final.py.
+
+The committed audit is preserved in reports/doi_verification/batch_2026-12-06_n350/.
+The larger working audit, page renders, snapshots and validation scripts remain
+local in reasoning/evidence/doi_step_2026-12-06_n470/, following prior batches.
+Source PDFs remain local under doc/. script_changes.patch records the two
+DOI-specific corrections to the local cumulative checkers.

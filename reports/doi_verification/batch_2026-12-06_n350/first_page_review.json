@@ -1,0 +1,848 @@
+[
+  {
+    "index": 0,
+    "key": "1989_lyu_jacs111",
+    "doi": "10.1021/ja00189a067",
+    "pdf": "doc/1989_lyu_The-role-of-ion-pairs-in-alpha-helix-stability-two-new-designed-helical-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Lyu",
+        "given": "Ping Chiang"
+      },
+      {
+        "family": "Marky",
+        "given": "Luis A."
+      },
+      {
+        "family": "Kallenbach",
+        "given": "Neville R."
+      }
+    ],
+    "paper_fields": {
+      "year": "1989",
+      "volume": "111",
+      "first_page_or_article": "2733"
+    },
+    "review_note": "Article starts after preceding article on the same page. Render confirms 111:2733 and Greek alpha."
+  },
+  {
+    "index": 1,
+    "key": "1992_lyu_jacs114",
+    "doi": "10.1021/ja00042a047",
+    "pdf": "doc/1992_lyu_Position-dependent-stabilizing-effects-in-alpha-helices-N-terminal-capping-in-synthetic-model-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Lyu",
+        "given": "Pingchiang C."
+      },
+      {
+        "family": "Zhou",
+        "given": "Hongxing X."
+      },
+      {
+        "family": "Jelveh",
+        "given": "Nazanin"
+      },
+      {
+        "family": "Wemmer",
+        "given": "David E."
+      },
+      {
+        "family": "Kallenbach",
+        "given": "Neville R."
+      }
+    ],
+    "paper_fields": {
+      "year": "1992",
+      "volume": "114",
+      "first_page_or_article": "6560"
+    },
+    "review_note": "Crossref misspells last author Kellenbach; rendered article byline prints Kallenbach. Article follows preceding article on same page."
+  },
+  {
+    "index": 2,
+    "key": "1994_zhou_jacs116",
+    "doi": "10.1021/ja00082a049",
+    "pdf": "doc/1994_zhou_Structure-of-a-C-Terminal-alpha-Helix-Cap-in-a-Synthetic-Peptide.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Zhou",
+        "given": "Hongxing X."
+      },
+      {
+        "family": "Lyu",
+        "given": "Pingchiang C."
+      },
+      {
+        "family": "Wemmer",
+        "given": "David E."
+      },
+      {
+        "family": "Kallenbach",
+        "given": "Neville R."
+      }
+    ],
+    "paper_fields": {
+      "year": "1994",
+      "volume": "116",
+      "first_page_or_article": "1139"
+    },
+    "review_note": "Rendered byline confirms Hongxing X. Zhou and Pingchiang C. Lyu; trailing OCR characters are affiliation marks."
+  },
+  {
+    "index": 3,
+    "key": "1998_williams_jacs120",
+    "doi": "10.1021/ja9801947",
+    "pdf": "doc/1998_williams_High-Helicities-of-Lys-Containing-Ala-Rich-Peptides-Are-Primarily-Attributable-to-a-Large-Context-Dependent-Lys-Stabilization.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Williams",
+        "given": "Lawrence"
+      },
+      {
+        "family": "Kather",
+        "given": "Kristian"
+      },
+      {
+        "family": "Kemp",
+        "given": "D. S."
+      }
+    ],
+    "paper_fields": {
+      "year": "1998",
+      "volume": "120",
+      "first_page_or_article": "11033"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 4,
+    "key": "1994_jasanoff_biochem33",
+    "doi": "10.1021/bi00174a020",
+    "pdf": "doc/1994_jasanoff_Quantitative-Determination-of-Helical-Propensities-from-Trifluoroethanol-Titration-Curves.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Jasanoff",
+        "given": "Alan"
+      },
+      {
+        "family": "Fersht",
+        "given": "Alan R."
+      }
+    ],
+    "paper_fields": {
+      "year": "1994",
+      "volume": "33",
+      "first_page_or_article": "2129"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 5,
+    "key": "1994_shalongo_jacs116_2500",
+    "doi": "10.1021/ja00085a034",
+    "pdf": "doc/1994_shalongo_Analysis-of-the-Thermal-Transitions-of-a-Model-Helical-Peptide-Using-13C-NMR.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Shalongo",
+        "given": "William"
+      },
+      {
+        "family": "Dugad",
+        "given": "Laxmichand"
+      },
+      {
+        "family": "Stellwagen",
+        "given": "Earle"
+      }
+    ],
+    "paper_fields": {
+      "year": "1994",
+      "volume": "116",
+      "first_page_or_article": "2500"
+    },
+    "review_note": "Rendered page confirms 13C NMR in title and Earle Stellwagen; text layer drops 13C and misreads Stellwagen."
+  },
+  {
+    "index": 6,
+    "key": "unscorable/1991_jackson_jacs113",
+    "doi": "10.1021/ja00024a067",
+    "pdf": "doc/1991_jackson_General-approach-to-the-synthesis-of-short-alpha-helical-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Jackson",
+        "given": "David Y."
+      },
+      {
+        "family": "King",
+        "given": "David S."
+      },
+      {
+        "family": "Chmielewski",
+        "given": "Jean"
+      },
+      {
+        "family": "Singh",
+        "given": "Sunil"
+      },
+      {
+        "family": "Schultz",
+        "given": "Peter G."
+      }
+    ],
+    "paper_fields": {
+      "year": "1991",
+      "volume": "113",
+      "first_page_or_article": "9391"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 7,
+    "key": "nmr/1991_liff_jacs113",
+    "doi": "10.1021/ja00003a041",
+    "pdf": "doc/1991_liff_Analysis-of-asymmetry-in-the-distribution-of-helical-residues-in-peptides-by-proton-nuclear-magnetic-resonance.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Liff",
+        "given": "M. I."
+      },
+      {
+        "family": "Lyu",
+        "given": "P. C."
+      },
+      {
+        "family": "Kallenbach",
+        "given": "N. R."
+      }
+    ],
+    "paper_fields": {
+      "year": "1991",
+      "volume": "113",
+      "first_page_or_article": "1014"
+    },
+    "review_note": "Rendered title prints 1H Nuclear Magnetic Resonance; Crossref substitutes proton. Paper prints N. R. Kallenbach; Crossref expands N. to Neville."
+  },
+  {
+    "index": 8,
+    "key": "unscorable/2019_wu_chembiochem",
+    "doi": "10.1002/cbic.201900231",
+    "pdf": "doc/2019_wu_Effects-of-Arginine-Deimination-and-Citrulline-Side-Chain-Length-on-Peptide-Secondary-Structure-Formation.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Wu",
+        "given": "Po-Yi"
+      },
+      {
+        "family": "Chen",
+        "given": "Chin-Yi"
+      },
+      {
+        "family": "Li",
+        "given": "Jhe-Hao"
+      },
+      {
+        "family": "Lin",
+        "given": "Jin-Kai"
+      },
+      {
+        "family": "Chen",
+        "given": "Ting-Hsuan"
+      },
+      {
+        "family": "Huang",
+        "given": "Shing-Jong"
+      },
+      {
+        "family": "Huang",
+        "given": "Shou-Ling"
+      },
+      {
+        "family": "Cheng",
+        "given": "Richard P."
+      }
+    ],
+    "paper_fields": {
+      "year": "",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Cover sheet reverses Shou-Ling Huang and Shing-Jong Huang, but article first page (PDF page 2) agrees with Crossref: Shing-Jong then Shou-Ling. Cover says Richard Ping Cheng; article says Richard P. Cheng. Accepted title differs from final Crossref title (Effect -> Effects; added Peptide). Final volume/pages from Crossref."
+  },
+  {
+    "index": 9,
+    "key": "2017_oshea_jbc",
+    "doi": "10.1074/jbc.m116.753426",
+    "pdf": "doc/2017_o-shea_Structures-and-Short-Linear-Motif-of-Disordered-Transcription-Factor-Regions-Provide-Clues-to-the-Interactome-of-the-Cellular-Hub-Protein-Radical-induced-Cell-Death1.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "O’Shea",
+        "given": "Charlotte"
+      },
+      {
+        "family": "Staby",
+        "given": "Lasse"
+      },
+      {
+        "family": "Bendsen",
+        "given": "Sidsel Krogh"
+      },
+      {
+        "family": "Tidemand",
+        "given": "Frederik Grønbæk"
+      },
+      {
+        "family": "Redsted",
+        "given": "Andreas"
+      },
+      {
+        "family": "Willemoës",
+        "given": "Martin"
+      },
+      {
+        "family": "Kragelund",
+        "given": "Birthe B."
+      },
+      {
+        "family": "Skriver",
+        "given": "Karen"
+      }
+    ],
+    "paper_fields": {
+      "year": "2016",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Accepted manuscript published online November 2016; filename/citation use 2017 print year. Accepted title omits Protein before Radical; final Crossref title and filename include it. Final volume/pages from Crossref."
+  },
+  {
+    "index": 10,
+    "key": "2018_vasquezmontes_bbamem",
+    "doi": "10.1016/j.bbamem.2017.11.006",
+    "pdf": "doc/2018_vasquez-montes_Comparison-of-lipid-dependent-bilayer-insertion-of-pHLIP-and-its-P20G-variant.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Vasquez-Montes",
+        "given": "Victor"
+      },
+      {
+        "family": "Gerhart",
+        "given": "Janessa"
+      },
+      {
+        "family": "King",
+        "given": "Kelly E."
+      },
+      {
+        "family": "Thévenin",
+        "given": "Damien"
+      },
+      {
+        "family": "Ladokhin",
+        "given": "Alexey S."
+      }
+    ],
+    "paper_fields": {
+      "year": "2017",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Accepted in 2017; filename/citation use 2018 print year. Final volume/pages from Crossref."
+  },
+  {
+    "index": 11,
+    "key": "2017_goyal_jpeptsci",
+    "doi": "10.1002/psc.3005",
+    "pdf": "doc/2017_goyal_N-terminal-diproline-and-charge-group-effects-on-the-stabilization-of-helical-conformation-in-alanine-based-short-peptides-CD-studies-with-water-and-methanol-as-solvent.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Goyal",
+        "given": "Bhupesh"
+      },
+      {
+        "family": "Srivastava",
+        "given": "Kinshuk Raj"
+      },
+      {
+        "family": "Durani",
+        "given": "Susheel"
+      }
+    ],
+    "paper_fields": {
+      "year": "2017",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Early-view PDF dated 2017 lacks final volume/pages; supplied from Crossref."
+  },
+  {
+    "index": 12,
+    "key": "2020_alvesdesouza_bbapap1868",
+    "doi": "10.1016/j.bbapap.2020.140440",
+    "pdf": "doc/2020_alves-de-souza_Physicochemical-and-structural-properties-of-lunasin-revealed-by-spectroscopic-chromatographic-and-molecular-dynamics-approaches.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Alves de Souza",
+        "given": "Stephanny Miranda"
+      },
+      {
+        "family": "Fernandes",
+        "given": "Tácio Vinício Amorim"
+      },
+      {
+        "family": "Kalume",
+        "given": "Dário Eluan"
+      },
+      {
+        "family": "Lima",
+        "given": "Luís Maurício T R"
+      },
+      {
+        "family": "Pascutti",
+        "given": "Pedro Geraldo"
+      },
+      {
+        "family": "de Souza",
+        "given": "Theo Luiz Ferraz"
+      }
+    ],
+    "paper_fields": {
+      "year": "2020",
+      "volume": "1868",
+      "first_page_or_article": "140440"
+    },
+    "review_note": "First page prints Luís Maurício T R Lima; original citation uses Lima, L.M.T.R. Crossref and PubMed both segment the family as T R Lima and given names as Luís Maurício. Preserve this registry segmentation in the bibliography; its full displayed name exactly matches the page. The page itself does not mark the family/given boundary."
+  },
+  {
+    "index": 13,
+    "key": "2021_chang_jctc17",
+    "doi": "10.1021/acs.jctc.0c01243",
+    "pdf": "doc/2021_chang_Exploring-the-Conformational-Landscape-of-the-Neh4-and-Neh5-Domains-of-Nrf2-Using-Two-Different-Force-Fields-and-Circular-Dichroism.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Chang",
+        "given": "Megan"
+      },
+      {
+        "family": "Wilson",
+        "given": "Carter J."
+      },
+      {
+        "family": "Karunatilleke",
+        "given": "Nadun Chanaka"
+      },
+      {
+        "family": "Moselhy",
+        "given": "Mohamed Hesham"
+      },
+      {
+        "family": "Karttunen",
+        "given": "Mikko"
+      },
+      {
+        "family": "Choy",
+        "given": "Wing-Yiu"
+      }
+    ],
+    "paper_fields": {
+      "year": "2021",
+      "volume": "17",
+      "first_page_or_article": "3145"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 14,
+    "key": "2021_gadhave_micpath158",
+    "doi": "10.1016/j.micpath.2021.105041",
+    "pdf": "doc/2021_gadhave_Conformational-dynamics-of-13-amino-acids-long-NSP11-of-SARS-CoV-2-under-membrane-mimetics-and-different-solvent-conditions.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Gadhave",
+        "given": "Kundlik"
+      },
+      {
+        "family": "Kumar",
+        "given": "Prateek"
+      },
+      {
+        "family": "Kumar",
+        "given": "Ankur"
+      },
+      {
+        "family": "Bhardwaj",
+        "given": "Taniya"
+      },
+      {
+        "family": "Garg",
+        "given": "Neha"
+      },
+      {
+        "family": "Giri",
+        "given": "Rajanish"
+      }
+    ],
+    "paper_fields": {
+      "year": "2021",
+      "volume": "158",
+      "first_page_or_article": "105041"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 15,
+    "key": "unscorable/2020_he_ijms21",
+    "doi": "10.3390/ijms21072571",
+    "pdf": "doc/2020_he_Conformational-Characterization-of-Native-and-L17AF19A-Substituted-Dutch-Type-beta-Amyloid-Peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "He",
+        "given": "Kai-Cyuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Yi-Ru"
+      },
+      {
+        "family": "Liang",
+        "given": "Chu-Ting"
+      },
+      {
+        "family": "Huang",
+        "given": "Shi-Jie"
+      },
+      {
+        "family": "Tzeng",
+        "given": "Chung-Ying"
+      },
+      {
+        "family": "Chang",
+        "given": "Chi-Fon"
+      },
+      {
+        "family": "Huang",
+        "given": "Shing-Jong"
+      },
+      {
+        "family": "Huang",
+        "given": "Hsien-Bin"
+      },
+      {
+        "family": "Lin",
+        "given": "Ta-Hsien"
+      }
+    ],
+    "paper_fields": {
+      "year": "2020",
+      "volume": "21",
+      "first_page_or_article": "2571"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 16,
+    "key": "unscorable/2019_benetti_eurbiophysj_nmr",
+    "doi": "10.1007/s00249-019-01346-7",
+    "pdf": "doc/2019_benetti_NMR-model-structure-of-the-antimicrobial-peptide-maximin-3.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Benetti",
+        "given": "Silvia"
+      },
+      {
+        "family": "Timmons",
+        "given": "Patrick Brendan"
+      },
+      {
+        "family": "Hewage",
+        "given": "Chandralal M."
+      }
+    ],
+    "paper_fields": {
+      "year": "2019",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Early-view PDF lacks final volume/pages; supplied from Crossref."
+  },
+  {
+    "index": 17,
+    "key": "unscorable/2018_santofimiacastano_bbagen",
+    "doi": "10.1016/j.bbagen.2018.03.009",
+    "pdf": "doc/2018_santofimia-castano_Amphipathic-helical-peptides-hamper-protein-protein-interactions-of-the-intrinsically-disordered-chromatin-nuclear-protein-1-NUPR1.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Santofimia-Castaño",
+        "given": "Patricia"
+      },
+      {
+        "family": "Rizzuti",
+        "given": "Bruno"
+      },
+      {
+        "family": "Abián",
+        "given": "Olga"
+      },
+      {
+        "family": "Velázquez-Campoy",
+        "given": "Adrián"
+      },
+      {
+        "family": "Iovanna",
+        "given": "Juan L."
+      },
+      {
+        "family": "Neira",
+        "given": "José L."
+      }
+    ],
+    "paper_fields": {
+      "year": "2018",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Accepted manuscript lacks final volume/pages; supplied from Crossref."
+  },
+  {
+    "index": 18,
+    "key": "2018_roncevic_jmedchem",
+    "doi": "10.1021/acs.jmedchem.7b01831",
+    "pdf": "doc/2018_roncevic_Antibacterial-Activity-Affected-by-the-Conformational-Flexibility-in-Glycine-Lysine-Based-alpha-Helical-Antimicrobial-Peptides.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Rončević",
+        "given": "Tomislav"
+      },
+      {
+        "family": "Vukičević",
+        "given": "Damir"
+      },
+      {
+        "family": "Ilić",
+        "given": "Nada"
+      },
+      {
+        "family": "Krce",
+        "given": "Lucija"
+      },
+      {
+        "family": "Gajski",
+        "given": "Goran"
+      },
+      {
+        "family": "Tonkić",
+        "given": "Marija"
+      },
+      {
+        "family": "Goić-Barišić",
+        "given": "Ivana"
+      },
+      {
+        "family": "Zoranić",
+        "given": "Larisa"
+      },
+      {
+        "family": "Sonavane",
+        "given": "Yogesh"
+      },
+      {
+        "family": "Benincasa",
+        "given": "Monica"
+      },
+      {
+        "family": "Juretić",
+        "given": "Davor"
+      },
+      {
+        "family": "Maravić",
+        "given": "Ana"
+      },
+      {
+        "family": "Tossi",
+        "given": "Alessandro"
+      }
+    ],
+    "paper_fields": {
+      "year": "2018",
+      "volume": "",
+      "first_page_or_article": ""
+    },
+    "review_note": "Article first page is PDF page 2; cover sheet garbles accented surnames. Article page confirms all 13 authors. Final volume/pages from Crossref; title differs only in hyphen/dash typography."
+  },
+  {
+    "index": 19,
+    "key": "2024_roncevic_ijms25",
+    "doi": "10.3390/ijms252111690",
+    "pdf": "doc/2024_roncevic_Antimicrobial-Peptide-with-a-Bent-Helix-Motif-Identified-in-Parasitic-Flatworm-Mesocestoides-corti.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Rončević",
+        "given": "Tomislav"
+      },
+      {
+        "family": "Gerdol",
+        "given": "Marco"
+      },
+      {
+        "family": "Pacor",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Cvitanović",
+        "given": "Ana"
+      },
+      {
+        "family": "Begić",
+        "given": "Anamarija"
+      },
+      {
+        "family": "Weber",
+        "given": "Ivana"
+      },
+      {
+        "family": "Krce",
+        "given": "Lucija"
+      },
+      {
+        "family": "Caporale",
+        "given": "Andrea"
+      },
+      {
+        "family": "Mardirossian",
+        "given": "Mario"
+      },
+      {
+        "family": "Tossi",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Zoranić",
+        "given": "Larisa"
+      }
+    ],
+    "paper_fields": {
+      "year": "2024",
+      "volume": "25",
+      "first_page_or_article": "11690"
+    },
+    "review_note": "Rendered byline confirms accents in Rončević, Cvitanović, Begić and Zoranić; text layer separates diacritics."
+  },
+  {
+    "index": 20,
+    "key": "2021_derosa_bioorgchem116",
+    "doi": "10.1016/j.bioorg.2021.105379",
+    "pdf": "doc/2021_de-rosa_Probing-the-helical-stability-in-a-VEGF-mimetic-peptide.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "De Rosa",
+        "given": "Lucia"
+      },
+      {
+        "family": "Diana",
+        "given": "Donatella"
+      },
+      {
+        "family": "Di Stasi",
+        "given": "Rossella"
+      },
+      {
+        "family": "Romanelli",
+        "given": "Alessandra"
+      },
+      {
+        "family": "Sciacca",
+        "given": "Michele F. M."
+      },
+      {
+        "family": "Milardi",
+        "given": "Danilo"
+      },
+      {
+        "family": "Isernia",
+        "given": "Carla"
+      },
+      {
+        "family": "Fattorusso",
+        "given": "Roberto"
+      },
+      {
+        "family": "D’Andrea",
+        "given": "Luca D."
+      }
+    ],
+    "paper_fields": {
+      "year": "2021",
+      "volume": "116",
+      "first_page_or_article": "105379"
+    },
+    "review_note": "Article first-page title, publication coordinates and complete ordered byline agree; accents and punctuation normalized for comparison."
+  },
+  {
+    "index": 21,
+    "key": "2020_aschi_bbamem",
+    "doi": "10.1016/j.bbamem.2019.183055",
+    "pdf": "doc/2020_aschi_Structural-characterization-and-biological-activity-of-Crabrolin-peptide-isoforms-with-different-positive-charge.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Aschi",
+        "given": "M."
+      },
+      {
+        "family": "Perini",
+        "given": "N."
+      },
+      {
+        "family": "Bouchemal",
+        "given": "N."
+      },
+      {
+        "family": "Luzi",
+        "given": "C."
+      },
+      {
+        "family": "Savarin",
+        "given": "P."
+      },
+      {
+        "family": "Migliore",
+        "given": "L."
+      },
+      {
+        "family": "Bozzi",
+        "given": "A."
+      },
+      {
+        "family": "Sette",
+        "given": "M."
+      }
+    ],
+    "paper_fields": {
+      "year": "2019",
+      "volume": "",
+      "first_page_or_article": "183055"
+    },
+    "review_note": "Pre-proof dated 2019; filename/citation use 2020 print year. Article 183055 printed in cover metadata; volume from Crossref."
+  }
+]

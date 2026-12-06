@@ -1,0 +1,478 @@
+[
+  {
+    "citation_key": "Wu2019",
+    "doi": "10.1002/cbic.201900231",
+    "data_keys": [
+      "unscorable/2019_wu_chembiochem"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Goyal2017",
+    "doi": "10.1002/psc.3005",
+    "data_keys": [
+      "2017_goyal_jpeptsci",
+      "unscorable/2017_goyal_jpeptsci"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Benetti2019",
+    "doi": "10.1007/s00249-019-01346-7",
+    "data_keys": [
+      "unscorable/2019_benetti_eurbiophysj_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "SantofimiaCastano2018",
+    "doi": "10.1016/j.bbagen.2018.03.009",
+    "data_keys": [
+      "unscorable/2018_santofimiacastano_bbagen"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "VasquezMontes2018",
+    "doi": "10.1016/j.bbamem.2017.11.006",
+    "data_keys": [
+      "2018_vasquezmontes_bbamem",
+      "unscorable/2018_vasquezmontes_bbamem"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Aschi2020",
+    "doi": "10.1016/j.bbamem.2019.183055",
+    "data_keys": [
+      "2020_aschi_bbamem",
+      "unscorable/2020_aschi_bbamem"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "AlvesdeSouza2020",
+    "doi": "10.1016/j.bbapap.2020.140440",
+    "data_keys": [
+      "2020_alvesdesouza_bbapap1868",
+      "unscorable/2020_alvesdesouza_bbapap1868"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "DeRosa2021",
+    "doi": "10.1016/j.bioorg.2021.105379",
+    "data_keys": [
+      "2021_derosa_bioorgchem116",
+      "unscorable/2021_derosa_bioorgchem116"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Gadhave2021",
+    "doi": "10.1016/j.micpath.2021.105041",
+    "data_keys": [
+      "2021_gadhave_micpath158",
+      "unscorable/2021_gadhave_micpath158"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Chang2021",
+    "doi": "10.1021/acs.jctc.0c01243",
+    "data_keys": [
+      "2021_chang_jctc17",
+      "unscorable/2021_chang_jctc17"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Roncevic2018",
+    "doi": "10.1021/acs.jmedchem.7b01831",
+    "data_keys": [
+      "2018_roncevic_jmedchem",
+      "unscorable/2018_roncevic_jmedchem"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Jasanoff1994",
+    "doi": "10.1021/bi00174a020",
+    "data_keys": [
+      "1994_jasanoff_biochem33",
+      "unscorable/1994_jasanoff_biochem33"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 0.86,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Liff1991",
+    "doi": "10.1021/ja00003a041",
+    "data_keys": [
+      "nmr/1991_liff_jacs113"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref substitutes proton; rendered first-page title prints 1H (N470, 2026-12-06)"
+    }
+  },
+  {
+    "citation_key": "Jackson1991",
+    "doi": "10.1021/ja00024a067",
+    "data_keys": [
+      "unscorable/1991_jackson_jacs113"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Lyu1992",
+    "doi": "10.1021/ja00042a047",
+    "data_keys": [
+      "1992_lyu_jacs114"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": false,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "first page (Crossref differs)",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Zhou1994",
+    "doi": "10.1021/ja00082a049",
+    "data_keys": [
+      "1994_zhou_jacs116"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Shalongo1994a",
+    "doi": "10.1021/ja00085a034",
+    "data_keys": [
+      "1994_shalongo_jacs116_2500",
+      "nmr/1994_shalongo_jacs116_2500"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Lyu1989",
+    "doi": "10.1021/ja00189a067",
+    "data_keys": [
+      "1989_lyu_jacs111"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Williams1998",
+    "doi": "10.1021/ja9801947",
+    "data_keys": [
+      "1998_williams_jacs120",
+      "unscorable/1998_williams_jacs120"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "OShea2017",
+    "doi": "10.1074/jbc.m116.753426",
+    "data_keys": [
+      "2017_oshea_jbc",
+      "unscorable/2017_oshea_jbc",
+      "nmr/2017_oshea_jbc"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "He2020",
+    "doi": "10.3390/ijms21072571",
+    "data_keys": [
+      "unscorable/2020_he_ijms21"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Roncevic2024",
+    "doi": "10.3390/ijms252111690",
+    "data_keys": [
+      "2024_roncevic_ijms25",
+      "unscorable/2024_roncevic_ijms25"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  }
+]

@@ -7646,8 +7646,7 @@
     "doi": "10.1159/000312590"
   },
   "1989_lyu_jacs111": {
-    "citation": "Lyu, P.C., Marky, L.A. & Kallenbach, N.R. (1989). The role of ion pairs in alpha-helix stability: two new designed helical peptides. Journal of the American Chemical Society 111, 2733-2734.",
-    "source_pdf": "doc/1989_lyu_The-role-of-ion-pairs-in-alpha-helix-stability-two-new-designed-helical-peptides.pdf",
+    "citation": "Lyu, P.C., Marky, L.A. & Kallenbach, N.R. (1989). The role of ion pairs in α helix stability: two new designed helical peptides. Journal of the American Chemical Society 111, 2733-2734.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 2: 'The pH dependence of the mean residue ellipticity at 222 nm, 4 C, and 10 mM KF for peptide I (filled) and peptide II (open).' Methods: 'Circular dichroism spectra were recorded on a modified Cary spectropolarimeter (Aviv DS60) in 10 mM KF solution titrated to appropriate pH values. Peptide concentrations were determined spectrophotometrically by a modification of the Lowry method.' 'the CD spectra are independent of concentration from 5-100 uM'.",
     "sequence_note": "Chart I: 'peptide I: succinyl-Ser-Glu-Glu-Glu-Glu-Lys-Lys-Lys-Lys-Glu-Glu-Glu-Glu-Lys-Lys-Lys-Lys-Phe-CONH2; peptide II: acetyl-Ser-Glu-Lys-Glu-Ala-Lys-Glu-Lys-Ala-Glu-Lys-Glu-Ala-Lys-Ala-CONH2' (FAB MS 2410 / 1718).",
@@ -7658,11 +7657,11 @@
     "validation": "Fig. 1's labelled spectra fall at Fig. 2 marker pH values within 0.07 (I: 2.0/3.8/6.3/8.1/10.2/12.3; II: 2.2/4.0/6.5/8.3/10.1/12.3).",
     "key_values": "I: -8.7e3 (pH 2.0) rising to -15.6e3 (pH 9.1), -0.9e3 at pH 12.3; II: -3.7e3 (pH 1.5), ~-7.0e3 at pH 5-10, -3.5e3 at pH 12.4.",
     "why_it_matters": "Two E/K ion-pair designs (E4K4 blocks with 8 potential i,i+4 pairs; overlapping i,i+3/i,i+4 pairs) titrated through Glu and Lys: pH response of salt-bridged helices (N220/N222).",
-    "n_data_rows": 29
+    "n_data_rows": 29,
+    "doi": "10.1021/ja00189a067"
   },
   "1992_lyu_jacs114": {
-    "citation": "Lyu, P.C., Zhou, H.X., Jelveh, N., Wemmer, D.E. & Kallenbach, N.R. (1992). Position-dependent stabilizing effects in alpha-helices: N-terminal capping in synthetic model peptides. Journal of the American Chemical Society 114, 6560-6562.",
-    "source_pdf": "doc/1992_lyu_Position-dependent-stabilizing-effects-in-alpha-helices-N-terminal-capping-in-synthetic-model-peptides.pdf",
+    "citation": "Lyu, P.C., Zhou, H.X., Jelveh, N., Wemmer, D.E. & Kallenbach, N.R. (1992). Position-dependent stabilizing effects in α-helices: N-terminal capping in synthetic model peptides. Journal of the American Chemical Society 114, 6560-6562.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table I footnote a: 'The observed mean residue ellipticity at 222 nm, in deg cm2/dmol. CD measurements were performed as described. The values reported correspond to samples of ca. 30 uM concentration at 4 C.' Zhou et al. 1994 Proteins 18 (same six values): 'CD Measurements were performed in 10 mM KF solutions in a 1 mm pathlength cell at a peptide concentration about 30 uM, pH 6, 4 C'.",
     "sequence_note": "Fig. 1: lyutide S3 Y M S E D E L K A A E A A F K R H G P T; N3 / G3 / A3 replace S3; S10 / G10 replace A10.",
@@ -7673,11 +7672,11 @@
     "key_values": "S3 16,000 +- 480 (50 %), N3 14,150, G3 10,580, A3 7,700, S10 9,300, G10 5,560.",
     "reprint_note": "Original of the S3_parent / N3 / G3 / A3 / S10 / G10 rows in 1993_lyu_biochem32, 1994_zhou_proteins18_table1 (N3 printed 14,100 there), 1995_gong_protsci4 and 1999_kallenbach_bmc7, all flagged reprint=1992_lyu_jacs114 by n470_swap.py (owner, 2026-12-06: 'swap to the originals'); this set is in the default guard.",
     "why_it_matters": "N-cap Ser/Asn/Gly/Ala and mid-helix Ser/Gly in a consensus host (N-cap terms; Lyu 1992 is the original).",
-    "n_data_rows": 12
+    "n_data_rows": 12,
+    "doi": "10.1021/ja00042a047"
   },
   "1994_zhou_jacs116": {
-    "citation": "Zhou, H.X., Lyu, P.C., Wemmer, D.E. & Kallenbach, N.R. (1994). Structure of a C-terminal alpha-helix cap in a synthetic peptide. Journal of the American Chemical Society 116, 1139-1140.",
-    "source_pdf": "doc/1994_zhou_Structure-of-a-C-Terminal-alpha-Helix-Cap-in-a-Synthetic-Peptide.pdf",
+    "citation": "Zhou, H.X., Lyu, P.C., Wemmer, D.E. & Kallenbach, N.R. (1994). Structure of a C-Terminal α-Helix Cap in a Synthetic Peptide. Journal of the American Chemical Society 116, 1139-1140.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 1 footnotes: 'CD measurements and peptide synthesis were performed as described. [theta]222, mean residue ellipticity (deg cm2 dmol-1) at 222 nm, 4 C, pH = 6. The independence of [theta]222 on peptide concentration of N18 was checked between 30 and 300 uM. f, ([theta]obsd / -32 000) x 100% = percent helix content.'",
     "sequence_note": "Table 1 header: 'ac-YMSEDELKAAEAAFKRH X PT-NH2', X = Asn / Gln / Ala / Ser / Thr / Gly.",
@@ -7688,11 +7687,11 @@
     "key_values": "N18 20,030 (63 %), Q18 17,930, A18 17,360, S18 17,370, T18 15,950, G18 16,000.",
     "reprint_note": "All six values were published earlier (Lyu 1993 Biochem 32 Table I; S3 / G18 parent in Lyu 1992 JACS 114); every row is flagged reprint=<original> and skipped by the scorers.",
     "why_it_matters": "C-cap Asn18 series; stored as flagged reprints so the corpus records this re-publication.",
-    "n_data_rows": 12
+    "n_data_rows": 12,
+    "doi": "10.1021/ja00082a049"
   },
   "1998_williams_jacs120": {
-    "citation": "Williams, L., Kather, K. & Kemp, D.S. (1998). High helicities of Lys-containing, Ala-rich peptides are primarily attributable to a large, context-dependent Lys stabilization. Journal of the American Chemical Society 120, 11033-11043.",
-    "source_pdf": "doc/1998_williams_High-Helicities-of-Lys-Containing-Ala-Rich-Peptides-Are-Primarily-Attributable-to-a-Large-Context-Dependent-Lys-Stabilization.pdf",
+    "citation": "Williams, L., Kather, K. & Kemp, D.S. (1998). High Helicities of Lys-Containing, Ala-Rich Peptides Are Primarily Attributable to a Large, Context-Dependent Lys Stabilization. Journal of the American Chemical Society 120, 11033-11043.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 5: 'Mean residue ellipticities [theta] x 10-3 for 1K, 2K, and 3K in 0.01 M NaCl pH 3.5 at 2, 25, and 60 C and the following concentrations: 1K, 1.0 uM; 2K, 8.7 uM; 3K, 2.2 uM. ... molar ellipticities were converted to [theta] values by division by 22, the length of the peptides in their helical regions. Multiplying the ordinate scales of Figures 5-7 by 22/27 does not affect the key comparison of relative helicities.' Methods: 'Solutions in 0.01 M NaCl were slightly acidic (pH 3-5 ...)'. Fig. 6: 'at 222 nm for 1K, 2K, and 3K at 2 C in aqueous solutions of TFE and GuHCl.'",
     "sequence_note": "Abstract: '1K, YKGGGAAAAAAAAKAAAAAAAAAGGGK-NH2; 2K, YKGGGAAAAAKAAAAAKAAAAAAGGGK-NH2; and 3K, YKGGGAAAAKAAAAKAAAAKAAAGGGK-NH2' (no N-terminal cap).",
@@ -7702,11 +7701,11 @@
     "source_table": "Abstract (2 C), Fig. 5 (25 / 60 C at 222 nm).",
     "key_values": "Stored x 22/27: 2 C 1K 7,410 / 2K 14,750 / 3K 16,210; 25 C ~4.6e3 / 7.1e3 / 7.9e3; 60 C ~1.1e3 / 3.1e3 / 4.5e3.",
     "why_it_matters": "Kemp-lab Ala/Lys 27-mers with Gly3 spacers and Lys/Tyr ends - Lys-count dependence (N251 / N324 Lys question) at pH 3.5; an attached N-terminal Tyr (N330).",
-    "n_data_rows": 9
+    "n_data_rows": 9,
+    "doi": "10.1021/ja9801947"
   },
   "unscorable/1998_williams_jacs120": {
-    "citation": "Williams, L., Kather, K. & Kemp, D.S. (1998). High helicities of Lys-containing, Ala-rich peptides are primarily attributable to a large, context-dependent Lys stabilization. Journal of the American Chemical Society 120, 11033-11043.",
-    "source_pdf": "doc/1998_williams_High-Helicities-of-Lys-Containing-Ala-Rich-Peptides-Are-Primarily-Attributable-to-a-Large-Context-Dependent-Lys-Stabilization.pdf",
+    "citation": "Williams, L., Kather, K. & Kemp, D.S. (1998). High Helicities of Lys-Containing, Ala-Rich Peptides Are Primarily Attributable to a Large, Context-Dependent Lys Stabilization. Journal of the American Chemical Society 120, 11033-11043.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 5: 'Mean residue ellipticities [theta] x 10-3 for 1K, 2K, and 3K in 0.01 M NaCl pH 3.5 at 2, 25, and 60 C and the following concentrations: 1K, 1.0 uM; 2K, 8.7 uM; 3K, 2.2 uM. ... molar ellipticities were converted to [theta] values by division by 22, the length of the peptides in their helical regions. Multiplying the ordinate scales of Figures 5-7 by 22/27 does not affect the key comparison of relative helicities.' Methods: 'Solutions in 0.01 M NaCl were slightly acidic (pH 3-5 ...)'. Fig. 6: 'at 222 nm for 1K, 2K, and 3K at 2 C in aqueous solutions of TFE and GuHCl.'",
     "sequence_note": "Abstract: '1K, YKGGGAAAAAAAAKAAAAAAAAAGGGK-NH2; 2K, YKGGGAAAAAKAAAAAKAAAAAAGGGK-NH2; and 3K, YKGGGAAAAKAAAAKAAAAKAAAGGGK-NH2' (no N-terminal cap).",
@@ -7716,11 +7715,11 @@
     "source_table": "Fig. 6 (GuHCl 0.5-3 M and TFE 2.5-15 mol % at 2 C).",
     "key_values": "Stored x 22/27; 15 mol % TFE 3K 27.2e3, 2K 23.7e3, 1K 16.9e3; 3 M GuHCl 7.9e3 / 6.6e3 / 4.3e3.",
     "why_it_matters": "Cosolvent / denaturant series (owner: stored, unscorable); water reference = the main set's 2-C rows.",
-    "n_data_rows": 24
+    "n_data_rows": 24,
+    "doi": "10.1021/ja9801947"
   },
   "1994_jasanoff_biochem33": {
-    "citation": "Jasanoff, A. & Fersht, A.R. (1994). Quantitative determination of helical propensities from trifluoroethanol titration curves. Biochemistry 33, 2129-2135.",
-    "source_pdf": "doc/1994_jasanoff_Quantitative-Determination-of-Helical-Propensities-from-Trifluoroethanol-Titration-Curves.pdf",
+    "citation": "Jasanoff, A. & Fersht, A.R. (1994). Quantitative Determination of Helical Propensities from Trifluoroethanol Titration Curves. Biochemistry 33, 2129-2135.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'the peptides were dissolved in 0-90% TFE (volume of TFE added/total volume added) and 5 mM potassium phosphate, pH 7.4 ([KH2PO4]/[K2HPO4] = 0.511). Titrations and thermal scans were performed in a 1-mm-path-length cell with peptide concentrations between 10 and 100 uM ... Wavelength scans were performed at 25 C ... thermal scans were performed at 222 nm from 5 to 75 C.' Table 2 footnote: 'These values and [theta]222 measurements were recorded in 5 mM potassium phosphate, pH 7.4.'",
     "sequence_note": "Table 1: D12 DPAEAAKAAAGR, N12 NPAEAAKAAAGR, E12 EPAEAAKAAAGR, D10 DPAEAAKAGR, D14 DPAEAAKAAAAAGR; 'All peptides are C-terminally amidated, but not N-terminally carboxylated [sic: acetylated]'.",
@@ -7730,11 +7729,11 @@
     "source_table": "Table 2 (5 / 25 C), Fig. 1 (N12 0 % TFE, 15-75 C), Fig. 4A (D10 / D14 at 0 % TFE, 25 C).",
     "key_values": "5 C: D12 6,800, N12 5,921, E12 2,800; 25 C: 5,800 / 5,000 / 3,240; N12 75 C 3,830; 25 C D10 2,720, D14 8,280.",
     "why_it_matters": "Forood's Asp/Asn/Glu N-cap 12-mers re-measured in a second lab (phosphate pH 7.4 vs KF), with a 5-75 C melt and a length series D10/D12/D14 (N-cap + length terms).",
-    "n_data_rows": 14
+    "n_data_rows": 14,
+    "doi": "10.1021/bi00174a020"
   },
   "unscorable/1994_jasanoff_biochem33": {
-    "citation": "Jasanoff, A. & Fersht, A.R. (1994). Quantitative determination of helical propensities from trifluoroethanol titration curves. Biochemistry 33, 2129-2135.",
-    "source_pdf": "doc/1994_jasanoff_Quantitative-Determination-of-Helical-Propensities-from-Trifluoroethanol-Titration-Curves.pdf",
+    "citation": "Jasanoff, A. & Fersht, A.R. (1994). Quantitative Determination of Helical Propensities from Trifluoroethanol Titration Curves. Biochemistry 33, 2129-2135.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'the peptides were dissolved in 0-90% TFE (volume of TFE added/total volume added) and 5 mM potassium phosphate, pH 7.4 ([KH2PO4]/[K2HPO4] = 0.511). Titrations and thermal scans were performed in a 1-mm-path-length cell with peptide concentrations between 10 and 100 uM ... Wavelength scans were performed at 25 C ... thermal scans were performed at 222 nm from 5 to 75 C.' Table 2 footnote: 'These values and [theta]222 measurements were recorded in 5 mM potassium phosphate, pH 7.4.'",
     "sequence_note": "Table 1: D12 DPAEAAKAAAGR, N12 NPAEAAKAAAGR, E12 EPAEAAKAAAGR, D10 DPAEAAKAGR, D14 DPAEAAKAAAAAGR; 'All peptides are C-terminally amidated, but not N-terminally carboxylated [sic: acetylated]'.",
@@ -7744,11 +7743,11 @@
     "source_table": "Fig. 1 (N12, 9-90 % TFE, 5-75 C), Fig. 4A (D10 / D12 / D14 vs TFE at 25 C), Table 2 % helicity (Forood reprint).",
     "key_values": "N12 at 9 % TFE 8.8e3 (5 C) -> 4.8e3 (75 C); 36-90 % band 16.8e3 (5 C) -> 9.0e3 (75 C); 25 C plateaus D14 ~18e3, D12 ~15e3, D10 ~10e3.",
     "why_it_matters": "TFE series (owner: stored, unscorable); water references in the main set.",
-    "n_data_rows": 141
+    "n_data_rows": 141,
+    "doi": "10.1021/bi00174a020"
   },
   "1994_shalongo_jacs116_2500": {
-    "citation": "Shalongo, W., Dugad, L. & Stellwagen, E. (1994). Analysis of the thermal transitions of a model helical peptide using 13C NMR. Journal of the American Chemical Society 116, 2500-2507.",
-    "source_pdf": "doc/1994_shalongo_Analysis-of-the-Thermal-Transitions-of-a-Model-Helical-Peptide-Using-13C-NMR.pdf",
+    "citation": "Shalongo, W., Dugad, L. & Stellwagen, E. (1994). Analysis of the Thermal Transitions of a Model Helical Peptide Using 13C NMR. Journal of the American Chemical Society 116, 2500-2507.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 2: 'Analysis of Thermal Transitions of the Carbonyl Carbon Resonances of acW(EAAAR)3Aam at pH 7.0'; Methods: '... between 8 and 22 mM peptide in 99% D2O adjusted to a pH meter reading ...'. Fig. 10 caption: 'thermal dependence of dichroic measurements obtained at 222 nm in 0.01 M NaCl at pH 7.0 ... The inverted triangles denote measurements of the randomly coiled peptide acWEAAAREAPAREAAARAam. These values describe a linear relationship for the coil conformation having a mean residue ellipticity of -1400 deg cm2 (dmol res)-1 at 0 C and a thermal dependence of -31 deg cm2 (dmol res)-1 per C. The diamonds denote measurements of the helical peptide acW(EAAAR)3Aam.'",
     "sequence_note": "acW(EAAAR)3Aam = Ac-WEAAAREAAAREAAARA-NH2; coil peptide acWEAAAREAPAREAAARAam (Ala9 -> Pro).",
@@ -7759,11 +7758,11 @@
     "key_values": "Coil peptide -1,790 (0 C), -2,560 (40 C), -3,710 (80 C).",
     "reprint_note": "Fig. 10A diamonds = Merutka et al. 1991 Biochem 30 melt of the host (stored as 1991_merutka_biochem30 'ER'), not re-digitised.",
     "why_it_matters": "A measured coil baseline in water for a Trp-containing peptide (N330 section 7: coil theta222(composition, T)).",
-    "n_data_rows": 9
+    "n_data_rows": 9,
+    "doi": "10.1021/ja00085a034"
   },
   "nmr/1994_shalongo_jacs116_2500": {
-    "citation": "Shalongo, W., Dugad, L. & Stellwagen, E. (1994). Analysis of the thermal transitions of a model helical peptide using 13C NMR. Journal of the American Chemical Society 116, 2500-2507.",
-    "source_pdf": "doc/1994_shalongo_Analysis-of-the-Thermal-Transitions-of-a-Model-Helical-Peptide-Using-13C-NMR.pdf",
+    "citation": "Shalongo, W., Dugad, L. & Stellwagen, E. (1994). Analysis of the Thermal Transitions of a Model Helical Peptide Using 13C NMR. Journal of the American Chemical Society 116, 2500-2507.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 2: 'Analysis of Thermal Transitions of the Carbonyl Carbon Resonances of acW(EAAAR)3Aam at pH 7.0'; Methods: '... between 8 and 22 mM peptide in 99% D2O adjusted to a pH meter reading ...'. Fig. 10 caption: 'thermal dependence of dichroic measurements obtained at 222 nm in 0.01 M NaCl at pH 7.0 ... The inverted triangles denote measurements of the randomly coiled peptide acWEAAAREAPAREAAARAam. These values describe a linear relationship for the coil conformation having a mean residue ellipticity of -1400 deg cm2 (dmol res)-1 at 0 C and a thermal dependence of -31 deg cm2 (dmol res)-1 per C. The diamonds denote measurements of the helical peptide acW(EAAAR)3Aam.'",
     "sequence_note": "acW(EAAAR)3Aam = Ac-WEAAAREAAAREAAARA-NH2; coil peptide acWEAAAREAPAREAAARAam (Ala9 -> Pro).",
@@ -7773,11 +7772,11 @@
     "transcription_method": "Page image at 170 dpi; every number checked against the text layer.",
     "key_values": "Delta(helix - coil) 2.1-3.1 ppm in the middle, 1.32 (Arg16) and 0.52 (Ala17) at the C-end; Tm 36-46 C centrally, 19-24 C at both ends.",
     "why_it_matters": "Per-residue two-state helix profile of an E/R i,i+4 host (N-/C-end fraying, N301) in D2O.",
-    "n_data_rows": 85
+    "n_data_rows": 85,
+    "doi": "10.1021/ja00085a034"
   },
   "unscorable/1991_jackson_jacs113": {
-    "citation": "Jackson, D.Y., King, D.S., Chmielewski, J., Singh, S. & Schultz, P.G. (1991). General approach to the synthesis of short alpha-helical peptides. Journal of the American Chemical Society 113, 9391-9392.",
-    "source_pdf": "doc/1991_jackson_General-approach-to-the-synthesis-of-short-alpha-helical-peptides.pdf",
+    "citation": "Jackson, D.Y., King, D.S., Chmielewski, J., Singh, S. & Schultz, P.G. (1991). General approach to the synthesis of short α-helical peptides. Journal of the American Chemical Society 113, 9391-9392.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table I: '[theta]222nm for Peptides 2-5 (15-30 uM) in Water (0.1% TFA) at 0 and 60 C'; text: 'The a-helicity of both the Acm-protected and oxidized forms of each peptide was determined in water containing 0.1 % trifluoroacetic acid at 0 C by measuring ellipticity at 222 nm'.",
     "sequence_note": "Table I sequences, amino acid 1 = a non-natural thiol amino acid made from D- or L-lysine (X here).",
@@ -7787,11 +7786,11 @@
     "transcription_method": "Page image at 200 dpi (the text layer scrambles the table order).",
     "key_values": "Oxidised (bridged) 0 C 21,000-31,100 (99-105 %); protected 3,100-8,900.",
     "why_it_matters": "Covalently constrained helices (non-natural bridge): unscorable record.",
-    "n_data_rows": 32
+    "n_data_rows": 32,
+    "doi": "10.1021/ja00024a067"
   },
   "nmr/1991_liff_jacs113": {
-    "citation": "Liff, M.I., Lyu, P.C. & Kallenbach, N.R. (1991). Analysis of asymmetry in the distribution of helical residues in peptides by 1H nuclear magnetic resonance. Journal of the American Chemical Society 113, 1014-1019.",
-    "source_pdf": "doc/1991_liff_Analysis-of-asymmetry-in-the-distribution-of-helical-residues-in-peptides-by-proton-nuclear-magnetic-resonance.pdf",
+    "citation": "Liff, M.I., Lyu, P.C. & Kallenbach, N.R. (1991). Analysis of Asymmetry in the Distribution of Helical Residues in Peptides by ¹H Nuclear Magnetic Resonance. Journal of the American Chemical Society 113, 1014-1019.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table I: '1H Chemical Shifts in EAK Peptide in H2O/D2O (90%/10%) at 25 C; Chemical shifts are measured relative to internal DSP.' Methods: 'Samples consisted of 5 mM peptide in 10% D2O/90% H2O ... The temperature was controlled at 25 C.' (no pH given).",
     "sequence_note": "'succinylTyrSerGlu4Lys4XXXGlu4Lys4NH2' with XXX = AAA (EAK).",
@@ -7802,11 +7801,11 @@
     "key_values": "Halpha 4.01-4.10 in the K7-K10 block, 4.17-4.23 in the C-terminal block (helix N-terminally skewed).",
     "reprint_note": "Fig. 7 (Halpha of EAK / ELK / EK / EGK at 25 C) = Lyu et al. 1990 Science 250 Fig. 3 (same lab, peptides, conditions; published first) - not re-digitised.",
     "why_it_matters": "Per-residue HN / Halpha / Hbeta of the Lyu 1990 EAK host in water (the CD of this host is in the corpus).",
-    "n_data_rows": 63
+    "n_data_rows": 63,
+    "doi": "10.1021/ja00003a041"
   },
   "unscorable/2019_wu_chembiochem": {
-    "citation": "Wu, P.-Y., Chen, C.-Y., Li, J.-H., Lin, J.-K., Chen, T.-H., Huang, S.-L., Huang, S.-J. & Cheng, R.P. (2019). Effect of arginine deimination and citrulline side chain length on secondary structure formation. ChemBioChem (accepted article, doi:10.1002/cbic.201900231; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2019_wu_Effects-of-Arginine-Deimination-and-Citrulline-Side-Chain-Length-on-Peptide-Secondary-Structure-Formation.pdf",
+    "citation": "Wu, P.-Y., Chen, C.-Y., Li, J.-H., Lin, J.-K., Chen, T.-H., Huang, S.-J., Huang, S.-L. & Cheng, R.P. (2019). Effects of Arginine Deimination and Citrulline Side-Chain Length on Peptide Secondary Structure Formation. ChemBioChem 20, 2118-2124.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'The circular dichroism (CD) spectrum for the alpha-helical peptides was acquired in 1 mM borate, 1 mM citrate, 1 mM phosphate with 1 M NaCl at pH 7'; Methods: 'CD spectra and CD signals at 222 nm were measured at 0 C'; Fig. 2: 'at 80 uM peptide'.",
     "sequence_note": "Table 1: 'KXaa9 Ac Tyr Gly Gly Lys (Ala)4 Xaa (Ala Ala Ala Ala Lys)2 NH2; KXaa14 Ac Tyr Gly Gly (Lys Ala Ala Ala Ala)2 Xaa (Ala)4 Lys NH2'; Xaa = Aup, Aub, Cit, Auh.",
@@ -7816,11 +7815,11 @@
     "transcription_method": "n470_figs.wu2019_fig2: per-point filled vector markers of each legend colour, interpolated at 222 nm.",
     "key_values": "KXaa9: Aup -14.6e3, Aub -18.4e3, Cit -18.8e3, Auh -19.3e3; KXaa14: -13.3e3 / -17.3e3 / -20.0e3 / -18.5e3.",
     "why_it_matters": "Citrulline-type guests in the Cheng-lab K9/K14 Ala hosts (unscorable record; the Arg hosts are in earlier papers).",
-    "n_data_rows": 8
+    "n_data_rows": 8,
+    "doi": "10.1002/cbic.201900231"
   },
   "2017_oshea_jbc": {
-    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoes, M., Kragelund, B.B. & Skriver, K. (2017). Structures and short linear motif of disordered transcription factor regions provide clues to the interactome of the cellular hub protein Radical-induced Cell Death1. Journal of Biological Chemistry (accepted manuscript, doi:10.1074/jbc.M116.753426; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2017_o-shea_Structures-and-Short-Linear-Motif-of-Disordered-Transcription-Factor-Regions-Provide-Clues-to-the-Interactome-of-the-Cellular-Hub-Protein-Radical-induced-Cell-Death1.pdf",
+    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoës, M., Kragelund, B.B. & Skriver, K. (2017). Structures and Short Linear Motif of Disordered Transcription Factor Regions Provide Clues to the Interactome of the Cellular Hub Protein Radical-induced Cell Death1. Journal of Biological Chemistry 292, 512-527.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'CD spectroscopy - Briefly, the peptides were recorded in 10 mM Na2HPO4/Na2PO4, pH 7.0, at 15-20 uM and increasing amounts of TFE (0-40%) ... the RST domain and the individual peptides were recorded separately in 10 mM Na2HPO4/Na2PO4, pH 7.0, at 6-8 uM ... Recording details were as in (16).' Fig. 5 caption: '15 - 20 uM ... in 10 mM Na2HPO4/NaH2PO4, pH 7.0, and 0%-40% (v/v) TFE'.",
     "sequence_note": "UniProt F4IED2 254-274, O82132 255-272, Q8GTS2 15-36, Q9LUA9 175-208, Q9SQQ6 319-338 (n470_uniprot_*.fasta); ANAC013 D258P from the name; ANAC013 E267-E270 = the EPEPEP repeat the Fig. 7 caption describes.",
@@ -7830,11 +7829,11 @@
     "source_table": "Fig. 5 (0 % TFE) and Fig. 6A (6-8 uM) at 222 nm.",
     "key_values": "0 % TFE: DREB2A -4.86e3, bZIP23 -2.44e3, ANAC013 -1.89e3, COL10 -1.31e3, D258P -1.04e3; Fig. 6A ANAC013 -1.42e3, ANAC046 -0.90e3, DREB2A -4.79e3.",
     "why_it_matters": "Plant TF IDR peptides with acidic SLiMs; DREB2A 255-272 overlaps the Elkjaer 2023 DREB2A constructs (N330/N340).",
-    "n_data_rows": 8
+    "n_data_rows": 8,
+    "doi": "10.1074/jbc.m116.753426"
   },
   "unscorable/2017_oshea_jbc": {
-    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoes, M., Kragelund, B.B. & Skriver, K. (2017). Structures and short linear motif of disordered transcription factor regions provide clues to the interactome of the cellular hub protein Radical-induced Cell Death1. Journal of Biological Chemistry (accepted manuscript, doi:10.1074/jbc.M116.753426; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2017_o-shea_Structures-and-Short-Linear-Motif-of-Disordered-Transcription-Factor-Regions-Provide-Clues-to-the-Interactome-of-the-Cellular-Hub-Protein-Radical-induced-Cell-Death1.pdf",
+    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoës, M., Kragelund, B.B. & Skriver, K. (2017). Structures and Short Linear Motif of Disordered Transcription Factor Regions Provide Clues to the Interactome of the Cellular Hub Protein Radical-induced Cell Death1. Journal of Biological Chemistry 292, 512-527.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'CD spectroscopy - Briefly, the peptides were recorded in 10 mM Na2HPO4/Na2PO4, pH 7.0, at 15-20 uM and increasing amounts of TFE (0-40%) ... the RST domain and the individual peptides were recorded separately in 10 mM Na2HPO4/Na2PO4, pH 7.0, at 6-8 uM ... Recording details were as in (16).' Fig. 5 caption: '15 - 20 uM ... in 10 mM Na2HPO4/NaH2PO4, pH 7.0, and 0%-40% (v/v) TFE'.",
     "sequence_note": "UniProt F4IED2 254-274, O82132 255-272, Q8GTS2 15-36, Q9LUA9 175-208, Q9SQQ6 319-338 (n470_uniprot_*.fasta); ANAC013 D258P from the name; ANAC013 E267-E270 = the EPEPEP repeat the Fig. 7 caption describes.",
@@ -7844,11 +7843,11 @@
     "source_table": "Fig. 5 (10 / 40 % TFE) and the Results text %.",
     "key_values": "40 % TFE: DREB2A -19.4e3, bZIP23 -9.7e3, ANAC013 -5.2e3, COL10 -3.8e3, D258P -1.6e3.",
     "why_it_matters": "TFE series and method-unstated % (owner: stored, unscorable).",
-    "n_data_rows": 22
+    "n_data_rows": 22,
+    "doi": "10.1074/jbc.m116.753426"
   },
   "2018_vasquezmontes_bbamem": {
-    "citation": "Vasquez-Montes, V., Gerhart, J., King, K.E., Thevenin, D. & Ladokhin, A.S. (2018). Comparison of lipid-dependent bilayer insertion of pHLIP and its P20G variant. Biochimica et Biophysica Acta - Biomembranes (accepted manuscript, doi:10.1016/j.bbamem.2017.11.006; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2018_vasquez-montes_Comparison-of-lipid-dependent-bilayer-insertion-of-pHLIP-and-its-P20G-variant.pdf",
+    "citation": "Vasquez-Montes, V., Gerhart, J., King, K.E., Thévenin, D. & Ladokhin, A.S. (2018). Comparison of lipid-dependent bilayer insertion of pHLIP and its P20G variant. Biochimica et Biophysica Acta (BBA) - Biomembranes 1860, 534-543.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Using this method, we calculated the helical content to be 12% and 21% for pHLIP-WT and pHLIP-P20G in solution' (Results); Methods: 'Percent helical folding was calculated assuming ellipticity at 222 nm corresponds only to alpha-helical content following ... Chen et al ... (-39,500 deg cm2 dmol-1), n is the number of residues (36 in pHLIP), and k ... (2.57 at 222 nm)'. Fig. 1: 'In water, both peptides start in their relatively unstructured State I'.",
     "sequence_note": "Methods: 'pHLIP-WT (H2N-AAEQNPIYWARYADWLFTTPLLLLDLALLVDADEGG-CONH2) and pHLIP-P20G (H2N-AAEQNPIYWARYADWLFTTGLLLLDLALLVDADEGG-CONH2)'.",
@@ -7858,11 +7857,11 @@
     "source_table": "Text (12 % / 21 %), Fig. 1b 0 M TFE points.",
     "key_values": "WT 12 % (Fig. 1b 0 M: -4.95e3), P20G 21 % (-8.73e3).",
     "why_it_matters": "A 36-residue amphipathic, Asp/Glu-rich peptide with an internal Pro (Pro20 -> Gly raises helicity 12 -> 21 %): Pro-kink and aromatic-rich (W, Y x2, F) coil (N330).",
-    "n_data_rows": 4
+    "n_data_rows": 4,
+    "doi": "10.1016/j.bbamem.2017.11.006"
   },
   "unscorable/2018_vasquezmontes_bbamem": {
-    "citation": "Vasquez-Montes, V., Gerhart, J., King, K.E., Thevenin, D. & Ladokhin, A.S. (2018). Comparison of lipid-dependent bilayer insertion of pHLIP and its P20G variant. Biochimica et Biophysica Acta - Biomembranes (accepted manuscript, doi:10.1016/j.bbamem.2017.11.006; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2018_vasquez-montes_Comparison-of-lipid-dependent-bilayer-insertion-of-pHLIP-and-its-P20G-variant.pdf",
+    "citation": "Vasquez-Montes, V., Gerhart, J., King, K.E., Thévenin, D. & Ladokhin, A.S. (2018). Comparison of lipid-dependent bilayer insertion of pHLIP and its P20G variant. Biochimica et Biophysica Acta (BBA) - Biomembranes 1860, 534-543.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Using this method, we calculated the helical content to be 12% and 21% for pHLIP-WT and pHLIP-P20G in solution' (Results); Methods: 'Percent helical folding was calculated assuming ellipticity at 222 nm corresponds only to alpha-helical content following ... Chen et al ... (-39,500 deg cm2 dmol-1), n is the number of residues (36 in pHLIP), and k ... (2.57 at 222 nm)'. Fig. 1: 'In water, both peptides start in their relatively unstructured State I'.",
     "sequence_note": "Methods: 'pHLIP-WT (H2N-AAEQNPIYWARYADWLFTTPLLLLDLALLVDADEGG-CONH2) and pHLIP-P20G (H2N-AAEQNPIYWARYADWLFTTGLLLLDLALLVDADEGG-CONH2)'.",
@@ -7872,11 +7871,11 @@
     "source_table": "Fig. 1b (0.5-14 M TFE).",
     "key_values": "P20G plateau ~-19.7e3 above 8 M; WT plateau ~-12e3 at 4-9 M, -15.2e3 at 14 M.",
     "why_it_matters": "TFE series (owner: stored, unscorable).",
-    "n_data_rows": 39
+    "n_data_rows": 39,
+    "doi": "10.1016/j.bbamem.2017.11.006"
   },
   "2017_goyal_jpeptsci": {
-    "citation": "Goyal, B., Srivastava, K.R. & Durani, S. (2017). N-terminal diproline and charge group effects on the stabilization of helical conformation in alanine-based short peptides: CD studies with water and methanol as solvent. Journal of Peptide Science (2017; doi:10.1002/psc.3005; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2017_goyal_N-terminal-diproline-and-charge-group-effects-on-the-stabilization-of-helical-conformation-in-alanine-based-short-peptides-CD-studies-with-water-and-methanol-as-solvent.pdf",
+    "citation": "Goyal, B., Srivastava, K.R. & Durani, S. (2017). N-terminal diproline and charge group effects on the stabilization of helical conformation in alanine-based short peptides: CD studies with water and methanol as solvent. Journal of Peptide Science 23, 431-437.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 2: 'Mean residue molar ellipticity at 222 nm, i.e. [theta]222 and estimated helix content from CD spectra of A1, A2 and A3 in water and methanol'; Methods: 'Data were collected at 298 K in 0.2-cm path length quartz cell'; Fig. 1: 'CD spectra of A1, A2 and A3 in water at 298 K'.",
     "sequence_note": "Abstract: 'A1 (Ac-Pro-Pro-Ala-Lys-Ala-Lys-Ala-Lys-Ala-NH2) ... A2 (Ac-Pro-Pro-Glu-Glu-Ala-Ala-Lys-Lys-Ala-NH2) and A3 (Ac-DPro-Pro-Glu-Glu-Ala-Ala-Lys-Lys-Ala-NH2)'.",
@@ -7886,11 +7885,11 @@
     "source_table": "Table 2 (water).",
     "key_values": "A1 +57 (0 %), A2 -2,603 (9 %) at 25 C in water.",
     "why_it_matters": "Ac-PP-capped Ala/Lys and E/K 9-mers (PPII-rich coil references; Pro-Pro N-terminus).",
-    "n_data_rows": 4
+    "n_data_rows": 4,
+    "doi": "10.1002/psc.3005"
   },
   "unscorable/2017_goyal_jpeptsci": {
-    "citation": "Goyal, B., Srivastava, K.R. & Durani, S. (2017). N-terminal diproline and charge group effects on the stabilization of helical conformation in alanine-based short peptides: CD studies with water and methanol as solvent. Journal of Peptide Science (2017; doi:10.1002/psc.3005; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2017_goyal_N-terminal-diproline-and-charge-group-effects-on-the-stabilization-of-helical-conformation-in-alanine-based-short-peptides-CD-studies-with-water-and-methanol-as-solvent.pdf",
+    "citation": "Goyal, B., Srivastava, K.R. & Durani, S. (2017). N-terminal diproline and charge group effects on the stabilization of helical conformation in alanine-based short peptides: CD studies with water and methanol as solvent. Journal of Peptide Science 23, 431-437.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 2: 'Mean residue molar ellipticity at 222 nm, i.e. [theta]222 and estimated helix content from CD spectra of A1, A2 and A3 in water and methanol'; Methods: 'Data were collected at 298 K in 0.2-cm path length quartz cell'; Fig. 1: 'CD spectra of A1, A2 and A3 in water at 298 K'.",
     "sequence_note": "Abstract: 'A1 (Ac-Pro-Pro-Ala-Lys-Ala-Lys-Ala-Lys-Ala-NH2) ... A2 (Ac-Pro-Pro-Glu-Glu-Ala-Ala-Lys-Lys-Ala-NH2) and A3 (Ac-DPro-Pro-Glu-Glu-Ala-Ala-Lys-Lys-Ala-NH2)'.",
@@ -7900,11 +7899,11 @@
     "source_table": "Table 2 (methanol; A3 heterochiral D-Pro in water and methanol).",
     "key_values": "Methanol: A2 -22,215 (76 %), A1 -5,730 (20 %), A3 +15,233 printed (52 %).",
     "why_it_matters": "Cosolvent and non-natural rows (owner: stored, unscorable).",
-    "n_data_rows": 8
+    "n_data_rows": 8,
+    "doi": "10.1002/psc.3005"
   },
   "2020_alvesdesouza_bbapap1868": {
-    "citation": "Alves de Souza, S.M., Fernandes, T.V.A., Kalume, D.E., Lima, L.M.T.R., Pascutti, P.G. & de Souza, T.L.F. (2020). Physicochemical and structural properties of lunasin revealed by spectroscopic, chromatographic and molecular dynamics approaches. Biochimica et Biophysica Acta - Proteins and Proteomics 1868, 140440.",
-    "source_pdf": "doc/2020_alves-de-souza_Physicochemical-and-structural-properties-of-lunasin-revealed-by-spectroscopic-chromatographic-and-molecular-dynamics-approaches.pdf",
+    "citation": "Alves de Souza, S.M., Fernandes, T.V.A., Kalume, D.E., T R Lima, L.M., Pascutti, P.G. & de Souza, T.L.F. (2020). Physicochemical and structural properties of lunasin revealed by spectroscopic, chromatographic and molecular dynamics approaches. Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics 1868, 140440.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'The full-length, cysteine-reduced form of lunasin (SKWQHQQDSCRKQLQGVNLTPCEKHIMEKIQGRGDDDDDDDDD) ... All experiments were performed at 20 C.' 'Since disulfide bond formation is time-dependent, the oxidized form became predominant in the in vitro conditions of this study. CD data showed an intense negative signal at 200 nm and a small negative signal at 222 nm (Fig. 3A) at both pH 1.5 and pH 7.4'. Fig. 4: 'Comparison of the secondary structure content at 222 nm with temperature variation ... The red square shows ... lunasin at 20 C after the heating process'.",
     "sequence_note": "Methods 2.1 (43 residues; Cys10 / Cys22).",
@@ -7914,11 +7913,11 @@
     "source_table": "Fig. 9C 0 % TFE (20 C), Fig. 4B (20-100 C, pH 1.5 / 7.4).",
     "key_values": "20 C: pH 7.4 -3.6e3 (Fig. 3/9) / -3.9e3 (Fig. 4B); pH 1.5 -4.65e3 / -4.67e3; 100 C: -4.75e3 / -5.43e3 (ellipticity deepens on heating).",
     "why_it_matters": "A 43-residue IDP with a poly-Asp tail: coil theta222 vs T and pH (N330 section 7), a disordered natural sequence.",
-    "n_data_rows": 22
+    "n_data_rows": 22,
+    "doi": "10.1016/j.bbapap.2020.140440"
   },
   "unscorable/2020_alvesdesouza_bbapap1868": {
-    "citation": "Alves de Souza, S.M., Fernandes, T.V.A., Kalume, D.E., Lima, L.M.T.R., Pascutti, P.G. & de Souza, T.L.F. (2020). Physicochemical and structural properties of lunasin revealed by spectroscopic, chromatographic and molecular dynamics approaches. Biochimica et Biophysica Acta - Proteins and Proteomics 1868, 140440.",
-    "source_pdf": "doc/2020_alves-de-souza_Physicochemical-and-structural-properties-of-lunasin-revealed-by-spectroscopic-chromatographic-and-molecular-dynamics-approaches.pdf",
+    "citation": "Alves de Souza, S.M., Fernandes, T.V.A., Kalume, D.E., T R Lima, L.M., Pascutti, P.G. & de Souza, T.L.F. (2020). Physicochemical and structural properties of lunasin revealed by spectroscopic, chromatographic and molecular dynamics approaches. Biochimica et Biophysica Acta (BBA) - Proteins and Proteomics 1868, 140440.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'The full-length, cysteine-reduced form of lunasin (SKWQHQQDSCRKQLQGVNLTPCEKHIMEKIQGRGDDDDDDDDD) ... All experiments were performed at 20 C.' 'Since disulfide bond formation is time-dependent, the oxidized form became predominant in the in vitro conditions of this study. CD data showed an intense negative signal at 200 nm and a small negative signal at 222 nm (Fig. 3A) at both pH 1.5 and pH 7.4'. Fig. 4: 'Comparison of the secondary structure content at 222 nm with temperature variation ... The red square shows ... lunasin at 20 C after the heating process'.",
     "sequence_note": "Methods 2.1 (43 residues; Cys10 / Cys22).",
@@ -7928,11 +7927,11 @@
     "source_table": "Fig. 9C (5-50 % TFE), Fig. 3B (urea 0.25-4.5 M, pH 7.4).",
     "key_values": "50 % TFE ~-15e3; urea 4.5 M -2.9e3.",
     "why_it_matters": "TFE and urea series (owner: stored, unscorable).",
-    "n_data_rows": 20
+    "n_data_rows": 20,
+    "doi": "10.1016/j.bbapap.2020.140440"
   },
   "2021_chang_jctc17": {
-    "citation": "Chang, M., Wilson, C.J., Karunatilleke, N.C., Moselhy, M.H., Karttunen, M. & Choy, W.-Y. (2021). Exploring the conformational landscape of the Neh4 and Neh5 domains of Nrf2 using two different force fields and circular dichroism. Journal of Chemical Theory and Computation 17, 3145-3156.",
-    "source_pdf": "doc/2021_chang_Exploring-the-Conformational-Landscape-of-the-Neh4-and-Neh5-Domains-of-Nrf2-Using-Two-Different-Force-Fields-and-Circular-Dichroism.pdf",
+    "citation": "Chang, M., Wilson, C.J., Karunatilleke, N.C., Moselhy, M.H., Karttunen, M. & Choy, W.-Y. (2021). Exploring the Conformational Landscape of the Neh4 and Neh5 Domains of Nrf2 Using Two Different Force Fields and Circular Dichroism. Journal of Chemical Theory and Computation 17, 3145-3156.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Both the Neh4 23-mer and Neh5 30-mer peptides were purchased from the Tufts University Core Facility. Peptides were dissolved and dialyzed in 50 mM sodium phosphate and 1 mM DTT buffer at pH 7.0 for the CD experiments. For both peptides, 0.5 mg/mL samples were used and the data were recorded at 20 C'.",
     "sequence_note": "Methods 2.1: 'Neh4 (112SDALYFDDCMQLLAQTFPFVDDN134) and the Neh5 domain (180MQQDIEQVWEELLSIPELQCLNIENDKLVE209)'; UniProt Q16236 (n470_uniprot_Q16236.fasta).",
@@ -7942,11 +7941,11 @@
     "source_table": "Fig. 2 (experimental traces) at 222 nm.",
     "key_values": "Neh4 -6.5e3, Neh5 -2.3e3 at 20 C.",
     "why_it_matters": "Two natural IDR segments (Nrf2 transactivation domains) with low/partial helicity; Neh4 carries Y/F x3 (N330).",
-    "n_data_rows": 2
+    "n_data_rows": 2,
+    "doi": "10.1021/acs.jctc.0c01243"
   },
   "unscorable/2021_chang_jctc17": {
-    "citation": "Chang, M., Wilson, C.J., Karunatilleke, N.C., Moselhy, M.H., Karttunen, M. & Choy, W.-Y. (2021). Exploring the conformational landscape of the Neh4 and Neh5 domains of Nrf2 using two different force fields and circular dichroism. Journal of Chemical Theory and Computation 17, 3145-3156.",
-    "source_pdf": "doc/2021_chang_Exploring-the-Conformational-Landscape-of-the-Neh4-and-Neh5-Domains-of-Nrf2-Using-Two-Different-Force-Fields-and-Circular-Dichroism.pdf",
+    "citation": "Chang, M., Wilson, C.J., Karunatilleke, N.C., Moselhy, M.H., Karttunen, M. & Choy, W.-Y. (2021). Exploring the Conformational Landscape of the Neh4 and Neh5 Domains of Nrf2 Using Two Different Force Fields and Circular Dichroism. Journal of Chemical Theory and Computation 17, 3145-3156.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Both the Neh4 23-mer and Neh5 30-mer peptides were purchased from the Tufts University Core Facility. Peptides were dissolved and dialyzed in 50 mM sodium phosphate and 1 mM DTT buffer at pH 7.0 for the CD experiments. For both peptides, 0.5 mg/mL samples were used and the data were recorded at 20 C'.",
     "sequence_note": "Methods 2.1: 'Neh4 (112SDALYFDDCMQLLAQTFPFVDDN134) and the Neh5 domain (180MQQDIEQVWEELLSIPELQCLNIENDKLVE209)'; UniProt Q16236 (n470_uniprot_Q16236.fasta).",
@@ -7956,11 +7955,11 @@
     "source_table": "Text (CONTINLL fractions).",
     "key_values": "helix 22.1 % (Neh4), 6.8 % (Neh5).",
     "why_it_matters": "Deconvolution fractions (not scorable).",
-    "n_data_rows": 8
+    "n_data_rows": 8,
+    "doi": "10.1021/acs.jctc.0c01243"
   },
   "2021_gadhave_micpath158": {
     "citation": "Gadhave, K., Kumar, P., Kumar, A., Bhardwaj, T., Garg, N. & Giri, R. (2021). Conformational dynamics of 13 amino acids long NSP11 of SARS-CoV-2 under membrane mimetics and different solvent conditions. Microbial Pathogenesis 158, 105041.",
-    "source_pdf": "doc/2021_gadhave_Conformational-dynamics-of-13-amino-acids-long-NSP11-of-SARS-CoV-2-under-membrane-mimetics-and-different-solvent-conditions.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Nsp11 peptide (NH2-SADAQSFLNGFAV-COOH; ... UniProt ID: P0DTC1 (residues 4393-4405)) was procured from Gene Script with >80% purity'; 'The far UV-CD spectrum of nsp11 protein was recorded in J-1500 spectrophotometer (Jasco) at 25 C. We used 1 mm optical path length quartz cuvette ... 20 mM phosphate buffer (pH 7.4, 50 mM NaCl) was used to prepare the nsp11 sample (100 uM)'. Fig. 5: 'temperatures ranging from 10 C to 90 C with 5 C intervals'.",
     "sequence_note": "Methods 2.1 (13 residues, free termini).",
@@ -7970,11 +7969,11 @@
     "source_table": "Fig. 5B (10-90 C), Figs 2B / 3B zero points (25 C).",
     "key_values": "[theta]222 ~ -0.8e3 at 10 C deepening to -3.6e3 at 90 C; 25 C: -1.7e3 (Fig. 5B), -0.4e3 / -0.6e3 (Figs 2B / 3B zero points).",
     "why_it_matters": "A 13-residue natural coil with two Phe: coil theta222 vs T (N330 section 7); the three 25-C reads differ by 1.2e3 (separate samples/series).",
-    "n_data_rows": 19
+    "n_data_rows": 19,
+    "doi": "10.1016/j.micpath.2021.105041"
   },
   "unscorable/2021_gadhave_micpath158": {
     "citation": "Gadhave, K., Kumar, P., Kumar, A., Bhardwaj, T., Garg, N. & Giri, R. (2021). Conformational dynamics of 13 amino acids long NSP11 of SARS-CoV-2 under membrane mimetics and different solvent conditions. Microbial Pathogenesis 158, 105041.",
-    "source_pdf": "doc/2021_gadhave_Conformational-dynamics-of-13-amino-acids-long-NSP11-of-SARS-CoV-2-under-membrane-mimetics-and-different-solvent-conditions.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Nsp11 peptide (NH2-SADAQSFLNGFAV-COOH; ... UniProt ID: P0DTC1 (residues 4393-4405)) was procured from Gene Script with >80% purity'; 'The far UV-CD spectrum of nsp11 protein was recorded in J-1500 spectrophotometer (Jasco) at 25 C. We used 1 mm optical path length quartz cuvette ... 20 mM phosphate buffer (pH 7.4, 50 mM NaCl) was used to prepare the nsp11 sample (100 uM)'. Fig. 5: 'temperatures ranging from 10 C to 90 C with 5 C intervals'.",
     "sequence_note": "Methods 2.1 (13 residues, free termini).",
@@ -7984,11 +7983,11 @@
     "source_table": "Fig. 2B (TFE 10-90 %), Fig. 3B (SDS 5-100 mM).",
     "key_values": "90 % TFE -8.9e3; 100 mM SDS -6.5e3.",
     "why_it_matters": "TFE and SDS series (owner: stored, unscorable).",
-    "n_data_rows": 13
+    "n_data_rows": 13,
+    "doi": "10.1016/j.micpath.2021.105041"
   },
   "unscorable/2020_he_ijms21": {
-    "citation": "He, K.-C., Chen, Y.-R., Liang, C.-T., Huang, S.-J., Tzeng, C.-Y., Chang, C.-F., Huang, S.-J., Huang, H.-B. & Lin, T.-H. (2020). Conformational characterization of native and L17A/F19A-substituted Dutch-type beta-amyloid peptides. International Journal of Molecular Sciences 21, 2571.",
-    "source_pdf": "doc/2020_he_Conformational-Characterization-of-Native-and-L17AF19A-Substituted-Dutch-Type-beta-Amyloid-Peptides.pdf",
+    "citation": "He, K.-C., Chen, Y.-R., Liang, C.-T., Huang, S.-J., Tzeng, C.-Y., Chang, C.-F., Huang, S.-J., Huang, H.-B. & Lin, T.-H. (2020). Conformational Characterization of Native and L17A/F19A-Substituted Dutch-Type β-Amyloid Peptides. International Journal of Molecular Sciences 21, 2571.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Pretreated Abeta peptides (50 uM) were dissolved in 0.160 mL 100 mM SDS containing 5 mM phosphate buffer at pH 6.0. CD measurements were performed on an AVIV CD spectrometer ... at 296 K. The measurement was carried out three times.'",
     "sequence_note": "Abeta40 = APP 672-711 (UniProt P05067, n470_uniprot_P05067.fasta); E22Q and L17A/F19A/E22Q from the names.",
@@ -7998,11 +7997,11 @@
     "transcription_method": "n470_figs.he2020_fig1 (colour masks; median over the three replicates).",
     "key_values": "x 10^4: wild type -23.6, E22Q -26.9, L17A/F19A/E22Q -32.0.",
     "why_it_matters": "Detergent-only record (owner: SDS stored, unscorable).",
-    "n_data_rows": 3
+    "n_data_rows": 3,
+    "doi": "10.3390/ijms21072571"
   },
   "unscorable/2019_benetti_eurbiophysj_nmr": {
-    "citation": "Benetti, S., Timmons, P.B. & Hewage, C.M. (2019). NMR model structure of the antimicrobial peptide maximin 3. European Biophysics Journal (doi:10.1007/s00249-019-01346-7; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2019_benetti_NMR-model-structure-of-the-antimicrobial-peptide-maximin-3.pdf",
+    "citation": "Benetti, S., Timmons, P.B. & Hewage, C.M. (2019). NMR model structure of the antimicrobial peptide maximin 3. European Biophysics Journal 48, 203-212.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Peptide (5 mg) was dissolved in 0.6 mL of 50% (v/v) TFE-d3-H2O solution, resulting in a peptide concentration of 3.09 mM. ... The NMR measurements were performed at 298 K'; Table 1: '1H chemical shifts (ppm) identified for every residue of maximin 3 in 50% TFE-d3/H2O'.",
     "sequence_note": "Table 1 residue names Gly1 ... His27.",
@@ -8012,11 +8011,11 @@
     "transcription_method": "Text layer (born-digital).",
     "key_values": "Halpha 3.86-4.56 ppm in 50 % TFE.",
     "why_it_matters": "Cosolvent NMR record (owner: TFE stored, unscorable).",
-    "n_data_rows": 53
+    "n_data_rows": 53,
+    "doi": "10.1007/s00249-019-01346-7"
   },
   "unscorable/2018_santofimiacastano_bbagen": {
-    "citation": "Santofimia-Castano, P., Rizzuti, B., Abian, O., Velazquez-Campoy, A., Iovanna, J.L. & Neira, J.L. (2018). Amphipathic helical peptides hamper protein-protein interactions of the intrinsically disordered chromatin nuclear protein 1 (NUPR1). Biochimica et Biophysica Acta - General Subjects (accepted manuscript, doi:10.1016/j.bbagen.2018.03.009).",
-    "source_pdf": "doc/2018_santofimia-castano_Amphipathic-helical-peptides-hamper-protein-protein-interactions-of-the-intrinsically-disordered-chromatin-nuclear-protein-1-NUPR1.pdf",
+    "citation": "Santofimia-Castaño, P., Rizzuti, B., Abián, O., Velázquez-Campoy, A., Iovanna, J.L. & Neira, J.L. (2018). Amphipathic helical peptides hamper protein-protein interactions of the intrinsically disordered chromatin nuclear protein 1 (NUPR1). Biochimica et Biophysica Acta (BBA) - General Subjects 1862, 1283-1295.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table 1: '% of helical structure (from CD measurements)' with footnote 'b Data from (26)'; ref 26: 'Domenech, R., Bocanegra, R., Gonzalez-Muniz, R., Gomez, J., Mateu, M. G., and Neira, J. L. (2011) Larger helical populations in peptides derived from the dimerization helix of the capsid protein of HIV-1 ... Biomacromolecules 12, 3252-3264.'",
     "sequence_note": "Table 1 / 2 sequences (Ac-...-NH2).",
@@ -8027,11 +8026,11 @@
     "key_values": "P-1 8.4 %, P-2 5.7 %, P-3 8.2 %, P-4 6.9 %.",
     "reprint_note": "Values re-printed from Domenech et al. 2011 (not in doc/): the original paper would be needed to score them.",
     "why_it_matters": "Pointer to an unstored original (data request).",
-    "n_data_rows": 4
+    "n_data_rows": 4,
+    "doi": "10.1016/j.bbagen.2018.03.009"
   },
   "2018_roncevic_jmedchem": {
-    "citation": "Roncevic, T., Vukicevic, D., Ilic, N., Krce, L., Gajski, G., Tonkic, M., Goic-Barisic, I., Zoranic, L., Sonavane, Y., Benincasa, M., Juretic, D., Maravic, A. & Tossi, A. (2018). Antibacterial activity affected by the conformational flexibility in glycine-lysine-based alpha-helical antimicrobial peptides. Journal of Medicinal Chemistry (just-accepted manuscript, doi:10.1021/acs.jmedchem.7b01831).",
-    "source_pdf": "doc/2018_roncevic_Antibacterial-Activity-Affected-by-the-Conformational-Flexibility-in-Glycine-Lysine-Based-alpha-Helical-Antimicrobial-Peptides.pdf",
+    "citation": "Rončević, T., Vukičević, D., Ilić, N., Krce, L., Gajski, G., Tonkić, M., Goić-Barišić, I., Zoranić, L., Sonavane, Y., Benincasa, M., Juretić, D., Maravić, A. & Tossi, A. (2018). Antibacterial Activity Affected by the Conformational Flexibility in Glycine–Lysine Based α-Helical Antimicrobial Peptides. Journal of Medicinal Chemistry 61, 2924-2936.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 1: 'Spectra are the accumulation of three scans carried out with 20 uM peptide in SPB, 10 mM SDS in SPB, 50% TFE, and anionic LUVs in SPB (PG:dPG 95:5, 0.4 mM phospholipid)'; text: 'random structures in 10 mM phosphate buffer (SPB)'. Methods: '% helix content was determined as [theta]222 / [theta]alpha ... estimated as described by Chen'.",
     "sequence_note": "Table 1 (name before sequence; e.g. 'PGLa-H KIAKVALKAL-NH2'); all C-amidated.",
@@ -8041,11 +8040,11 @@
     "source_table": "Fig. 1 SPB traces at 222 nm.",
     "key_values": "SPB: Kiadin-2 -2.7e3, -3 -2.5e3, -4 -3.8e3, -5 -2.2e3, -6 -7.9e3.",
     "why_it_matters": "Gly/Lys/Ala/Leu 20-mers with 1-4 Gly: Gly-position effects in Lys-rich amphipathic designs (coil in buffer).",
-    "n_data_rows": 5
+    "n_data_rows": 5,
+    "doi": "10.1021/acs.jmedchem.7b01831"
   },
   "unscorable/2018_roncevic_jmedchem": {
-    "citation": "Roncevic, T., Vukicevic, D., Ilic, N., Krce, L., Gajski, G., Tonkic, M., Goic-Barisic, I., Zoranic, L., Sonavane, Y., Benincasa, M., Juretic, D., Maravic, A. & Tossi, A. (2018). Antibacterial activity affected by the conformational flexibility in glycine-lysine-based alpha-helical antimicrobial peptides. Journal of Medicinal Chemistry (just-accepted manuscript, doi:10.1021/acs.jmedchem.7b01831).",
-    "source_pdf": "doc/2018_roncevic_Antibacterial-Activity-Affected-by-the-Conformational-Flexibility-in-Glycine-Lysine-Based-alpha-Helical-Antimicrobial-Peptides.pdf",
+    "citation": "Rončević, T., Vukičević, D., Ilić, N., Krce, L., Gajski, G., Tonkić, M., Goić-Barišić, I., Zoranić, L., Sonavane, Y., Benincasa, M., Juretić, D., Maravić, A. & Tossi, A. (2018). Antibacterial Activity Affected by the Conformational Flexibility in Glycine–Lysine Based α-Helical Antimicrobial Peptides. Journal of Medicinal Chemistry 61, 2924-2936.",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 1: 'Spectra are the accumulation of three scans carried out with 20 uM peptide in SPB, 10 mM SDS in SPB, 50% TFE, and anionic LUVs in SPB (PG:dPG 95:5, 0.4 mM phospholipid)'; text: 'random structures in 10 mM phosphate buffer (SPB)'. Methods: '% helix content was determined as [theta]222 / [theta]alpha ... estimated as described by Chen'.",
     "sequence_note": "Table 1 (name before sequence; e.g. 'PGLa-H KIAKVALKAL-NH2'); all C-amidated.",
@@ -8055,11 +8054,11 @@
     "source_table": "Fig. 1 SDS / TFE / LUV traces at 222 nm.",
     "key_values": "50 % TFE -22e3 ... -32e3; SDS -9e3 (Kiadin-5) ... -34e3 (Kiadin-6).",
     "why_it_matters": "Membrane-mimetic and TFE series (owner: stored, unscorable).",
-    "n_data_rows": 15
+    "n_data_rows": 15,
+    "doi": "10.1021/acs.jmedchem.7b01831"
   },
   "2024_roncevic_ijms25": {
-    "citation": "Roncevic, T., Gerdol, M., Pacor, S., Cvitanovic, A., Begic, A., Weber, I., Krce, L., Caporale, A., Mardirossian, M., Tossi, A. & Zoranic, L. (2024). Antimicrobial peptide with a bent helix motif identified in parasitic flatworm Mesocestoides corti. International Journal of Molecular Sciences 25, 11690.",
-    "source_pdf": "doc/2024_roncevic_Antimicrobial-Peptide-with-a-Bent-Helix-Motif-Identified-in-Parasitic-Flatworm-Mesocestoides-corti.pdf",
+    "citation": "Rončević, T., Gerdol, M., Pacor, S., Cvitanović, A., Begić, A., Weber, I., Krce, L., Caporale, A., Mardirossian, M., Tossi, A. & Zoranić, L. (2024). Antimicrobial Peptide with a Bent Helix Motif Identified in Parasitic Flatworm Mesocestoides corti. International Journal of Molecular Sciences 25, 11690.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'(i) an aqueous solution at a neutral pH (sodium phosphate buffer, SPB); (ii) different proportions of trifluoroethanol (TFE) (5-50%) in 10 mM SPB; (iii) sodium dodecyl sulphate (SDS) micelles in 10 mM SPB'; Fig. 4: 'Spectra are the accumulation of three scans carried out with 20 uM peptide'; Methods 4.8: '(a) 10 mM sodium phosphate buffer (SPB) solution'; 'phosphate buffer (10 mM, pH 7.4)' (vesicle hydration).",
     "sequence_note": "Table 1: 'mesco-2 FFRRIGRAFSRVGRGIGRGFRQLGRLMPRGNYKICLGRCP'.",
@@ -8069,11 +8068,11 @@
     "source_table": "Fig. 4a SPB trace at 222 nm.",
     "key_values": "SPB -430 at 222 nm (unstructured; 0 % helix bar).",
     "why_it_matters": "A 40-residue Arg/Gly-rich AMP that is coil in buffer (Arg/Gly-rich coil reference).",
-    "n_data_rows": 1
+    "n_data_rows": 1,
+    "doi": "10.3390/ijms252111690"
   },
   "unscorable/2024_roncevic_ijms25": {
-    "citation": "Roncevic, T., Gerdol, M., Pacor, S., Cvitanovic, A., Begic, A., Weber, I., Krce, L., Caporale, A., Mardirossian, M., Tossi, A. & Zoranic, L. (2024). Antimicrobial peptide with a bent helix motif identified in parasitic flatworm Mesocestoides corti. International Journal of Molecular Sciences 25, 11690.",
-    "source_pdf": "doc/2024_roncevic_Antimicrobial-Peptide-with-a-Bent-Helix-Motif-Identified-in-Parasitic-Flatworm-Mesocestoides-corti.pdf",
+    "citation": "Rončević, T., Gerdol, M., Pacor, S., Cvitanović, A., Begić, A., Weber, I., Krce, L., Caporale, A., Mardirossian, M., Tossi, A. & Zoranić, L. (2024). Antimicrobial Peptide with a Bent Helix Motif Identified in Parasitic Flatworm Mesocestoides corti. International Journal of Molecular Sciences 25, 11690.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'(i) an aqueous solution at a neutral pH (sodium phosphate buffer, SPB); (ii) different proportions of trifluoroethanol (TFE) (5-50%) in 10 mM SPB; (iii) sodium dodecyl sulphate (SDS) micelles in 10 mM SPB'; Fig. 4: 'Spectra are the accumulation of three scans carried out with 20 uM peptide'; Methods 4.8: '(a) 10 mM sodium phosphate buffer (SPB) solution'; 'phosphate buffer (10 mM, pH 7.4)' (vesicle hydration).",
     "sequence_note": "Table 1: 'mesco-2 FFRRIGRAFSRVGRGIGRGFRQLGRLMPRGNYKICLGRCP'.",
@@ -8083,11 +8082,11 @@
     "source_table": "Fig. 4a (TFE, SDS) and Fig. 4c bars.",
     "key_values": "50 % TFE -4.4e3 (20 %), SDS -2.5e3 (10 %).",
     "why_it_matters": "TFE / SDS series (owner: stored, unscorable).",
-    "n_data_rows": 15
+    "n_data_rows": 15,
+    "doi": "10.3390/ijms252111690"
   },
   "2021_derosa_bioorgchem116": {
     "citation": "De Rosa, L., Diana, D., Di Stasi, R., Romanelli, A., Sciacca, M.F.M., Milardi, D., Isernia, C., Fattorusso, R. & D'Andrea, L.D. (2021). Probing the helical stability in a VEGF-mimetic peptide. Bioorganic Chemistry 116, 105379.",
-    "source_pdf": "doc/2021_de-rosa_Probing-the-helical-stability-in-a-VEGF-mimetic-peptide.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Peptides were dissolved in phosphate buffer (10 mM) pH 7.0. The spectra were acquired at 20 C ... The CD data were expressed as mean residue ellipticity. ... Peptide concentrations were determined by absorbance at 280 nm'; Fig. 1: 'in 10 mM potassium phosphate buffer at pH 7.0'.",
     "sequence_note": "QK = Ac-KLTWQELYQLKYKGI-NH2: not printed here; positions 1-4, 7, 10, 12-15 from this paper's residue labels, 5 / 6 / 8 / 9 / 11 from D'Andrea, De Rosa, Vigliotti & Cataldi 2016 New Horizons in Translational Medicine (doi:10.1016/j.nhtm.2016.12.002; doc/2016_dandrea_vegf-mimic-peptides.pdf; VEGF 17-25 FMDVYQRSY with F17W, M18Q, D19E, S24K); analogues replace Leu10.",
@@ -8097,11 +8096,11 @@
     "source_table": "Fig. 1 at 222 nm (QK, QK10I / A / V / F).",
     "key_values": "QK -7,910; I -6,220; A -5,920; V -4,870; F -4,670.",
     "why_it_matters": "A Leu10 -> I / A / V / F scan in a natural-sequence (VEGF 17-25 based) Trp/Tyr-containing helix: i,i+3 Leu7-Leu10 hydrophobic contact (aromatic CD caveat stated by the authors, N330).",
-    "n_data_rows": 5
+    "n_data_rows": 5,
+    "doi": "10.1016/j.bioorg.2021.105379"
   },
   "unscorable/2021_derosa_bioorgchem116": {
     "citation": "De Rosa, L., Diana, D., Di Stasi, R., Romanelli, A., Sciacca, M.F.M., Milardi, D., Isernia, C., Fattorusso, R. & D'Andrea, L.D. (2021). Probing the helical stability in a VEGF-mimetic peptide. Bioorganic Chemistry 116, 105379.",
-    "source_pdf": "doc/2021_de-rosa_Probing-the-helical-stability-in-a-VEGF-mimetic-peptide.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Peptides were dissolved in phosphate buffer (10 mM) pH 7.0. The spectra were acquired at 20 C ... The CD data were expressed as mean residue ellipticity. ... Peptide concentrations were determined by absorbance at 280 nm'; Fig. 1: 'in 10 mM potassium phosphate buffer at pH 7.0'.",
     "sequence_note": "QK = Ac-KLTWQELYQLKYKGI-NH2: not printed here; positions 1-4, 7, 10, 12-15 from this paper's residue labels, 5 / 6 / 8 / 9 / 11 from D'Andrea, De Rosa, Vigliotti & Cataldi 2016 New Horizons in Translational Medicine (doi:10.1016/j.nhtm.2016.12.002; doc/2016_dandrea_vegf-mimic-peptides.pdf; VEGF 17-25 FMDVYQRSY with F17W, M18Q, D19E, S24K); analogues replace Leu10.",
@@ -8111,11 +8110,11 @@
     "source_table": "Fig. 1 at 222 nm (non-natural position-10 analogues).",
     "key_values": "Nle -8,110; Nva -7,420; Phg -6,050; Tle -3,370; Abu -3,190.",
     "why_it_matters": "Non-natural analogues (unscorable).",
-    "n_data_rows": 5
+    "n_data_rows": 5,
+    "doi": "10.1016/j.bioorg.2021.105379"
   },
   "2020_aschi_bbamem": {
-    "citation": "Aschi, M., Perini, N., Bouchemal, N., Luzi, C., Savarin, P., Migliore, L., Bozzi, A. & Sette, M. (2020). Structural characterization and biological activity of Crabrolin peptide isoforms with different positive charge. Biochimica et Biophysica Acta - Biomembranes (journal pre-proof, doi:10.1016/j.bbamem.2019.183055).",
-    "source_pdf": "doc/2020_aschi_Structural-characterization-and-biological-activity-of-Crabrolin-peptide-isoforms-with-different-positive-charge.pdf",
+    "citation": "Aschi, M., Perini, N., Bouchemal, N., Luzi, C., Savarin, P., Migliore, L., Bozzi, A. & Sette, M. (2020). Structural characterization and biological activity of Crabrolin peptide isoforms with different positive charge. Biochimica et Biophysica Acta (BBA) - Biomembranes 1862, 183055.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'... 0.1 cm path cell at 300 K ... Spectra were collected by using a sample concentration of 66 uM either in pure water or at different TFE/water (v/v) ratios ... Since the Crabrolin Minus peptide is poorly soluble in water, only spectra from 40% TFE/water (v/v) ratio are reported.' 'CD experiments in the presence of liposomes were carried out in phosphate buffer 10 mM at pH 7.4 ... The signal of the peptide (10 uM)'.",
     "sequence_note": "Introduction: 'Crabrolin ... (sequence FLPLILRKIVTAL-NH2) ... (Crabrolin Plus, FLPKILRKIVRAL-NH2) ... (Crabrolin Minus, FLPLILFWIVTAL-NH2)'.",
@@ -8125,11 +8124,11 @@
     "source_table": "Fig. 3 water traces (WT, Plus), Fig. 4A buffer trace (Plus).",
     "key_values": "Water 300 K: WT -2.8e3, Plus -2.6e3; Plus in phosphate pH 7.4 -2.7e3.",
     "why_it_matters": "13-residue hornet-venom peptides (Pro3, Leu-rich): coil in water, helical in TFE.",
-    "n_data_rows": 3
+    "n_data_rows": 3,
+    "doi": "10.1016/j.bbamem.2019.183055"
   },
   "unscorable/2020_aschi_bbamem": {
-    "citation": "Aschi, M., Perini, N., Bouchemal, N., Luzi, C., Savarin, P., Migliore, L., Bozzi, A. & Sette, M. (2020). Structural characterization and biological activity of Crabrolin peptide isoforms with different positive charge. Biochimica et Biophysica Acta - Biomembranes (journal pre-proof, doi:10.1016/j.bbamem.2019.183055).",
-    "source_pdf": "doc/2020_aschi_Structural-characterization-and-biological-activity-of-Crabrolin-peptide-isoforms-with-different-positive-charge.pdf",
+    "citation": "Aschi, M., Perini, N., Bouchemal, N., Luzi, C., Savarin, P., Migliore, L., Bozzi, A. & Sette, M. (2020). Structural characterization and biological activity of Crabrolin peptide isoforms with different positive charge. Biochimica et Biophysica Acta (BBA) - Biomembranes 1862, 183055.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'... 0.1 cm path cell at 300 K ... Spectra were collected by using a sample concentration of 66 uM either in pure water or at different TFE/water (v/v) ratios ... Since the Crabrolin Minus peptide is poorly soluble in water, only spectra from 40% TFE/water (v/v) ratio are reported.' 'CD experiments in the presence of liposomes were carried out in phosphate buffer 10 mM at pH 7.4 ... The signal of the peptide (10 uM)'.",
     "sequence_note": "Introduction: 'Crabrolin ... (sequence FLPLILRKIVTAL-NH2) ... (Crabrolin Plus, FLPKILRKIVRAL-NH2) ... (Crabrolin Minus, FLPLILFWIVTAL-NH2)'.",
@@ -8139,11 +8138,11 @@
     "source_table": "Fig. 3 TFE traces, Fig. 4A with vesicles.",
     "key_values": "TFE plateau: WT ~-19e3, Plus ~-14e3, Minus -14 ... -19e3; Plus + 200 uM POPE/POPG -9.7e3.",
     "why_it_matters": "TFE and vesicle series (owner: stored, unscorable).",
-    "n_data_rows": 15
+    "n_data_rows": 15,
+    "doi": "10.1016/j.bbamem.2019.183055"
   },
   "nmr/2017_oshea_jbc": {
-    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoes, M., Kragelund, B.B. & Skriver, K. (2017). Structures and short linear motif of disordered transcription factor regions provide clues to the interactome of the cellular hub protein Radical-induced Cell Death1. Journal of Biological Chemistry (accepted manuscript, doi:10.1074/jbc.M116.753426; volume/pages not printed in the PDF).",
-    "source_pdf": "doc/2017_o-shea_Structures-and-Short-Linear-Motif-of-Disordered-Transcription-Factor-Regions-Provide-Clues-to-the-Interactome-of-the-Cellular-Hub-Protein-Radical-induced-Cell-Death1.pdf",
+    "citation": "O'Shea, C., Staby, L., Bendsen, S.K., Tidemand, F.G., Redsted, A., Willemoës, M., Kragelund, B.B. & Skriver, K. (2017). Structures and Short Linear Motif of Disordered Transcription Factor Regions Provide Clues to the Interactome of the Cellular Hub Protein Radical-induced Cell Death1. Journal of Biological Chemistry 292, 512-527.",
     "conditions_verified_against_source": true,
     "conditions_quote": "'All NMR spectra were recorded at 25 C ... samples containing 60-140 uM 13C,15N-labeled DREB2A(255-272), ANAC013(254-274) or ANAC046(319-338) in 100 mM NaCl, pH 7.0, 0.02 % (w/v) NaN3, 0.1 mM phenylmethanesulfonyl fluoride, 0.7 mM DSS, 10% D2O ... the ANAC046(319-338) samples furthermore contained 20 mM Na2HPO4/NaH2PO4, pH 7.0, and 10 mM beta-mercaptoethanol.' Fig. 7: 'Secondary Calpha chemical shifts for D, DREB2A(255-272), E, ANAC013(254-274) and F, ANAC046(319-338) in the free state (top figures)'.",
     "sequence_note": "UniProt slices (n470_uniprot_*.fasta) with the TEV-scar Gly; residue letters under Fig. 7D-F agree.",
@@ -8153,6 +8152,7 @@
     "transcription_method": "n470_figs.oshea2017_fig7: residue x from the letters under the panels, y from tick-label centres, bar ends beyond the detected zero line (bars >= 12 px wide at 600 dpi, so the 1-px residue ticks are ignored).",
     "key_values": "DREB2A +0.3 ... +0.7 ppm over D262-R266 (the SLiM helix), ANAC013 / ANAC046 within +-0.6 except ANAC046 S338 +1.39.",
     "why_it_matters": "Residue-level free-state helix propensity of the IDR peptides whose CD is in the main set (N330 / N340 CD-vs-NMR).",
-    "n_data_rows": 57
+    "n_data_rows": 57,
+    "doi": "10.1074/jbc.m116.753426"
   }
 }
