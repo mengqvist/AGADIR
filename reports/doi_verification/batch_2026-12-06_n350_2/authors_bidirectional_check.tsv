@@ -1,0 +1,23 @@
+doi	bib_key	author_count	bibliography_to_crossref_missing	crossref_to_bibliography_missing	bibliography_to_paper_missing	paper_to_bibliography_missing	author_order_matches	full_given_names_match_or_documented_abbreviation	review_note
+10.1021/ja00094a058	Forood1994	3	[]	[]	[]	[]	True	True	OCR reads Forood as Ford; rendered first-page byline clearly confirms Behrouz Forood and all three authors.
+10.1021/ja015590v	Olson2001	3	[]	[]	[]	[]	True	True	Registry has a literal escaped thin-space sequence in title. Removed; printed Ch···O retained.
+10.1016/s0040-4039(01)00922-4	Maison2001	4	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v	Ragona1996	10	[]	[]	[]	[]	True	True	Crossref contains only the 1998 online date. The paper explicitly prints Biopolymers 39:653–664 (1996), also encoded in the DOI. Use print year 1996; retain original 1998 filename in map.
+10.1021/ja991829k	Andersen1999	7	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1006/bbrc.2001.5571	Subramanian2001	3	[]	[]	[]	[]	True	True	Paper displays P. Radhakantha Adiga. Crossref segments family as Radhakantha Adiga and given as P.; preserve registry segmentation, whose full displayed name agrees. Original citation segments Adiga, P.R.
+10.1016/0022-2836(91)90940-8	Fairman1991	6	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/bi00848a006	Klee1968	1	[]	[]	[]	[]	True	True	Crossref and filename omit Studies on the from the printed title. Restore the full printed title.
+10.1021/bi00835a027	Brown1969	2	[]	[]	[]	[]	True	True	Paper title prints Relationship; Crossref, filename and original citation use relation. Restore printed wording. Crossref expands James E. Brown to James Edward Brown; initial matches. Volume/year additionally confirmed on page 2 running header.
+10.1002/bip.360330806	Doughty1993	2	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1002/prot.340150403	Venkatachalapathi1993	7	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/bi010555m	Lewis2001	8	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/bi001699o	Matsuno2001	3	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/bi0019500	Miller2001	3	[]	[]	[]	[]	True	True	Filename uses 2000 online year; paper and bibliography use 2001 print year (volume 40). Remove literal escaped thin-space sequence in registry title. First page is unnumbered; first page 305 corroborated by the following page numbered 306.
+10.1021/ja990056x	Spek1999	4	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1002/psc.310010507	Monera1995	5	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/bi00096a003	Fiori1993	3	[]	[]	[]	[]	True	True	Restore printed subscript in 3₁₀-Helix; registry uses 310.
+10.1038/nsmb.1429	Spink2008	5	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1016/0014-5793(94)80205-x	Ebneth1994	3	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.
+10.1021/ja00037a042	Zhou1992	4	[]	[]	[]	[]	True	True	Article begins below the end of the preceding article on the same first page. Paper prints Bing-Yan Zhu; Crossref uses Bing Yan. Preserve printed hyphen in bibliography.
+10.1021/ja00041a056	Reily1992	3	[]	[]	[]	[]	True	True	Article begins below the end of the preceding article on the same first page; render confirms Diana O. Omecinsky (OCR zero).
+10.1021/ja961646n	Renold1996	4	[]	[]	[]	[]	True	True	Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized.

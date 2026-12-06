@@ -1,0 +1,476 @@
+[
+  {
+    "citation_key": "Ragona1996",
+    "doi": "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v",
+    "data_keys": [
+      "1996_ragona_biopolymers39",
+      "unscorable/1996_ragona_biopolymers39",
+      "unscorable/1996_ragona_biopolymers39_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Doughty1993",
+    "doi": "10.1002/bip.360330806",
+    "data_keys": [
+      "1993_doughty_biopolymers33",
+      "unscorable/1993_doughty_biopolymers33"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Venkatachalapathi1993",
+    "doi": "10.1002/prot.340150403",
+    "data_keys": [
+      "1993_venkatachalapathi_proteins15",
+      "unscorable/1993_venkatachalapathi_proteins15"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Monera1995",
+    "doi": "10.1002/psc.310010507",
+    "data_keys": [
+      "unscorable/1995_monera_jpeptsci1"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Subramanian2001",
+    "doi": "10.1006/bbrc.2001.5571",
+    "data_keys": [
+      "unscorable/2001_subramanian_bbrc287"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Ebneth1994",
+    "doi": "10.1016/0014-5793(94)80205-x",
+    "data_keys": [
+      "unscorable/1994_ebneth_febslett337"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Fairman1991",
+    "doi": "10.1016/0022-2836(91)90940-8",
+    "data_keys": [
+      "1991_fairman_jmb221"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Maison2001",
+    "doi": "10.1016/s0040-4039(01)00922-4",
+    "data_keys": [
+      "unscorable/2001_maison_tetlett42"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Fiori1993",
+    "doi": "10.1021/bi00096a003",
+    "data_keys": [
+      "unscorable/1993_fiori_biochem32"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Restore the printed 310-helix subscript (N480)"
+    }
+  },
+  {
+    "citation_key": "Matsuno2001",
+    "doi": "10.1021/bi001699o",
+    "data_keys": [
+      "2001_matsuno_biochem40"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Miller2001",
+    "doi": "10.1021/bi0019500",
+    "data_keys": [
+      "2001_miller_biochem40",
+      "unscorable/2001_miller_biochem40",
+      "2001_miller_biochem40_fig3a"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Remove literal escaped thin-space sequence from Crossref title; first page checked (N480)"
+    }
+  },
+  {
+    "citation_key": "Brown1969",
+    "doi": "10.1021/bi00835a027",
+    "data_keys": [
+      "1969_brown_biochem8",
+      "unscorable/1969_brown_biochem8"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref substitutes relation for the printed Relationship (N480)"
+    }
+  },
+  {
+    "citation_key": "Klee1968",
+    "doi": "10.1021/bi00848a006",
+    "data_keys": [
+      "1968_klee_biochem7",
+      "unscorable/1968_klee_biochem7"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Crossref omits Studies on the; restored from rendered first page (N480)"
+    }
+  },
+  {
+    "citation_key": "Lewis2001",
+    "doi": "10.1021/bi010555m",
+    "data_keys": [
+      "2001_lewis_biochem40",
+      "unscorable/2001_lewis_biochem40"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Zhou1992",
+    "doi": "10.1021/ja00037a042",
+    "data_keys": [
+      "unscorable/1992_zhou_jacs114",
+      "unscorable/1992_zhou_jacs114_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Reily1992",
+    "doi": "10.1021/ja00041a056",
+    "data_keys": [
+      "unscorable/1992_reily_jacs114_nmr"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Forood1994",
+    "doi": "10.1021/ja00094a058",
+    "data_keys": [
+      "1994_forood_jacs116",
+      "unscorable/1994_forood_jacs116"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "Forood",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "OCR reads Forood as Ford; rendered first-page byline confirms Behrouz Forood, Hemender K. Reddy and Krishnan P. Nambiar (N480)",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Olson2001",
+    "doi": "10.1021/ja015590v",
+    "data_keys": [
+      "unscorable/2001_olson_jacs123"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": "Remove literal escaped thin-space sequence from Crossref title; first page checked (N480)"
+    }
+  },
+  {
+    "citation_key": "Renold1996",
+    "doi": "10.1021/ja961646n",
+    "data_keys": [
+      "unscorable/1996_renold_jacs118"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Spek1999",
+    "doi": "10.1021/ja990056x",
+    "data_keys": [
+      "unscorable/1999_spek_jacs121"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Andersen1999",
+    "doi": "10.1021/ja991829k",
+    "data_keys": [
+      "unscorable/1999_andersen_jacs121"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  },
+  {
+    "citation_key": "Spink2008",
+    "doi": "10.1038/nsmb.1429",
+    "data_keys": [
+      "2008_spink_nsmb15",
+      "unscorable/2008_spink_nsmb15"
+    ],
+    "checks": {
+      "title_vs_crossref": 1.0,
+      "authors_vs_crossref": true,
+      "year_ok": true,
+      "volume_ok": true,
+      "page_ok": true,
+      "fp_found": true,
+      "fp_authors_missing": "",
+      "fp_title": 1.0,
+      "authors_settled_by": "crossref",
+      "ok": true,
+      "accepted_because": "",
+      "title_override": ""
+    }
+  }
+]

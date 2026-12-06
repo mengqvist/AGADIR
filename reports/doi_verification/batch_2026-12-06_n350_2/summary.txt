@@ -1,0 +1,57 @@
+DOI and bibliography verification — literature round 22 (N480), 2026-12-06
+
+Completed 34 new manifest entries covering 22 papers. All DOI mappings came from
+reports/missing_helicity_papers.tsv. Fetched 22 fresh DOI-specific Crossref records;
+raw responses, URLs, timestamps and SHA-256 hashes are preserved here.
+
+Compared year, first author, volume, first page, and complete title with the original
+citation and article PDF; checked filename year, author and title separately
+(filenames do not encode volumes or pages). Independently read complete bylines on
+rendered article pages and checked all 93 authors in both directions and in order,
+including full given names and documented abbreviation/segmentation differences.
+
+Added 22 records to reports/references.bib (now 512 records), replaced source_pdf
+with doi in all 34 new entries, and rebuilt all 34 citations from the bibliography
+(26 text strings changed). key_to_pdf.tsv preserves every new manifest key, DOI,
+bibliography key and original PDF path. The cumulative map remains in
+reasoning/evidence/n350_doi_check.tsv.
+
+Resolved discrepancies:
+- Ragona: paper explicitly prints 1996, Biopolymers 39:653–664. Crossref supplies
+  only the 1998 online date, also used in the downloaded filename. Bibliography
+  retains 1996, with a narrowly scoped print-year correction in both audit scripts.
+- Miller: filename uses the 2000 online year; bibliography uses 2001 print year.
+  Its first page is unnumbered; page 305 is corroborated by following page 306.
+- Klee: restored the printed title prefix “Studies on the”, omitted by Crossref.
+- Brown: restored printed “Relationship” instead of registry “relation”.
+  Paper's James E. Brown agrees with Crossref's expanded James Edward Brown.
+- Olson and Miller: removed literal escaped thin-space sequences from registry
+  titles. Fiori: restored printed subscript in 3(10)-helix.
+- Zhou: retained the printed Bing-Yan hyphen (Crossref says Bing Yan).
+- Subramanian: paper displays P. Radhakantha Adiga. Preserved Crossref's segmentation
+  (family Radhakantha Adiga, given P.); full displayed name matches the paper.
+- Forood: OCR misreads Forood as Ford; rendered byline confirms all three names.
+
+Final validation: all 574 manifest DOI entries pass; all 355 bibliography records
+used by manifest and validation data pass the existing checks; citation rebuild
+proposes zero changes. Earlier manifest entries, existing bibliography text,
+measurement files and measurement metadata are unchanged. New-paper review is
+complete for all 22 PDFs; the global historical checker has first-page text for
+349 of its 355 records, as before (historical exceptions are not new reviews).
+
+Files:
+  key_to_pdf.tsv                 New key/DOI/bibliography-key/PDF map
+  doi_list_lookup.tsv            Original list lookup for all 34 entries
+  crossref_records/              Fresh unmodified registry responses
+  crossref_fetches.json          Request URLs, timestamps, hashes
+  first_page_review.json         Independent complete bylines and printed fields
+  authors_individual_check.tsv   One row per author (93)
+  authors_bidirectional_check.tsv Complete byline checks (22)
+  identity_check.tsv             All fields and raw discrepancies (34)
+  final_validation.json          Integrity and idempotence results
+  reviewed.json                 Added bibliography record checks
+  references.before.bib          Bibliography snapshot
+  script_changes.patch          Reproducible audit-script corrections
+
+Full working evidence, snapshots, page renders and validation scripts:
+reasoning/evidence/doi_step_2026-12-06_n480/

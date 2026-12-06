@@ -1,0 +1,156 @@
+[
+  {
+    "doi": "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v",
+    "url": "https://api.crossref.org/works/10.1002/%28sici%291097-0282%28199611%2939%3A5%3C653%3A%3Aaid-bip4%3E3.0.co%3B2-v",
+    "fetched_at": "2026-12-06T22:08:06.131981+00:00",
+    "bytes": 13077,
+    "sha256": "da8ba0bc3b5f0b5b1c2ef8c9179c302c3e1f3401024f62e26e94afe0fc007de3"
+  },
+  {
+    "doi": "10.1002/bip.360330806",
+    "url": "https://api.crossref.org/works/10.1002/bip.360330806",
+    "fetched_at": "2026-12-06T22:08:07.466656+00:00",
+    "bytes": 9801,
+    "sha256": "eb3d107c4572bfcf3366ac7abd9282df553328657f94897e52d2ae9a9d05be3d"
+  },
+  {
+    "doi": "10.1002/prot.340150403",
+    "url": "https://api.crossref.org/works/10.1002/prot.340150403",
+    "fetched_at": "2026-12-06T22:08:08.818522+00:00",
+    "bytes": 11834,
+    "sha256": "f024ced0f2a27cae9b65a3d94dcdaa2db6def49f18082f4604c19adcc8ae6642"
+  },
+  {
+    "doi": "10.1002/psc.310010507",
+    "url": "https://api.crossref.org/works/10.1002/psc.310010507",
+    "fetched_at": "2026-12-06T22:08:10.152888+00:00",
+    "bytes": 9111,
+    "sha256": "fd707734fb1dff782c741944fab6145016cd2fa2a053e885364eb105dfaf8477"
+  },
+  {
+    "doi": "10.1006/bbrc.2001.5571",
+    "url": "https://api.crossref.org/works/10.1006/bbrc.2001.5571",
+    "fetched_at": "2026-12-06T22:08:11.563791+00:00",
+    "bytes": 14549,
+    "sha256": "abb6acd06063b695a5df6c26bc5690ef10ceffa2c2e49e3980ae8c64778be821"
+  },
+  {
+    "doi": "10.1016/0014-5793(94)80205-x",
+    "url": "https://api.crossref.org/works/10.1016/0014-5793%2894%2980205-x",
+    "fetched_at": "2026-12-06T22:08:12.888770+00:00",
+    "bytes": 4811,
+    "sha256": "8966749990572a7fde74a9274d604d51f603be7c37d2b41ca1fa1707fdf2428f"
+  },
+  {
+    "doi": "10.1016/0022-2836(91)90940-8",
+    "url": "https://api.crossref.org/works/10.1016/0022-2836%2891%2990940-8",
+    "fetched_at": "2026-12-06T22:08:14.224902+00:00",
+    "bytes": 8779,
+    "sha256": "e117bda4c3693355a73e2f1cfd5ae35a6ead8999df8f0cafddfd8bc2ae782a15"
+  },
+  {
+    "doi": "10.1016/s0040-4039(01)00922-4",
+    "url": "https://api.crossref.org/works/10.1016/s0040-4039%2801%2900922-4",
+    "fetched_at": "2026-12-06T22:08:15.546797+00:00",
+    "bytes": 6180,
+    "sha256": "6cf6ed2b738bb16695e9a9e72a341dc58d019864fdf31c99d0f2f1bf0f2000fa"
+  },
+  {
+    "doi": "10.1021/bi00096a003",
+    "url": "https://api.crossref.org/works/10.1021/bi00096a003",
+    "fetched_at": "2026-12-06T22:08:16.903801+00:00",
+    "bytes": 2192,
+    "sha256": "777bb0230b5334db9c7042713bea614a3fe14048862314403910b3f2bb871328"
+  },
+  {
+    "doi": "10.1021/bi001699o",
+    "url": "https://api.crossref.org/works/10.1021/bi001699o",
+    "fetched_at": "2026-12-06T22:08:18.264839+00:00",
+    "bytes": 10962,
+    "sha256": "6efdb89210d8b5e0d3f877bbca5d7147a85809b6e2ef3faadc6307bfa4dc6539"
+  },
+  {
+    "doi": "10.1021/bi0019500",
+    "url": "https://api.crossref.org/works/10.1021/bi0019500",
+    "fetched_at": "2026-12-06T22:08:19.620616+00:00",
+    "bytes": 6006,
+    "sha256": "2967368b95120572d804f9c51c8d72d39e386b42562d066a17110ddc73456bcb"
+  },
+  {
+    "doi": "10.1021/bi00835a027",
+    "url": "https://api.crossref.org/works/10.1021/bi00835a027",
+    "fetched_at": "2026-12-06T22:08:20.958190+00:00",
+    "bytes": 2026,
+    "sha256": "1f48698db757da5a9c4e850e0124d15b4700a85a9354fd6558140407c5a03738"
+  },
+  {
+    "doi": "10.1021/bi00848a006",
+    "url": "https://api.crossref.org/works/10.1021/bi00848a006",
+    "fetched_at": "2026-12-06T22:08:22.334465+00:00",
+    "bytes": 1814,
+    "sha256": "87d88fda09de871632834310a44ee960abc0ad412930ebb25fc9eddea2a4a5c6"
+  },
+  {
+    "doi": "10.1021/bi010555m",
+    "url": "https://api.crossref.org/works/10.1021/bi010555m",
+    "fetched_at": "2026-12-06T22:08:23.748579+00:00",
+    "bytes": 15489,
+    "sha256": "961508701a03f49762143c22998df7d8df954efacef2e53dfda8dd89ac7a867e"
+  },
+  {
+    "doi": "10.1021/ja00037a042",
+    "url": "https://api.crossref.org/works/10.1021/ja00037a042",
+    "fetched_at": "2026-12-06T22:08:25.129266+00:00",
+    "bytes": 2304,
+    "sha256": "2e2d38121756abf714f4aa9ebec26a99a24050c849f6257495c218133ae09928"
+  },
+  {
+    "doi": "10.1021/ja00041a056",
+    "url": "https://api.crossref.org/works/10.1021/ja00041a056",
+    "fetched_at": "2026-12-06T22:08:26.486089+00:00",
+    "bytes": 2180,
+    "sha256": "7956aaad81f214dc4fc3c92348ac1fd9c411037033b1095aa808949705f86b5a"
+  },
+  {
+    "doi": "10.1021/ja00094a058",
+    "url": "https://api.crossref.org/works/10.1021/ja00094a058",
+    "fetched_at": "2026-12-06T22:08:27.820118+00:00",
+    "bytes": 2137,
+    "sha256": "912390d3a37553152714915b2e92b5a641c12e6ebaf9b3660b40027dfd6fb1b2"
+  },
+  {
+    "doi": "10.1021/ja015590v",
+    "url": "https://api.crossref.org/works/10.1021/ja015590v",
+    "fetched_at": "2026-12-06T22:08:29.177419+00:00",
+    "bytes": 11731,
+    "sha256": "0b3825cc4fb3129f53baa1b9e4786f1188923a141dcf8ff703ee01d5de8cb3b6"
+  },
+  {
+    "doi": "10.1021/ja961646n",
+    "url": "https://api.crossref.org/works/10.1021/ja961646n",
+    "fetched_at": "2026-12-06T22:08:30.540060+00:00",
+    "bytes": 5562,
+    "sha256": "d2ccd2a294cf9d0f801aaaa4eab7a2533230308f74d145e72e97dd0e68c8ed21"
+  },
+  {
+    "doi": "10.1021/ja990056x",
+    "url": "https://api.crossref.org/works/10.1021/ja990056x",
+    "fetched_at": "2026-12-06T22:08:31.926961+00:00",
+    "bytes": 7280,
+    "sha256": "caa53ee35c05137d2c48b886b3bc97f56bb8f18f1628d9fcdfaae2a028bfac25"
+  },
+  {
+    "doi": "10.1021/ja991829k",
+    "url": "https://api.crossref.org/works/10.1021/ja991829k",
+    "fetched_at": "2026-12-06T22:08:33.284442+00:00",
+    "bytes": 6177,
+    "sha256": "6407d29f24968ba65dbf7628044b73801db33f7b3b4381688a949d4ac75ecd06"
+  },
+  {
+    "doi": "10.1038/nsmb.1429",
+    "url": "https://api.crossref.org/works/10.1038/nsmb.1429",
+    "fetched_at": "2026-12-06T22:08:34.703902+00:00",
+    "bytes": 23081,
+    "sha256": "6af49e73caccc1c62184c4a3f03da1c0660cceaef2d8bbb7157d14987c6c458b"
+  }
+]

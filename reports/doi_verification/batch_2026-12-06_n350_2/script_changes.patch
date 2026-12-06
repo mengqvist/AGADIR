@@ -1,0 +1,52 @@
+--- before/n350_doi.py
++++ after/n350_doi.py
+@@ -162,0 +163,6 @@
++    # N480: Crossref has only the later online date; first page prints 1996.
++    year_correction = ""
++    checked_years = years
++    if doi == "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v":
++        checked_years = {"1996"}
++        year_correction = "Crossref online year 1998; printed issue 39:653-664 (1996), verified on first page (N480)."
+@@ -172 +178,2 @@
+-    r["ok_year"] = any(y in cit for y in years if y != "None")
++    r["year_correction"] = year_correction
++    r["ok_year"] = any(y in cit for y in checked_years if y != "None")
+@@ -191 +198 @@
+-    r["bib_agrees"] = (b.get("year") in years and (not vol or b.get("volume", "") == vol)) if b else ""
++    r["bib_agrees"] = (b.get("year") in checked_years and (not vol or b.get("volume", "") == vol)) if b else ""
+@@ -237 +244 @@
+-        "source_pdf", "citation", "error", "author_correction"]
++        "source_pdf", "citation", "error", "author_correction", "year_correction"]
+--- before/n350_citations.py
++++ after/n350_citations.py
+@@ -315,0 +316,21 @@
++# N480 first-page review; raw Crossref responses remain unchanged in the audit.
++YEAR_OVERRIDE = {
++    "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v": "1996",
++}  # Registry has only 1998 online date; printed issue is 39:653–664 (1996).
++TITLE_OVERRIDE.update({
++    "10.1021/bi00848a006": (
++        "Studies on the Conformation of Ribonuclease S-Peptide",
++        "Crossref omits Studies on the; restored from rendered first page (N480)"),
++    "10.1021/bi00835a027": (
++        "Conformational Studies of a Series of Overlapping Peptides from Ribonuclease and Their Relationship to the Protein Structure",
++        "Crossref substitutes relation for the printed Relationship (N480)"),
++    "10.1021/ja015590v": (
++        "Polar Interactions with Aromatic Side Chains in α-Helical Peptides: Ch···O H-Bonding and Cation−π Interactions",
++        "Remove literal escaped thin-space sequence from Crossref title; first page checked (N480)"),
++    "10.1021/bi0019500": (
++        "Short, Solubilized Polyalanines Are Conformational Chameleons: Exceptionally Helical If N- and C-Capped with Helix Stabilizers, Weakly to Moderately Helical If Capped with Rigid Spacers",
++        "Remove literal escaped thin-space sequence from Crossref title; first page checked (N480)"),
++    "10.1021/bi00096a003": (
++        "Increasing Sequence Length Favors α-Helix over 3<sub>10</sub>-Helix in Alanine-Based Peptides: Evidence for a Length-Dependent Structural Transition",
++        "Restore the printed 310-helix subscript (N480)"),
++})
+@@ -319,0 +341 @@
++    "10.1021/ja00037a042": {"Zhu": "Bing-Yan"},  # printed hyphen; Crossref uses Bing Yan (N480)
+@@ -361,0 +384 @@
++    "10.1021/ja00094a058": "OCR reads Forood as Ford; rendered first-page byline confirms Behrouz Forood, Hemender K. Reddy and Krishnan P. Nambiar (N480)",
+@@ -395,0 +419 @@
++    year = YEAR_OVERRIDE.get(doi, year)
+@@ -476 +500 @@
+-        year_ok=rec.get("year") in years,
++        year_ok=rec.get("year") == YEAR_OVERRIDE[doi] if doi in YEAR_OVERRIDE else rec.get("year") in years,

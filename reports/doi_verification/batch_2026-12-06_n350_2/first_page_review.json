@@ -1,0 +1,726 @@
+[
+  {
+    "index": 0,
+    "key": "1994_forood_jacs116",
+    "doi": "10.1021/ja00094a058",
+    "pdf": "doc/1994_forood_Extraordinary-Helicity-in-Short-Peptides-via-End-Capping-Design.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Forood",
+        "given": "Behrouz"
+      },
+      {
+        "family": "Reddy",
+        "given": "Hemender K."
+      },
+      {
+        "family": "Nambiar",
+        "given": "Krishnan P."
+      }
+    ],
+    "paper_title": "Extraordinary Helicity in Short Peptides via End Capping Design",
+    "paper_fields": {
+      "year": "1994",
+      "volume": "116",
+      "first_page_or_article": "6935"
+    },
+    "review_note": "OCR reads Forood as Ford; rendered first-page byline clearly confirms Behrouz Forood and all three authors."
+  },
+  {
+    "index": 1,
+    "key": "unscorable/2001_olson_jacs123",
+    "doi": "10.1021/ja015590v",
+    "pdf": "doc/2001_olson_Polar-Interactions-with-Aromatic-Side-Chains-in-alpha-Helical-Peptides-ChO-H-Bonding-and-Cation-pi-Interactions.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Olson",
+        "given": "C. Anders"
+      },
+      {
+        "family": "Shi",
+        "given": "Zhengshuang"
+      },
+      {
+        "family": "Kallenbach",
+        "given": "Neville R."
+      }
+    ],
+    "paper_title": "Polar Interactions with Aromatic Side Chains in α-Helical Peptides: Ch···O H-Bonding and Cation−π Interactions",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "123",
+      "first_page_or_article": "6451"
+    },
+    "review_note": "Registry has a literal escaped thin-space sequence in title. Removed; printed Ch···O retained."
+  },
+  {
+    "index": 2,
+    "key": "unscorable/2001_maison_tetlett42",
+    "doi": "10.1016/s0040-4039(01)00922-4",
+    "pdf": "doc/2001_maison_C-terminal-helix-capping-propensities-in-a-polyalanine-context-for-amino-acids-bearing-nonpolar-aliphatic-side-chains.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Maison",
+        "given": "Wolfgang"
+      },
+      {
+        "family": "Kennedy",
+        "given": "Robert J."
+      },
+      {
+        "family": "Miller",
+        "given": "Justin S."
+      },
+      {
+        "family": "Kemp",
+        "given": "Daniel S."
+      }
+    ],
+    "paper_title": "C-terminal helix capping propensities in a polyalanine context for amino acids bearing nonpolar aliphatic side chains",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "42",
+      "first_page_or_article": "4975"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 3,
+    "key": "1996_ragona_biopolymers39",
+    "doi": "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v",
+    "pdf": "doc/1998_ragona_CD-and-NMR-structural-characterization-of-ceratotoxins-natural-peptides-with-antimicrobial-activity.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Ragona",
+        "given": "Laura"
+      },
+      {
+        "family": "Molinari",
+        "given": "Henriette"
+      },
+      {
+        "family": "Zetta",
+        "given": "Lucia"
+      },
+      {
+        "family": "Longhi",
+        "given": "Renato"
+      },
+      {
+        "family": "Marchini",
+        "given": "Daniela"
+      },
+      {
+        "family": "Dallai",
+        "given": "Romano"
+      },
+      {
+        "family": "Bernini",
+        "given": "Luigi F."
+      },
+      {
+        "family": "Lozzi",
+        "given": "Luisa"
+      },
+      {
+        "family": "Scarselli",
+        "given": "Maria"
+      },
+      {
+        "family": "Niccolai",
+        "given": "Neri"
+      }
+    ],
+    "paper_title": "CD and NMR Structural Characterization of Ceratotoxins, Natural Peptides with Antimicrobial Activity",
+    "paper_fields": {
+      "year": "1996",
+      "volume": "39",
+      "first_page_or_article": "653"
+    },
+    "review_note": "Crossref contains only the 1998 online date. The paper explicitly prints Biopolymers 39:653–664 (1996), also encoded in the DOI. Use print year 1996; retain original 1998 filename in map."
+  },
+  {
+    "index": 4,
+    "key": "unscorable/1999_andersen_jacs121",
+    "doi": "10.1021/ja991829k",
+    "pdf": "doc/1999_andersen_Effect-of-Hexafluoroisopropanol-on-the-Thermodynamics-of-Peptide-Secondary-Structure-Formation.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Andersen",
+        "given": "Niels H."
+      },
+      {
+        "family": "Dyer",
+        "given": "R. Brian"
+      },
+      {
+        "family": "Fesinmeyer",
+        "given": "R. Matthew"
+      },
+      {
+        "family": "Gai",
+        "given": "Feng"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhihong"
+      },
+      {
+        "family": "Neidigh",
+        "given": "Jonathan W."
+      },
+      {
+        "family": "Tong",
+        "given": "Hui"
+      }
+    ],
+    "paper_title": "Effect of Hexafluoroisopropanol on the Thermodynamics of Peptide Secondary Structure Formation",
+    "paper_fields": {
+      "year": "1999",
+      "volume": "121",
+      "first_page_or_article": "9879"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 5,
+    "key": "unscorable/2001_subramanian_bbrc287",
+    "doi": "10.1006/bbrc.2001.5571",
+    "pdf": "doc/2001_subramanian_Helix-Stabilization-in-the-C-Terminal-Peptide-of-Chicken-Riboflavin-Carrier-Protein-Enhances-Immunogenicity-and-Prolongs-Contraceptive-Potential-as-an-Epitope-Based-Vaccine-in-Female-Rats.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Subramanian",
+        "given": "Sarada"
+      },
+      {
+        "family": "Karande",
+        "given": "Anjali A."
+      },
+      {
+        "family": "Adiga",
+        "given": "P. Radhakantha"
+      }
+    ],
+    "paper_title": "Helix Stabilization in the C-Terminal Peptide of Chicken Riboflavin Carrier Protein Enhances Immunogenicity and Prolongs Contraceptive Potential as an Epitope-Based Vaccine in Female Rats",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "287",
+      "first_page_or_article": "236"
+    },
+    "review_note": "Paper displays P. Radhakantha Adiga. Crossref segments family as Radhakantha Adiga and given as P.; preserve registry segmentation, whose full displayed name agrees. Original citation segments Adiga, P.R."
+  },
+  {
+    "index": 6,
+    "key": "1991_fairman_jmb221",
+    "doi": "10.1016/0022-2836(91)90940-8",
+    "pdf": "doc/1991_fairman_Position-effect-on-apparent-helical-propensities-in-the-C-peptide-helix.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Fairman",
+        "given": "Robert"
+      },
+      {
+        "family": "Armstrong",
+        "given": "Katherine M."
+      },
+      {
+        "family": "Shoemaker",
+        "given": "Kevin R."
+      },
+      {
+        "family": "York",
+        "given": "Eunice J."
+      },
+      {
+        "family": "Stewart",
+        "given": "John M."
+      },
+      {
+        "family": "Baldwin",
+        "given": "Robert L."
+      }
+    ],
+    "paper_title": "Position Effect on Apparent Helical Propensities in the C-peptide Helix",
+    "paper_fields": {
+      "year": "1991",
+      "volume": "221",
+      "first_page_or_article": "1395"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 7,
+    "key": "1968_klee_biochem7",
+    "doi": "10.1021/bi00848a006",
+    "pdf": "doc/1968_klee_Conformation-of-ribonuclease-S-peptide.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Klee",
+        "given": "Werner A."
+      }
+    ],
+    "paper_title": "Studies on the Conformation of Ribonuclease S-Peptide",
+    "paper_fields": {
+      "year": "1968",
+      "volume": "7",
+      "first_page_or_article": "2731"
+    },
+    "review_note": "Crossref and filename omit Studies on the from the printed title. Restore the full printed title."
+  },
+  {
+    "index": 8,
+    "key": "1969_brown_biochem8",
+    "doi": "10.1021/bi00835a027",
+    "pdf": "doc/1969_brown_Conformational-studies-of-a-series-of-overlapping-peptides-from-ribonuclease-and-their-relation-to-the-protein-structure.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Brown",
+        "given": "James E."
+      },
+      {
+        "family": "Klee",
+        "given": "Werner A."
+      }
+    ],
+    "paper_title": "Conformational Studies of a Series of Overlapping Peptides from Ribonuclease and Their Relationship to the Protein Structure",
+    "paper_fields": {
+      "year": "1969",
+      "volume": "8",
+      "first_page_or_article": "2876"
+    },
+    "review_note": "Paper title prints Relationship; Crossref, filename and original citation use relation. Restore printed wording. Crossref expands James E. Brown to James Edward Brown; initial matches. Volume/year additionally confirmed on page 2 running header."
+  },
+  {
+    "index": 9,
+    "key": "1993_doughty_biopolymers33",
+    "doi": "10.1002/bip.360330806",
+    "pdf": "doc/1993_doughty_The-contribution-of-helical-potential-to-the-in-vitro-receptor-binding-activity-of-a-neuropeptide-Y-N-terminal-deletion-fragment.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Doughty",
+        "given": "Michael B."
+      },
+      {
+        "family": "Hu",
+        "given": "Longqin"
+      }
+    ],
+    "paper_title": "The Contribution of Helical Potential to the In Vitro Receptor Binding Activity of a Neuropeptide Y N-terminal Deletion Fragment",
+    "paper_fields": {
+      "year": "1993",
+      "volume": "33",
+      "first_page_or_article": "1195"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 10,
+    "key": "1993_venkatachalapathi_proteins15",
+    "doi": "10.1002/prot.340150403",
+    "pdf": "doc/1993_venkatachalapathi_Effect-of-end-group-blockage-on-the-properties-of-a-class-A-amphipathic-helical-peptide.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Venkatachalapathi",
+        "given": "Y. V."
+      },
+      {
+        "family": "Phillips",
+        "given": "Michael C."
+      },
+      {
+        "family": "Epand",
+        "given": "Richard M."
+      },
+      {
+        "family": "Epand",
+        "given": "Raquel F."
+      },
+      {
+        "family": "Tytler",
+        "given": "Ewan M."
+      },
+      {
+        "family": "Segrest",
+        "given": "Jere P."
+      },
+      {
+        "family": "Anantharamaiah",
+        "given": "G. M."
+      }
+    ],
+    "paper_title": "Effect of End Group Blockage on the Properties of a Class A Amphipathic Helical Peptide",
+    "paper_fields": {
+      "year": "1993",
+      "volume": "15",
+      "first_page_or_article": "349"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 11,
+    "key": "2001_lewis_biochem40",
+    "doi": "10.1021/bi010555m",
+    "pdf": "doc/2001_lewis_A-Polyalanine-Based-Peptide-Cannot-Form-a-Stable-Transmembrane-alpha-Helix-in-Fully-Hydrated-Phospholipid-Bilayers.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Lewis",
+        "given": "Ruthven N. A. H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuan-Peng"
+      },
+      {
+        "family": "Hodges",
+        "given": "Robert S."
+      },
+      {
+        "family": "Subczynski",
+        "given": "Witold K."
+      },
+      {
+        "family": "Kusumi",
+        "given": "Akihiro"
+      },
+      {
+        "family": "Flach",
+        "given": "Carol R."
+      },
+      {
+        "family": "Mendelsohn",
+        "given": "Richard"
+      },
+      {
+        "family": "McElhaney",
+        "given": "Ronald N."
+      }
+    ],
+    "paper_title": "A Polyalanine-Based Peptide Cannot Form a Stable Transmembrane α-Helix in Fully Hydrated Phospholipid Bilayers",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "40",
+      "first_page_or_article": "12103"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 12,
+    "key": "2001_matsuno_biochem40",
+    "doi": "10.1021/bi001699o",
+    "pdf": "doc/2001_matsuno_Design-and-Characterization-of-Asparagine-and-Lysine-Containing-Alanine-Based-Helical-Peptides-That-Bind-Selectively-to-AT-Base-Pairs-of-Oligonucleotides-Immobilized-on-a-27-MHz-Quartz-Crystal-Microbalance.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Matsuno",
+        "given": "Hisao"
+      },
+      {
+        "family": "Niikura",
+        "given": "Kenichi"
+      },
+      {
+        "family": "Okahata",
+        "given": "Yoshio"
+      }
+    ],
+    "paper_title": "Design and Characterization of Asparagine- and Lysine-Containing Alanine-Based Helical Peptides That Bind Selectively to A·T Base Pairs of Oligonucleotides Immobilized on a 27 MHz Quartz Crystal Microbalance",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "40",
+      "first_page_or_article": "3615"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 13,
+    "key": "2001_miller_biochem40",
+    "doi": "10.1021/bi0019500",
+    "pdf": "doc/2000_miller_Short-Solubilized-Polyalanines-Are-Conformational-Chameleons-Exceptionally-Helical-If-N-and-C-Capped-with-Helix-Stabilizers-Weakly-to-Moderately-Helical-If-Capped-with-Rigid-Spacers.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Miller",
+        "given": "Justin S."
+      },
+      {
+        "family": "Kennedy",
+        "given": "Robert J."
+      },
+      {
+        "family": "Kemp",
+        "given": "D. S."
+      }
+    ],
+    "paper_title": "Short, Solubilized Polyalanines Are Conformational Chameleons: Exceptionally Helical If N- and C-Capped with Helix Stabilizers, Weakly to Moderately Helical If Capped with Rigid Spacers",
+    "paper_fields": {
+      "year": "2001",
+      "volume": "40",
+      "first_page_or_article": "305"
+    },
+    "review_note": "Filename uses 2000 online year; paper and bibliography use 2001 print year (volume 40). Remove literal escaped thin-space sequence in registry title. First page is unnumbered; first page 305 corroborated by the following page numbered 306."
+  },
+  {
+    "index": 14,
+    "key": "unscorable/1999_spek_jacs121",
+    "doi": "10.1021/ja990056x",
+    "pdf": "doc/1999_spek_Alanine-Is-an-Intrinsic-alpha-Helix-Stabilizing-Amino-Acid.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Spek",
+        "given": "Erik J."
+      },
+      {
+        "family": "Olson",
+        "given": "C. Anders"
+      },
+      {
+        "family": "Shi",
+        "given": "Zhengshuang"
+      },
+      {
+        "family": "Kallenbach",
+        "given": "Neville R."
+      }
+    ],
+    "paper_title": "Alanine Is an Intrinsic α-Helix Stabilizing Amino Acid",
+    "paper_fields": {
+      "year": "1999",
+      "volume": "121",
+      "first_page_or_article": "5571"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 15,
+    "key": "unscorable/1995_monera_jpeptsci1",
+    "doi": "10.1002/psc.310010507",
+    "pdf": "doc/1995_monera_Relationship-of-sidechain-hydrophobicity-and-alpha-helical-propensity-on-the-stability-of-the-single-stranded-amphipathic-alpha-helix.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Monera",
+        "given": "Oscar D."
+      },
+      {
+        "family": "Sereda",
+        "given": "Terrance J."
+      },
+      {
+        "family": "Zhou",
+        "given": "Nian E."
+      },
+      {
+        "family": "Kay",
+        "given": "Cyril M."
+      },
+      {
+        "family": "Hodges",
+        "given": "Robert S."
+      }
+    ],
+    "paper_title": "Relationship of Sidechain Hydrophobicity and α-Helical Propensity on the Stability of the Single-stranded Amphipathic α-Helix",
+    "paper_fields": {
+      "year": "1995",
+      "volume": "1",
+      "first_page_or_article": "319"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 16,
+    "key": "unscorable/1993_fiori_biochem32",
+    "doi": "10.1021/bi00096a003",
+    "pdf": "doc/1993_fiori_Increasing-sequence-length-favors-alpha-helix-over-310-helix-in-alanine-based-peptides-Evidence-for-a-length-dependent-structural-transition.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Fiori",
+        "given": "Wayne R."
+      },
+      {
+        "family": "Miick",
+        "given": "Siobhan M."
+      },
+      {
+        "family": "Millhauser",
+        "given": "Glenn L."
+      }
+    ],
+    "paper_title": "Increasing Sequence Length Favors α-Helix over 3₁₀-Helix in Alanine-Based Peptides: Evidence for a Length-Dependent Structural Transition",
+    "paper_fields": {
+      "year": "1993",
+      "volume": "32",
+      "first_page_or_article": "11957"
+    },
+    "review_note": "Restore printed subscript in 3₁₀-Helix; registry uses 310."
+  },
+  {
+    "index": 17,
+    "key": "2008_spink_nsmb15",
+    "doi": "10.1038/nsmb.1429",
+    "pdf": "doc/2008_spink_Long-single-alpha-helical-tail-domains-bridge-the-gap-between-structure-and-function-of-myosin-VI.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Spink",
+        "given": "Benjamin J."
+      },
+      {
+        "family": "Sivaramakrishnan",
+        "given": "Sivaraj"
+      },
+      {
+        "family": "Lipfert",
+        "given": "Jan"
+      },
+      {
+        "family": "Doniach",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Spudich",
+        "given": "James A."
+      }
+    ],
+    "paper_title": "Long single α-helical tail domains bridge the gap between structure and function of myosin VI",
+    "paper_fields": {
+      "year": "2008",
+      "volume": "15",
+      "first_page_or_article": "591"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 18,
+    "key": "unscorable/1994_ebneth_febslett337",
+    "doi": "10.1016/0014-5793(94)80205-x",
+    "pdf": "doc/1994_ebneth_Does-a-synthetic-peptide-containing-the-leucine-zipper-domain-of-c-myb-form-an-alpha-helical-structure-in-solution.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Ebneth",
+        "given": "Andreas"
+      },
+      {
+        "family": "Adermann",
+        "given": "Knut"
+      },
+      {
+        "family": "Wolfes",
+        "given": "Heiner"
+      }
+    ],
+    "paper_title": "Does a synthetic peptide containing the leucine-zipper domain of c-myb form an α-helical structure in solution?",
+    "paper_fields": {
+      "year": "1994",
+      "volume": "337",
+      "first_page_or_article": "265"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  },
+  {
+    "index": 19,
+    "key": "unscorable/1992_zhou_jacs114",
+    "doi": "10.1021/ja00037a042",
+    "pdf": "doc/1992_zhou_Relationship-between-amide-proton-chemical-shifts-and-hydrogen-bonding-in-amphipathic-alpha-helical-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Zhou",
+        "given": "Nian E."
+      },
+      {
+        "family": "Zhu",
+        "given": "Bing-Yan"
+      },
+      {
+        "family": "Sykes",
+        "given": "Brian D."
+      },
+      {
+        "family": "Hodges",
+        "given": "Robert S."
+      }
+    ],
+    "paper_title": "Relationship between Amide Proton Chemical Shifts and Hydrogen Bonding in Amphipathic α-Helical Peptides",
+    "paper_fields": {
+      "year": "1992",
+      "volume": "114",
+      "first_page_or_article": "4320"
+    },
+    "review_note": "Article begins below the end of the preceding article on the same first page. Paper prints Bing-Yan Zhu; Crossref uses Bing Yan. Preserve printed hyphen in bibliography."
+  },
+  {
+    "index": 20,
+    "key": "unscorable/1992_reily_jacs114_nmr",
+    "doi": "10.1021/ja00041a056",
+    "pdf": "doc/1992_reily_Structure-induced-carbon-13-chemical-shifts-a-sensitive-measure-of-transient-localized-secondary-structure-in-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Reily",
+        "given": "Michael D."
+      },
+      {
+        "family": "Thanabal",
+        "given": "Venkataraman"
+      },
+      {
+        "family": "Omecinsky",
+        "given": "Diana O."
+      }
+    ],
+    "paper_title": "Structure-Induced Carbon-13 Chemical Shifts: A Sensitive Measure of Transient Localized Secondary Structure in Peptides",
+    "paper_fields": {
+      "year": "1992",
+      "volume": "114",
+      "first_page_or_article": "6251"
+    },
+    "review_note": "Article begins below the end of the preceding article on the same first page; render confirms Diana O. Omecinsky (OCR zero)."
+  },
+  {
+    "index": 21,
+    "key": "unscorable/1996_renold_jacs118",
+    "doi": "10.1021/ja961646n",
+    "pdf": "doc/1996_renold_For-Short-Alanine-Lysine-Peptides-the-Helical-Propensities-of-Lysine-Residues-s-Values-Are-Strongly-Temperature-Dependent.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Renold",
+        "given": "Peter"
+      },
+      {
+        "family": "Tsang",
+        "given": "Kwok Yin"
+      },
+      {
+        "family": "Shimizu",
+        "given": "Linda S."
+      },
+      {
+        "family": "Kemp",
+        "given": "D. S."
+      }
+    ],
+    "paper_title": "For Short Alanine-Lysine Peptides the Helical Propensities of Lysine Residues (s Values) Are Strongly Temperature Dependent",
+    "paper_fields": {
+      "year": "1996",
+      "volume": "118",
+      "first_page_or_article": "12234"
+    },
+    "review_note": "Complete ordered byline, title and publication coordinates verified against article page; punctuation and typography normalized."
+  }
+]
