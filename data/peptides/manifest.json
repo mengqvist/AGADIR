@@ -8930,5 +8930,35 @@
     "reason_unscorable": "gamma-carboxyglutamate.",
     "key_values": "4 C: -28.7e3 (74 %), + 2 M NaCl -24.2e3 (62 %); midpoint ~33 C.",
     "n_data_rows": 96
+  },
+  "2004_demarest_protsci13": {
+    "citation": "Demarest, S.J., Deechongkit, S., Dyson, H.J., Evans, R.M. & Wright, P.E. (2004). Packing, specificity, and mutability at the binding interface between the p160 coactivator and CREB-binding protein. Protein Science 13, 203-210.",
+    "source_pdf": "doc/2004_demarest_Packing-specificity-and-mutability-at-the-binding-interface-between-the-p160-coactivator-and-CREB-binding-protein.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 3: '(A) CD spectra of 10 uM CBP:WT (circles) and 10 uM CBP:R2105L (triangles) at 5 C ... (D) Urea denaturation of 10 uM CBP:WT (circles) and CBP:R2105L (triangles) at 5 C.' Methods: 'All CD experiments were performed in 2 mM phosphate/citrate/borate and 10 mM NaCl buffer at pH 7.0' (the following '304 K' applies to the 31 C complex work). 'Sedimentation equilibrium experiments indicate that both the WT and R2105L NCBD domains of CBP are monomeric in solution.'",
+    "sequence_note": "'The CBP construct consists of residues 2059-2117 of CBP' (Methods); the sequence itself is not printed in the paper or anywhere in doc/. Taken from PDB 1KBH chain B ('CREB-BINDING PROTEIN', Mus musculus, UniProt P45481), the ACTR:NCBD structure of Demarest et al. 2002 Nature 415, 549-553 that this paper cites for its expression and purification protocols; the deposited chain is exactly 59 residues (= 2059-2117). Checked against every NCBD residue identity this paper prints: R2061, N2094, R2105 and Y2109 all match at offset 2059. Any residual expression-tag residues are not stated (the 2004 paper refers to the 2002 protocols).",
+    "conversion_quote": "[theta] x 10^-3 (deg cm2 dmol-1) as plotted; the paper gives no helix frame (its '25% increase in helicity' for the mutation is a derived statement).",
+    "ionic_strength_derivation": "2 mM each phosphate / citrate / borate at pH 7.0 (n360_digitise.buffer_I) + 0.010 M NaCl.",
+    "transcription_method": "n490_figs.demarest2004_fig3 (panel A at 222 nm; panel D sampled every 0.5 M urea; panel D's 0 M values reproduce panel A within 0.3 / 1.3e3).",
+    "duplicates": "Fig. 3D's 0 M points are the Fig. 3A samples: not stored twice.",
+    "source_table": "Fig. 3A (222 nm, 5 C).",
+    "key_values": "WT -23,900, R2105L -33,220 at 5 C (gap 9.3e3; the text says 'almost 10,000').",
+    "why_it_matters": "A natural 59-residue molten-globule domain (CBP NCBD) and a single surface Arg->Leu substitution that adds ~9e3 to [theta]222 - a non-cooperative, highly helical natural sequence (DSC, ANS, urea all in the paper).",
+    "n_data_rows": 2
+  },
+  "unscorable/2004_demarest_protsci13": {
+    "citation": "Demarest, S.J., Deechongkit, S., Dyson, H.J., Evans, R.M. & Wright, P.E. (2004). Packing, specificity, and mutability at the binding interface between the p160 coactivator and CREB-binding protein. Protein Science 13, 203-210.",
+    "source_pdf": "doc/2004_demarest_Packing-specificity-and-mutability-at-the-binding-interface-between-the-p160-coactivator-and-CREB-binding-protein.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 3: '(A) CD spectra of 10 uM CBP:WT (circles) and 10 uM CBP:R2105L (triangles) at 5 C ... (D) Urea denaturation of 10 uM CBP:WT (circles) and CBP:R2105L (triangles) at 5 C.' Methods: 'All CD experiments were performed in 2 mM phosphate/citrate/borate and 10 mM NaCl buffer at pH 7.0' (the following '304 K' applies to the 31 C complex work). 'Sedimentation equilibrium experiments indicate that both the WT and R2105L NCBD domains of CBP are monomeric in solution.'",
+    "sequence_note": "'The CBP construct consists of residues 2059-2117 of CBP' (Methods); the sequence itself is not printed in the paper or anywhere in doc/. Taken from PDB 1KBH chain B ('CREB-BINDING PROTEIN', Mus musculus, UniProt P45481), the ACTR:NCBD structure of Demarest et al. 2002 Nature 415, 549-553 that this paper cites for its expression and purification protocols; the deposited chain is exactly 59 residues (= 2059-2117). Checked against every NCBD residue identity this paper prints: R2061, N2094, R2105 and Y2109 all match at offset 2059. Any residual expression-tag residues are not stated (the 2004 paper refers to the 2002 protocols).",
+    "conversion_quote": "[theta] x 10^-3 (deg cm2 dmol-1) as plotted; the paper gives no helix frame (its '25% increase in helicity' for the mutation is a derived statement).",
+    "ionic_strength_derivation": "2 mM each phosphate / citrate / borate at pH 7.0 (n360_digitise.buffer_I) + 0.010 M NaCl.",
+    "transcription_method": "n490_figs.demarest2004_fig3 (panel A at 222 nm; panel D sampled every 0.5 M urea; panel D's 0 M values reproduce panel A within 0.3 / 1.3e3).",
+    "duplicates": "Fig. 3D's 0 M points are the Fig. 3A samples: not stored twice.",
+    "source_table": "Fig. 3D (0.5-10 M urea, 5 C).",
+    "reason_unscorable": "urea denaturation series.",
+    "key_values": "WT -20,940 at 0.5 M falling to -1,820 at 10 M; R2105L -30,940 at 0.5 M, the two traces merging above ~3 M.",
+    "n_data_rows": 38
   }
 }
