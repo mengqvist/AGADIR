@@ -1,0 +1,70 @@
+DOI and bibliography verification — 2026-12-07
+
+Completed 21 new manifest entries covering 15 papers. Every DOI was found in
+reports/missing_helicity_papers.tsv. Retrieved 15 fresh DOI-specific Crossref
+records, preserving unmodified responses, request URLs, timestamps and SHA-256 hashes.
+
+Checked year, first author, full title, volume and first page/article number
+against original citations and the PDFs. Checked filename year, first author and
+title independently; filenames do not encode volume/page. Read all 15 rendered
+first article pages (after publisher covers where applicable), independently
+transcribed all 86 authors, and verified membership in both directions and order,
+including full given names, accents and documented name-segmentation corrections.
+
+Added 15 Crossref-derived records to reports/references.bib (now 527 records).
+Replaced source_pdf with doi in all 21 new entries and rebuilt all 21 citations
+from the bibliography; 19 citation strings changed and two were already identical.
+key_to_pdf.tsv preserves manifest key, DOI, bibliography key and original PDF path.
+The cumulative key-to-PDF map remains reasoning/evidence/n350_doi_check.tsv.
+
+Corrections and limitations:
+- Gooding: preserved compound surname Pozo Ramajo (Crossref assigns Pozo to the
+  given name). Restored the printed range 5985–5987; Crossref supplies only 5985.
+  Chemical Communications has no volume here; original citation's volume 2005
+  was its publication year. Bibliography omits that spurious volume.
+- Roman: preserved compound surnames González Lebrero and González Flecha;
+  Crossref had assigned González to both given-name fields. Complete printed
+  names are unchanged, including F. Luis González Flecha.
+- Demarest: corrected H. Jane Dyson's segmentation from Crossref's family
+  Jane Dyson / given H. to family Dyson / given H. Jane.
+- Guiffo-Soh: rendered byline confirms Yves-Marie Coïc; PDF text reads Coı1c.
+  Job: rendered byline confirms Björn where PDF text contains a control character.
+- Jesus, Nishigami and Fuchs are accepted manuscripts. Their title, complete
+  article byline, year and DOI agree; final volume/page details are supplied by
+  fresh Crossref and cannot be checked against these pre-pagination PDFs:
+    Jesus 2018:       122, 3790–3800
+    Nishigami 2019:    21, 9683–9693
+    Fuchs 2013:       135, 4364–4371
+  Identity audit marks those PDF coordinate checks unavailable, not matched.
+  Nishigami's generic cover illustration shows a different paper's 2016 issue;
+  it is not publication evidence for this 2019 article.
+- For accepted papers, used the full byline on the first article page, not the
+  sometimes shortened author metadata on the download cover.
+
+Validation: all 595 manifest DOI entries pass; all 370 bibliography records used
+by manifest and validation data pass the existing checks. A citation rebuild
+proposes zero changes. All 15 new papers have complete first-page review; six
+historical records lack first-page text in the existing global checker, unchanged
+by this task. Three earlier citations (Zhou 1994 and both Tamburro 2006 entries) received only
+quotation-formatting fixes when repairing a shared BibTeX decoder bug. All other
+previous manifest content, existing bibliography text, measurement metadata,
+measurements and validation files are unchanged. DOI/bibliography keys
+are unique, source PDF hashes match, and both batch and cumulative PDF maps pass.
+
+Audit files:
+  key_to_pdf.tsv                  New-entry key/DOI/bibliography-key/PDF map
+  doi_list_lookup.tsv             Original list lookup for all 21 entries
+  crossref_records/               Fresh unmodified registry responses
+  crossref_fetches.json           Request URLs, timestamps and hashes
+  first_page_review.json          Independent bylines and printed fields
+  authors_individual_check.tsv    All 86 authors with raw field differences
+  authors_bidirectional_check.tsv Membership and order checks for all 15 papers
+  identity_check.tsv              All 21 identity checks and explicit limitations
+  final_validation.json          Integrity and idempotence results
+  reviewed.json                  Added bibliography record checks
+  references.before.bib           Pre-update bibliography
+  quotation_fixes.json           Exact before/after quotation-formatting fixes
+  script_changes.patch           Narrow corrections to the citation checker
+
+Working evidence, snapshots, rendered first pages, scripts and final check tables:
+reasoning/evidence/doi_step_2026-12-07/

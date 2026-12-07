@@ -1,0 +1,38 @@
+[
+  {
+    "key": "1994_zhou_proteins18_table1",
+    "doi": "10.1002/prot.340180103",
+    "old_citation": "Zhou, H.X., Lyu, P., Wemmer, D.E. & Kallenbach, N.R. (1994). Alpha helix capping in synthetic model peptides by reciprocal side chain–main chain interactions: Evidence for an N terminal `‘capping box’'. Proteins: Structure, Function, and Genetics 18, 1-7.",
+    "new_citation": "Zhou, H.X., Lyu, P., Wemmer, D.E. & Kallenbach, N.R. (1994). Alpha helix capping in synthetic model peptides by reciprocal side chain–main chain interactions: Evidence for an N terminal “capping box”. Proteins: Structure, Function, and Genetics 18, 1-7."
+  },
+  {
+    "key": "2006_tamburro_biochem45",
+    "doi": "10.1021/bi060289i",
+    "old_citation": "Tamburro, A.M., Pepe, A. & Bochicchio, B. (2006). Localizing α-Helices in Human Tropoelastin: Assembly of the Elastin `‘Puzzle’'. Biochemistry 45, 9518-9530.",
+    "new_citation": "Tamburro, A.M., Pepe, A. & Bochicchio, B. (2006). Localizing α-Helices in Human Tropoelastin: Assembly of the Elastin “Puzzle”. Biochemistry 45, 9518-9530."
+  },
+  {
+    "key": "2019_nishigami_pccp",
+    "doi": "10.1039/c9cp00103d",
+    "old_citation": "Nishigami, H., Kang, J., Terada, R.-i., Kino, H., Yamasaki, K. & Tateno, M. (2019). Is it possible for short peptide composed of positively- and negatively-charged `‘hydrophilic’' amino acid residue-clusters to form metastable `‘hydrophobic’' packing? Physical Chemistry Chemical Physics 21, 9683-9693.",
+    "new_citation": "Nishigami, H., Kang, J., Terada, R.-i., Kino, H., Yamasaki, K. & Tateno, M. (2019). Is it possible for short peptide composed of positively- and negatively-charged “hydrophilic” amino acid residue-clusters to form metastable “hydrophobic” packing? Physical Chemistry Chemical Physics 21, 9683-9693."
+  },
+  {
+    "key": "unscorable/2006_tamburro_biochem45",
+    "doi": "10.1021/bi060289i",
+    "old_citation": "Tamburro, A.M., Pepe, A. & Bochicchio, B. (2006). Localizing α-Helices in Human Tropoelastin: Assembly of the Elastin `‘Puzzle’'. Biochemistry 45, 9518-9530.",
+    "new_citation": "Tamburro, A.M., Pepe, A. & Bochicchio, B. (2006). Localizing α-Helices in Human Tropoelastin: Assembly of the Elastin “Puzzle”. Biochemistry 45, 9518-9530."
+  },
+  {
+    "key": "unscorable/2011_domenech_biomacromol12",
+    "doi": "10.1021/bm2007168",
+    "old_citation": "Doménech, R., Bocanegra, R., González-Muñiz, R., Gómez, J., Mateu, M.G. & Neira, J.L. (2011). Larger Helical Populations in Peptides Derived from the Dimerization Helix of the Capsid Protein of HIV-1 Results in Peptide Binding toward Regions Other than the `‘Hotspot’' Interface. Biomacromolecules 12, 3252-3264.",
+    "new_citation": "Doménech, R., Bocanegra, R., González-Muñiz, R., Gómez, J., Mateu, M.G. & Neira, J.L. (2011). Larger Helical Populations in Peptides Derived from the Dimerization Helix of the Capsid Protein of HIV-1 Results in Peptide Binding toward Regions Other than the “Hotspot” Interface. Biomacromolecules 12, 3252-3264."
+  },
+  {
+    "key": "unscorable/2019_nishigami_pccp",
+    "doi": "10.1039/c9cp00103d",
+    "old_citation": "Nishigami, H., Kang, J., Terada, R.-i., Kino, H., Yamasaki, K. & Tateno, M. (2019). Is it possible for short peptide composed of positively- and negatively-charged `‘hydrophilic’' amino acid residue-clusters to form metastable `‘hydrophobic’' packing? Physical Chemistry Chemical Physics 21, 9683-9693.",
+    "new_citation": "Nishigami, H., Kang, J., Terada, R.-i., Kino, H., Yamasaki, K. & Tateno, M. (2019). Is it possible for short peptide composed of positively- and negatively-charged “hydrophilic” amino acid residue-clusters to form metastable “hydrophobic” packing? Physical Chemistry Chemical Physics 21, 9683-9693."
+  }
+]

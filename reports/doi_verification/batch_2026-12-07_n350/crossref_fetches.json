@@ -1,0 +1,107 @@
+[
+  {
+    "doi": "10.1002/anie.200460536",
+    "url": "https://api.crossref.org/works/10.1002/anie.200460536",
+    "fetched_at": "2026-12-07T08:18:00.532500+00:00",
+    "bytes": 6378,
+    "sha256": "6c76074c0769c3bdcedf2e638d7f72cbf85214e590db9d3812bf7b176fb53972"
+  },
+  {
+    "doi": "10.1002/prot.22789",
+    "url": "https://api.crossref.org/works/10.1002/prot.22789",
+    "fetched_at": "2026-12-07T08:18:01.880157+00:00",
+    "bytes": 9143,
+    "sha256": "0a1f2254bf6428a884db067dc84c48fdf17eb7b878ec4488a5fb75cfd49bfdb5"
+  },
+  {
+    "doi": "10.1016/j.bbapap.2007.04.019",
+    "url": "https://api.crossref.org/works/10.1016/j.bbapap.2007.04.019",
+    "fetched_at": "2026-12-07T08:18:03.223198+00:00",
+    "bytes": 9956,
+    "sha256": "4215512aaefe58118f253ba17d4862ac63483d5625310e1886473875ddbfc578"
+  },
+  {
+    "doi": "10.1021/acs.jpcb.8b00229",
+    "url": "https://api.crossref.org/works/10.1021/acs.jpcb.8b00229",
+    "fetched_at": "2026-12-07T08:18:04.554918+00:00",
+    "bytes": 10121,
+    "sha256": "29e77fde7fc2f95f7da3c20901ce91906153ba1e7490c9785ee900c881ecfb72"
+  },
+  {
+    "doi": "10.1021/bm2007168",
+    "url": "https://api.crossref.org/works/10.1021/bm2007168",
+    "fetched_at": "2026-12-07T08:18:05.896953+00:00",
+    "bytes": 13394,
+    "sha256": "6ba8ab2cef19109d9cf4a04e658bb2ebff1c85b53d7458ea42037db5aa443bc8"
+  },
+  {
+    "doi": "10.1021/ja026721a",
+    "url": "https://api.crossref.org/works/10.1021/ja026721a",
+    "fetched_at": "2026-12-07T08:18:07.236737+00:00",
+    "bytes": 12702,
+    "sha256": "67d6f581f84698fb88c176ee4f0f50ff11762cbf6afc05c01a981740a8018773"
+  },
+  {
+    "doi": "10.1021/ja311748r",
+    "url": "https://api.crossref.org/works/10.1021/ja311748r",
+    "fetched_at": "2026-12-07T08:18:08.665074+00:00",
+    "bytes": 16541,
+    "sha256": "c89607cf5cb44256344eb6f2bc4f4cc2d20306db87fe270bebd8537baada1436"
+  },
+  {
+    "doi": "10.1021/jp037272j",
+    "url": "https://api.crossref.org/works/10.1021/jp037272j",
+    "fetched_at": "2026-12-07T08:18:10.104145+00:00",
+    "bytes": 16974,
+    "sha256": "c83d3c6e47618effdb3dc8e5970084f50ba9aefd85088eea0d7edd7337dc4d26"
+  },
+  {
+    "doi": "10.1021/jp074264k",
+    "url": "https://api.crossref.org/works/10.1021/jp074264k",
+    "fetched_at": "2026-12-07T08:18:11.455384+00:00",
+    "bytes": 10648,
+    "sha256": "ccb13938e40b98ffa52bd50f8032b0d527724ce9564a39f9e7837eb950bf670d"
+  },
+  {
+    "doi": "10.1038/s41598-021-04497-w",
+    "url": "https://api.crossref.org/works/10.1038/s41598-021-04497-w",
+    "fetched_at": "2026-12-07T08:18:12.882096+00:00",
+    "bytes": 30423,
+    "sha256": "bdf6365b092dd7b401e200027d15d7eeebef6de934389d77bf9e8e834e152920"
+  },
+  {
+    "doi": "10.1039/b511072f",
+    "url": "https://api.crossref.org/works/10.1039/b511072f",
+    "fetched_at": "2026-12-07T08:18:14.210637+00:00",
+    "bytes": 7060,
+    "sha256": "761b29e47127a005b52e4d4ac56ab6df4d9b755942da1fe0fc106c9965567353"
+  },
+  {
+    "doi": "10.1039/c9cp00103d",
+    "url": "https://api.crossref.org/works/10.1039/c9cp00103d",
+    "fetched_at": "2026-12-07T08:18:15.661378+00:00",
+    "bytes": 14979,
+    "sha256": "eb4955e89c47a66fd485d73c0cb70b39dc5480d4c81576fdc9fb8766fe02dd16"
+  },
+  {
+    "doi": "10.1110/ps.03366504",
+    "url": "https://api.crossref.org/works/10.1110/ps.03366504",
+    "fetched_at": "2026-12-07T08:18:16.996091+00:00",
+    "bytes": 7758,
+    "sha256": "ae313f0a9b483da58f71b82c3fec2e1251ef9605fff8b82495c01a30189164b8"
+  },
+  {
+    "doi": "10.1128/aac.00925-06",
+    "url": "https://api.crossref.org/works/10.1128/aac.00925-06",
+    "fetched_at": "2026-12-07T08:18:18.350919+00:00",
+    "bytes": 9479,
+    "sha256": "d9d3a8e35f5e2e97bfd2b38f658728fa8a05c77ad9800fb29f9414ec3485a588"
+  },
+  {
+    "doi": "10.1529/biophysj.107.108548",
+    "url": "https://api.crossref.org/works/10.1529/biophysj.107.108548",
+    "fetched_at": "2026-12-07T08:18:19.787369+00:00",
+    "bytes": 24582,
+    "sha256": "926c4e16f1b70151af643fe9af94e66c52fa3470dcd6ee06a8fa3b2e90bfd614"
+  }
+]

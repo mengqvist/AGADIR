@@ -1,0 +1,49 @@
+--- before/n350_citations.py
++++ after/n350_citations.py
+@@ -56,6 +56,9 @@
+     s = re.sub(r"\\ensuremath\{((?:[^{}]|\{[^{}]*\})*)\}", r"\1", s)
+     s = re.sub(r"\^\{?\+\}?", "⁺", s)
+     s = re.sub(r"\^\{?-\}?", "⁻", s)
++    # Decode paired double quotes before single quotes, so ``word'' does not
++    # turn into the malformed `‘word’' (found during the 2026-12-07 DOI audit).
++    s = s.replace("``", "“").replace("''", "”")
+     s = re.sub(r"`([^`']*)'", "‘\\1’", s)
+     s = re.sub(r"\$([^$]*)\$", r"\1", s)
+     for _ in range(3):
+@@ -313,6 +316,8 @@
+         "Crossref inserts a space in Pa -MAP2; accepted and published first-page titles print Pa-MAP2"),
+ })
+ PAGES_OVERRIDE = {"10.3389/fmicb.2011.00128": "128"}
++# First-page footer, DOI review 2026-12-07: registry deposits only page 5985.
++PAGES_OVERRIDE["10.1039/b511072f"] = "5985-5987"
+ # N480 first-page review; raw Crossref responses remain unchanged in the audit.
+ YEAR_OVERRIDE = {
+     "10.1002/(sici)1097-0282(199611)39:5<653::aid-bip4>3.0.co;2-v": "1996",
+@@ -371,6 +376,19 @@
+     "10.1021/bi00211a019": {"Bruschweiler": "Brüschweiler"},              # printed 'Brüschweiler'
+ }
+ 
++# Complete rendered bylines checked in doi_step_2026-12-07/first_page_review.json.
++# Preserve compound surnames and move Jane back to Dyson's given-name field.
++AUTHOR_OVERRIDE.update({
++    "10.1039/b511072f": {"Ramajo": "Pozo Ramajo"},
++    "10.1002/prot.22789": {"Lebrero": "González Lebrero", "Flecha": "González Flecha"},
++    "10.1110/ps.03366504": {"Jane Dyson": "Dyson"},
++})
++GIVEN_OVERRIDE.update({
++    "10.1039/b511072f": {"Ramajo": "Angela"},
++    "10.1002/prot.22789": {"Lebrero": "Mariano C.", "Flecha": "F. Luis"},
++    "10.1110/ps.03366504": {"Jane Dyson": "H. Jane"},
++})
++
+ 
+ def cap_family(f):
+     """'DE FILIPPIS' -> 'De Filippis', 'GRAS-MASSE' -> 'Gras-Masse', 'PRÊCHEUR' -> 'Prêcheur'; mixed case untouched."""
+@@ -381,6 +399,7 @@
+ 
+ # Records whose first-page text cannot be matched although Crossref confirms title and authors exactly.
+ ACCEPT = {
++    "10.1021/jp074264k": "First-page text reads Coı1c; rendered byline confirms Yves-Marie Coïc and all five authors (2026-12-07)",
+     "10.1021/ja00094a058": "OCR reads Forood as Ford; rendered first-page byline confirms Behrouz Forood, Hemender K. Reddy and Krishnan P. Nambiar (N480)",
+     "10.1177/039463200501800111": "first-page OCR reads CHIOVITT1; rendered byline confirms K. CHIOVITTI and all 14 authors (2026-12-05)",
+     "10.1111/j.1399-3011.1998.tb00421.x": "first-page OCR reads LA20; rendered byline confirms N. D. LAZO and DONALD T. DOWNING (2026-12-03)",

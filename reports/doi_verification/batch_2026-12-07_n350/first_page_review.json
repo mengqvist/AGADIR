@@ -1,0 +1,631 @@
+[
+  {
+    "index": 0,
+    "key": "2002_tsou_jacs124",
+    "doi": "10.1021/ja026721a",
+    "pdf": "doc/2002_tsou_Simple-Cation-pi-Interaction-between-a-Phenyl-Ring-and-a-Protonated-Amine-Stabilizes-an-alpha-Helix-in-Water.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Tsou",
+        "given": "Lun K."
+      },
+      {
+        "family": "Tatko",
+        "given": "Chad D."
+      },
+      {
+        "family": "Waters",
+        "given": "Marcey L."
+      }
+    ],
+    "paper_title": "Simple Cation–π Interaction between a Phenyl Ring and a Protonated Amine Stabilizes an α-Helix in Water",
+    "paper_fields": {
+      "year": "2002",
+      "volume": "124",
+      "first_page_or_article": "14917",
+      "pages": "14917-14921"
+    },
+    "render": "renders/00_page_1.png",
+    "review_note": "Complete rendered first-page byline, title and publication coordinates agree with Crossref after typography normalization.",
+    "reviewed": true
+  },
+  {
+    "index": 1,
+    "key": "2005_gooding_chemcommun",
+    "doi": "10.1039/b511072f",
+    "pdf": "doc/2005_gooding_The-effects-of-individual-amino-acids-on-the-fast-folding-dynamics-of-alpha-helical-peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Gooding",
+        "given": "Edward A."
+      },
+      {
+        "family": "Pozo Ramajo",
+        "given": "Angela"
+      },
+      {
+        "family": "Wang",
+        "given": "JunWei"
+      },
+      {
+        "family": "Palmer",
+        "given": "Colin"
+      },
+      {
+        "family": "Fouts",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Volk",
+        "given": "Martin"
+      }
+    ],
+    "paper_title": "The effects of individual amino acids on the fast folding dynamics of α-helical peptides",
+    "paper_fields": {
+      "year": "2005",
+      "volume": "",
+      "first_page_or_article": "5985",
+      "pages": "5985-5987"
+    },
+    "render": "renders/01_page_1.png",
+    "review_note": "Crossref splits Angela Pozo Ramajo as given Angela Pozo / family Ramajo. Preserve original citation compound surname Pozo Ramajo; complete printed name agrees. JunWei is one printed given-name token. Registry has no volume and only first page 5985; paper prints Chem. Commun., 2005, 5985–5987. Original citation treated year 2005 as volume; omit volume and restore printed full page range.",
+    "reviewed": true
+  },
+  {
+    "index": 2,
+    "key": "2007_chen_aac51",
+    "doi": "10.1128/aac.00925-06",
+    "pdf": "doc/2007_chen_Role-of-Peptide-Hydrophobicity-in-the-Mechanism-of-Action-of-alpha-Helical-Antimicrobial-Peptides.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Chen",
+        "given": "Yuxin"
+      },
+      {
+        "family": "Guarnieri",
+        "given": "Michael T."
+      },
+      {
+        "family": "Vasil",
+        "given": "Adriana I."
+      },
+      {
+        "family": "Vasil",
+        "given": "Michael L."
+      },
+      {
+        "family": "Mant",
+        "given": "Colin T."
+      },
+      {
+        "family": "Hodges",
+        "given": "Robert S."
+      }
+    ],
+    "paper_title": "Role of Peptide Hydrophobicity in the Mechanism of Action of α-Helical Antimicrobial Peptides",
+    "paper_fields": {
+      "year": "2007",
+      "volume": "51",
+      "first_page_or_article": "1398",
+      "pages": "1398-1406"
+    },
+    "render": "renders/02_page_2.png",
+    "review_note": "First article page is PDF page 2, after the publisher cover. Use 2007 print issue; cover mentions 2006 publication ahead of print.",
+    "reviewed": true
+  },
+  {
+    "index": 3,
+    "key": "2018_jesus_jpcb",
+    "doi": "10.1021/acs.jpcb.8b00229",
+    "pdf": "doc/2018_jesus_One-Peptide-Reveals-the-Two-Faces-of-alpha-Helix-Unfolding-Folding-Dynamics.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Jesus",
+        "given": "Catarina S. H."
+      },
+      {
+        "family": "Cruz",
+        "given": "Pedro F."
+      },
+      {
+        "family": "Arnaut",
+        "given": "Luis G."
+      },
+      {
+        "family": "Brito",
+        "given": "Rui M. M."
+      },
+      {
+        "family": "Serpa",
+        "given": "Carlos"
+      }
+    ],
+    "paper_title": "One Peptide Reveals the Two Faces of α-Helix Unfolding-Folding Dynamics",
+    "paper_fields": {
+      "year": "2018",
+      "volume": null,
+      "first_page_or_article": null,
+      "pages": null
+    },
+    "render": "renders/03_page_2.png",
+    "review_note": "Accepted manuscript: article begins on PDF page 2. Cover establishes 2018 and DOI. Article byline Pedro F. Cruz agrees with registry (cover expands to Pedro Fernandes Cruz). Final volume 122 and pages 3790–3800 come from fresh Crossref and cannot be checked against this pre-pagination PDF.",
+    "reviewed": true
+  },
+  {
+    "index": 4,
+    "key": "2019_nishigami_pccp",
+    "doi": "10.1039/c9cp00103d",
+    "pdf": "doc/2019_nishigami_Is-it-possible-for-short-peptide-composed-of-positively-and-negatively-charged-hydrophilic-amino-acid-residue-clusters-to-form-metastable-hydrophobic-packing.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Nishigami",
+        "given": "Hiroshi"
+      },
+      {
+        "family": "Kang",
+        "given": "Jiyoung"
+      },
+      {
+        "family": "Terada",
+        "given": "Ryu-ichiro"
+      },
+      {
+        "family": "Kino",
+        "given": "Hiori"
+      },
+      {
+        "family": "Yamasaki",
+        "given": "Kazuhiko"
+      },
+      {
+        "family": "Tateno",
+        "given": "Masaru"
+      }
+    ],
+    "paper_title": "Is it possible for short peptide composed of positively- and negatively-charged “hydrophilic” amino acid residue-clusters to form metastable “hydrophobic” packing?",
+    "paper_fields": {
+      "year": "2019",
+      "volume": null,
+      "first_page_or_article": null,
+      "pages": null
+    },
+    "render": "renders/04_page_2.png",
+    "review_note": "Accepted manuscript: article begins on PDF page 2. Year 2019 and DOI on cover/footer. Final volume 21 and pages 9683–9693 come from Crossref; dummy journal-cover 2016/18/1–636 describes a different featured paper and is not this article.",
+    "reviewed": true
+  },
+  {
+    "index": 5,
+    "key": "2022_suetaka_scirep12",
+    "doi": "10.1038/s41598-021-04497-w",
+    "pdf": "doc/2022_suetaka_Rational-design-of-a-helical-peptide-inhibitor-targeting-c-Myb-KIX-interaction.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Suetaka",
+        "given": "Shunji"
+      },
+      {
+        "family": "Oka",
+        "given": "Yoshiki"
+      },
+      {
+        "family": "Kunihara",
+        "given": "Tomoko"
+      },
+      {
+        "family": "Hayashi",
+        "given": "Yuuki"
+      },
+      {
+        "family": "Arai",
+        "given": "Munehito"
+      }
+    ],
+    "paper_title": "Rational design of a helical peptide inhibitor targeting c-Myb–KIX interaction",
+    "paper_fields": {
+      "year": "2022",
+      "volume": "12",
+      "first_page_or_article": "816",
+      "pages": "816"
+    },
+    "render": "renders/05_page_1.png",
+    "review_note": "Complete rendered first-page byline, title and publication coordinates agree with Crossref after typography normalization.",
+    "reviewed": true
+  },
+  {
+    "index": 6,
+    "key": "2010_roman_proteins78",
+    "doi": "10.1002/prot.22789",
+    "pdf": "doc/2010_roman_Gain-of-local-structure-in-an-amphipathic-peptide-does-not-require-a-specific-tertiary-framework.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Roman",
+        "given": "Ernesto A."
+      },
+      {
+        "family": "Rosi",
+        "given": "Pablo"
+      },
+      {
+        "family": "González Lebrero",
+        "given": "Mariano C."
+      },
+      {
+        "family": "Wuilloud",
+        "given": "Rodolfo"
+      },
+      {
+        "family": "González Flecha",
+        "given": "F. Luis"
+      },
+      {
+        "family": "Delfino",
+        "given": "José M."
+      },
+      {
+        "family": "Santos",
+        "given": "Javier"
+      }
+    ],
+    "paper_title": "Gain of local structure in an amphipathic peptide does not require a specific tertiary framework",
+    "paper_fields": {
+      "year": "2010",
+      "volume": "78",
+      "first_page_or_article": "2757",
+      "pages": "2757-2768"
+    },
+    "render": "renders/06_page_1.png",
+    "review_note": "Crossref assigns González to given names for Mariano C. González Lebrero and F. Luis González Flecha. Preserve original citation compound surnames; rendered complete names agree. F. Luis yields F.L. initials, rather than L.F. or F.L.G.",
+    "reviewed": true
+  },
+  {
+    "index": 7,
+    "key": "2007_sanavio_bba1774",
+    "doi": "10.1016/j.bbapap.2007.04.019",
+    "pdf": "doc/2007_sanavio_Helicity-propensity-and-interaction-of-synthetic-peptides-from-heptad-repeat-domains-of-herpes-simplex-virus-1-glycoprotein-H-A-circular-dichroism-study.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Sanavio",
+        "given": "Barbara"
+      },
+      {
+        "family": "Piccoli",
+        "given": "Angela"
+      },
+      {
+        "family": "Gianni",
+        "given": "Tatiana"
+      },
+      {
+        "family": "Bertucci",
+        "given": "Carlo"
+      }
+    ],
+    "paper_title": "Helicity propensity and interaction of synthetic peptides from heptad-repeat domains of herpes simplex virus 1 glycoprotein H: A circular dichroism study",
+    "paper_fields": {
+      "year": "2007",
+      "volume": "1774",
+      "first_page_or_article": "781",
+      "pages": "781-791"
+    },
+    "render": "renders/07_page_1.png",
+    "review_note": "Complete rendered first-page byline, title and publication coordinates agree with Crossref after typography normalization.",
+    "reviewed": true
+  },
+  {
+    "index": 8,
+    "key": "unscorable/2011_domenech_biomacromol12",
+    "doi": "10.1021/bm2007168",
+    "pdf": "doc/2011_domenech_Larger-Helical-Populations-in-Peptides-Derived-from-the-Dimerization-Helix-of-the-Capsid-Protein-of-HIV-1-Results-in-Peptide-Binding-toward-Regions-Other-than-the-Hotspot-Interface.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Doménech",
+        "given": "Rosa"
+      },
+      {
+        "family": "Bocanegra",
+        "given": "Rebeca"
+      },
+      {
+        "family": "González-Muñiz",
+        "given": "Rosario"
+      },
+      {
+        "family": "Gómez",
+        "given": "Javier"
+      },
+      {
+        "family": "Mateu",
+        "given": "Mauricio G."
+      },
+      {
+        "family": "Neira",
+        "given": "José L."
+      }
+    ],
+    "paper_title": "Larger Helical Populations in Peptides Derived from the Dimerization Helix of the Capsid Protein of HIV-1 Results in Peptide Binding toward Regions Other than the “Hotspot” Interface",
+    "paper_fields": {
+      "year": "2011",
+      "volume": "12",
+      "first_page_or_article": "3252",
+      "pages": "3252-3264"
+    },
+    "render": "renders/08_page_1.png",
+    "review_note": "Rendered byline confirms accents in Doménech, González-Muñiz, Gómez and José L. Neira despite broken PDF text accents.",
+    "reviewed": true
+  },
+  {
+    "index": 9,
+    "key": "unscorable/2007_guiffosoh_jpcb111",
+    "doi": "10.1021/jp074264k",
+    "pdf": "doc/2007_guiffo-soh_Vibrational-Analysis-of-Amino-Acids-and-Short-Peptides-in-Hydrated-Media-II-Role-of-KLLL-Repeats-To-Induce-Helical-Conformations-in-Minimalist-LK-Peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Guiffo-Soh",
+        "given": "Guy"
+      },
+      {
+        "family": "Hernández",
+        "given": "Belén"
+      },
+      {
+        "family": "Coïc",
+        "given": "Yves-Marie"
+      },
+      {
+        "family": "Boukhalfa-Heniche",
+        "given": "Fatima-Zohra"
+      },
+      {
+        "family": "Ghomi",
+        "given": "Mahmoud"
+      }
+    ],
+    "paper_title": "Vibrational Analysis of Amino Acids and Short Peptides in Hydrated Media. II. Role of KLLL Repeats To Induce Helical Conformations in Minimalist LK-Peptides",
+    "paper_fields": {
+      "year": "2007",
+      "volume": "111",
+      "first_page_or_article": "12563",
+      "pages": "12563-12572"
+    },
+    "render": "renders/09_page_1.png",
+    "review_note": "Rendered byline confirms Yves-Marie Coïc; PDF text misencodes surname as Coı1c. All five printed names match registry.",
+    "reviewed": true
+  },
+  {
+    "index": 10,
+    "key": "unscorable/2013_fuchs_jacs",
+    "doi": "10.1021/ja311748r",
+    "pdf": "doc/2013_fuchs_Proline-Primed-Helix-Length-as-a-Modulator-of-the-Nuclear-Receptor-Coactivator-Interaction.pdf",
+    "article_pdf_page": 2,
+    "paper_byline": [
+      {
+        "family": "Fuchs",
+        "given": "Sascha"
+      },
+      {
+        "family": "Nguyen",
+        "given": "Hoang D."
+      },
+      {
+        "family": "Phan",
+        "given": "Trang T.P."
+      },
+      {
+        "family": "Burton",
+        "given": "Matthew F."
+      },
+      {
+        "family": "Nieto",
+        "given": "Lidia"
+      },
+      {
+        "family": "de Vries-van Leeuwen",
+        "given": "Ingrid J."
+      },
+      {
+        "family": "Schmidt",
+        "given": "Andrea"
+      },
+      {
+        "family": "Goodarzifard",
+        "given": "Monireh"
+      },
+      {
+        "family": "Agten",
+        "given": "Stijn M."
+      },
+      {
+        "family": "Rose",
+        "given": "Rolf"
+      },
+      {
+        "family": "Ottmann",
+        "given": "Christian"
+      },
+      {
+        "family": "Milroy",
+        "given": "Lech-Gustav"
+      },
+      {
+        "family": "Brunsveld",
+        "given": "Luc"
+      }
+    ],
+    "paper_title": "Proline primed helix length as a modulator of the nuclear receptor-coactivator interaction",
+    "paper_fields": {
+      "year": "2013",
+      "volume": null,
+      "first_page_or_article": null,
+      "pages": null
+    },
+    "render": "renders/10_page_2.png",
+    "review_note": "Accepted manuscript: article begins on PDF page 2; its complete 13-author byline matches registry, including middle initials abbreviated/absent on the download cover. Final volume 135 and pages 4364–4371 come from fresh Crossref, absent from local manuscript.",
+    "reviewed": true
+  },
+  {
+    "index": 11,
+    "key": "unscorable/2004_job_angew43",
+    "doi": "10.1002/anie.200460536",
+    "pdf": "doc/2004_job_Calibrated-Calculation-of-Polyalanine-Fractional-Helicities-from-Circular-Dichroism-Ellipticities.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Job",
+        "given": "Gabriel E."
+      },
+      {
+        "family": "Heitmann",
+        "given": "Björn"
+      },
+      {
+        "family": "Kennedy",
+        "given": "Robert J."
+      },
+      {
+        "family": "Walker",
+        "given": "Sharon M."
+      },
+      {
+        "family": "Kemp",
+        "given": "Daniel S."
+      }
+    ],
+    "paper_title": "Calibrated Calculation of Polyalanine Fractional Helicities from Circular Dichroism Ellipticities",
+    "paper_fields": {
+      "year": "2004",
+      "volume": "43",
+      "first_page_or_article": "5649",
+      "pages": "5649-5651"
+    },
+    "render": "renders/11_page_1.png",
+    "review_note": "Rendered byline confirms Björn Heitmann; PDF text has a control character in place of ö.",
+    "reviewed": true
+  },
+  {
+    "index": 12,
+    "key": "unscorable/2004_wang_jpcb108",
+    "doi": "10.1021/jp037272j",
+    "pdf": "doc/2004_wang_Length-Dependent-Helix-Coil-Transition-Kinetics-of-Nine-Alanine-Based-Peptides.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Wang",
+        "given": "Ting"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yongjin"
+      },
+      {
+        "family": "Getahun",
+        "given": "Zelleka"
+      },
+      {
+        "family": "Du",
+        "given": "Deguo"
+      },
+      {
+        "family": "Huang",
+        "given": "Cheng-Yen"
+      },
+      {
+        "family": "DeGrado",
+        "given": "William F."
+      },
+      {
+        "family": "Gai",
+        "given": "Feng"
+      }
+    ],
+    "paper_title": "Length Dependent Helix-Coil Transition Kinetics of Nine Alanine-Based Peptides",
+    "paper_fields": {
+      "year": "2004",
+      "volume": "108",
+      "first_page_or_article": "15301",
+      "pages": "15301-15310"
+    },
+    "render": "renders/12_page_1.png",
+    "review_note": "Complete rendered first-page byline, title and publication coordinates agree with Crossref after typography normalization.",
+    "reviewed": true
+  },
+  {
+    "index": 13,
+    "key": "unscorable/2007_du_biophysj93",
+    "doi": "10.1529/biophysj.107.108548",
+    "pdf": "doc/2007_du_The-Effect-of-Charge-Charge-Interactions-on-the-Kinetics-of-alpha-Helix-Formation.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Du",
+        "given": "Deguo"
+      },
+      {
+        "family": "Bunagan",
+        "given": "Michelle R."
+      },
+      {
+        "family": "Gai",
+        "given": "Feng"
+      }
+    ],
+    "paper_title": "The Effect of Charge-Charge Interactions on the Kinetics of α-Helix Formation",
+    "paper_fields": {
+      "year": "2007",
+      "volume": "93",
+      "first_page_or_article": "4076",
+      "pages": "4076-4082"
+    },
+    "render": "renders/13_page_1.png",
+    "review_note": "Complete rendered first-page byline, title and publication coordinates agree with Crossref after typography normalization.",
+    "reviewed": true
+  },
+  {
+    "index": 14,
+    "key": "2004_demarest_protsci13",
+    "doi": "10.1110/ps.03366504",
+    "pdf": "doc/2004_demarest_Packing-specificity-and-mutability-at-the-binding-interface-between-the-p160-coactivator-and-CREB-binding-protein.pdf",
+    "article_pdf_page": 1,
+    "paper_byline": [
+      {
+        "family": "Demarest",
+        "given": "Stephen J."
+      },
+      {
+        "family": "Deechongkit",
+        "given": "Songpon"
+      },
+      {
+        "family": "Dyson",
+        "given": "H. Jane"
+      },
+      {
+        "family": "Evans",
+        "given": "Ronald M."
+      },
+      {
+        "family": "Wright",
+        "given": "Peter E."
+      }
+    ],
+    "paper_title": "Packing, specificity, and mutability at the binding interface between the p160 coactivator and CREB-binding protein",
+    "paper_fields": {
+      "year": "2004",
+      "volume": "13",
+      "first_page_or_article": "203",
+      "pages": "203-210"
+    },
+    "render": "renders/14_page_1.png",
+    "review_note": "Crossref splits H. Jane Dyson as given H. / family Jane Dyson. Restore given H. Jane / family Dyson, consistent with rendered byline and original citation.",
+    "reviewed": true
+  }
+]
