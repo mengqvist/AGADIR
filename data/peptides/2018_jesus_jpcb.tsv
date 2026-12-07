@@ -1,0 +1,10 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+RN80	AETAAAKYLRAHA	Ac	Am	13	1.96	3.0	0.1	minus_theta222	11720		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	2.67	3.0	0.1	minus_theta222	11990		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	3.79	3.0	0.1	minus_theta222	12680		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	4.82	3.0	0.1	minus_theta222	14250		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	5.8	3.0	0.1	minus_theta222	14640		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	6.84	3.0	0.1	minus_theta222	11130		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	7.48	3.0	0.1	minus_theta222	8370		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	8.33	3.0	0.1	minus_theta222	7640		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
+RN80	AETAAAKYLRAHA	Ac	Am	13	9.76	3.0	0.1	minus_theta222	6840		deg cm2 dmol-1	Fig. 1	100 mM NaCl, pH adjusted with HCl / NaOH (no buffer);~1 mg/mL (~0.7 mM), 0.2 mm cell; Tyr A280;digitised filled circle (+-0.1e3; x +-0.03 pH)
