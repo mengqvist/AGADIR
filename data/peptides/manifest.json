@@ -9410,5 +9410,44 @@
     "source_table": "Zenodo dataset (not printed in the paper).",
     "why_it_matters": "~1,400 peptides' water helicity (by deconvolution) and their TFE / MeOH / SDS response from one laboratory: a large ranking set for N351 even though not scorable as helicity.",
     "n_data_rows": 24194
+  },
+  "nmr/2024_iebed_chembiochem25": {
+    "citation": "Iebed, D., Gokler, T., van Ingen, H. & Conibear, A.C. (2024). Phosphorylation of the HMGN1 nucleosome binding domain decreases helicity and interactions with the acidic patch. ChemBioChem 25, e202400589.",
+    "source_pdf": "doc/2024_iebed_Phosphorylation-of-the-HMGN1-Nucleosome-Binding-Domain-Decreases-Helicity-and-Interactions-with-the-Acidic-Patch.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "NMR: 'Peptide samples (2 mg) were prepared in 20 mM potassium phosphate buffer, pH 6.5, with 10% D2O, 10 uM DSS, and 0.01% NaN3 ... samples at 298 K'. 'The secondary Halpha and Calpha chemical shifts (Figure 5a and b) were calculated ... The Halpha secondary shifts are all <0.06 ppm, with the exception of the phosphorylated serine residues ... The Calpha secondary shifts are also small (<0.6 ppm)'.",
+    "sequence_note": "Fig. 2: Ac-AKEEPKRRSARLSAKPPAKVEAKPKKAAAK-NH2 (HMGN1 13-42); pS21 / pS25 variants; MWcalc 3283.9 (checked).",
+    "conversion_quote": "Secondary shifts as plotted (ppm).",
+    "ionic_strength_derivation": "20 mM potassium phosphate pH 6.5 (n360_digitise.buffer_I).",
+    "reason_unscorable": "NMR secondary shifts (per residue).",
+    "transcription_method": "n500_figs.iebed2024_fig5 (residue grid fitted on complete bar groups; the text's '<0.06 ppm' is approximate: two bars read 0.071, checked on the render).",
+    "source_table": "Fig. 5a / 5b, unmodified (grey) bars.",
+    "n_data_rows": 60
+  },
+  "unscorable/2024_iebed_chembiochem25_nmr": {
+    "citation": "Iebed, D., Gokler, T., van Ingen, H. & Conibear, A.C. (2024). Phosphorylation of the HMGN1 nucleosome binding domain decreases helicity and interactions with the acidic patch. ChemBioChem 25, e202400589.",
+    "source_pdf": "doc/2024_iebed_Phosphorylation-of-the-HMGN1-Nucleosome-Binding-Domain-Decreases-Helicity-and-Interactions-with-the-Acidic-Patch.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "NMR: 'Peptide samples (2 mg) were prepared in 20 mM potassium phosphate buffer, pH 6.5, with 10% D2O, 10 uM DSS, and 0.01% NaN3 ... samples at 298 K'. 'The secondary Halpha and Calpha chemical shifts (Figure 5a and b) were calculated ... The Halpha secondary shifts are all <0.06 ppm, with the exception of the phosphorylated serine residues ... The Calpha secondary shifts are also small (<0.6 ppm)'.",
+    "sequence_note": "Fig. 2: Ac-AKEEPKRRSARLSAKPPAKVEAKPKKAAAK-NH2 (HMGN1 13-42); pS21 / pS25 variants; MWcalc 3283.9 (checked).",
+    "conversion_quote": "Secondary shifts as plotted (ppm).",
+    "ionic_strength_derivation": "20 mM potassium phosphate pH 6.5 (n360_digitise.buffer_I).",
+    "reason_unscorable": "Phosphoserine variants (non-natural residue X).",
+    "source_table": "Fig. 5a / 5b, pS21 / pS25 / pS21pS25 bars.",
+    "n_data_rows": 180
+  },
+  "2025_das_acsabm8": {
+    "citation": "Das, S., Pal, U., Saha-Dasgupta, T. & Leong, S. (2025). Combating fuel biocontamination: tailored antimicrobial peptides and an innovative delivery strategy. ACS Applied Bio Materials 8, 7672-7683.",
+    "source_pdf": "doc/2025_das_Combating-Fuel-Biocontamination-Tailored-Antimicrobial-Peptides-and-an-Innovative-Delivery-Strategy.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "'All of the spectra were measured at 20 C over the range of 160-260 nm ... using a 0.02 cm path length cell ... diluting a stock peptide solution (1 mg/mL) to a final peptide concentration of 0.125 mg/mL'; 'Initial peptide stock solutions (2 mg/mL) were prepared with an acetonitrile:water (1:4 v/v) mixture. Required concentrations ... were prepared in phosphate buffer'. Fig. 1a: 'CD spectra of P1 (blue), P3 (orange), P11 (green), and P17 (red) in PBS buffer'.",
+    "sequence_note": "Table 3 (three-letter rows): P1 indolicidin ILPWKWPWWPWRR, P3 (R12K), P11 (W4F), P17 (P3Y); termini not stated.",
+    "conversion_quote": "[theta] = theta(mdeg) x MRW / (10 x l(cm) x c(mg/mL)), l = 0.02 cm, c = 0.125 mg/mL (nominal).",
+    "ionic_strength_derivation": "PBS assumed ~0.165 M (composition not stated).",
+    "transcription_method": "n500_figs.das2025_fig1a (x from panel (b)'s ticks - panel (a) prints no wavelength labels; y from OCR'd labels).",
+    "source_table": "Fig. 1a at 222 nm (P3, P11, P17; P1 hidden).",
+    "key_values": "P11 -0.40, P3 -1.09, P17 -2.11 mdeg at 222 nm (MRE -2,280 / -6,310 / -12,780).",
+    "why_it_matters": "Trp-rich Pro-containing coil references whose 222-nm signal is aromatic, not helical - a CD-observation check for N330.",
+    "n_data_rows": 3
   }
 }
