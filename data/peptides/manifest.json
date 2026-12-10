@@ -9444,10 +9444,10 @@
     "conversion_quote": "[theta] = theta(mdeg) x MRW / (10 x l(cm) x c(mg/mL)), l = 0.02 cm, c = 0.125 mg/mL (nominal).",
     "ionic_strength_derivation": "PBS assumed ~0.165 M (composition not stated).",
     "transcription_method": "n500_figs.das2025_fig1a (x from panel (b)'s ticks - panel (a) prints no wavelength labels; y from OCR'd labels).",
-    "source_table": "Fig. 1a at 222 nm (P3, P11, P17; P1 hidden).",
-    "key_values": "P11 -0.40, P3 -1.09, P17 -2.11 mdeg at 222 nm (MRE -2,280 / -6,310 / -12,780).",
+    "source_table": "Fig. 1a at 222 nm (P1 shared with P17's band, see its flag).",
+    "key_values": "P11 -0.40, P3 -1.09, P17 -2.11, P1 -2.11 (shared) mdeg at 222 nm (MRE -2,280 / -6,310 / -12,780 / ~-12,300).",
     "why_it_matters": "Trp-rich Pro-containing coil references whose 222-nm signal is aromatic, not helical - a CD-observation check for N330.",
-    "n_data_rows": 3,
+    "n_data_rows": 4,
     "doi": "10.1021/acsabm.5c00474"
   }
 }
