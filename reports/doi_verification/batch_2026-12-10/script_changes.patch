@@ -1,0 +1,45 @@
+--- a/reasoning/evidence/n350_citations.py
++++ b/reasoning/evidence/n350_citations.py
+@@ -547,6 +547,8 @@
+
+ # ---------------------------------------------------------------- citation strings
+ def initials(given):
++    if re.fullmatch(r"(?:[^\W\d_]\.-)+[^\W\d_]\.", given):
++        return given
+     parts = []
+     for tok in given.replace(".", ". ").split():
+         sub = [s for s in tok.split("-") if s]
+@@ -565,10 +567,14 @@
+     title = delatex(rec.get("title", ""))
+     title = title if title[-1:] in ".?!" else title + "."
+     pages = delatex(rec.get("pages", "")).replace("–", "-")
++    if rec.get("journal") == "bioRxiv preprint" and not pages and not rec.get("volume"):
++        return f"{names} ({rec.get('year')}). {title} bioRxiv preprint."
+     return f"{names} ({rec.get('year')}). {title} {delatex(rec.get('journal', ''))} {rec.get('volume', '')}, {pages}.".replace(" ,", ",")
+
+
+ def qualifier(key, old):
++    if "ApexFold multi-solvent" in old and "Zenodo record" in old:
++        return " Data: " + old[old.index("ApexFold multi-solvent"):]
+     if "SECONDARY" in old and "Table S1" in old:
+         return " " + old[old.index("Table S1"):].strip()
+     m = re.search(r"Supplementary Data \d+", old)
+--- a/reasoning/evidence/scripts/n360_common.py
++++ b/reasoning/evidence/scripts/n360_common.py
+@@ -35,5 +35,16 @@
+ def put_manifest(key, entry):
+     mp = PEP / "manifest.json"
+     m = json.loads(mp.read_text())
++    previous = m.get(key, {})
++    if previous.get("doi") and entry.get("source_pdf"):
++        # A repeat extraction of the same PDF keeps its reviewed bibliography citation.
++        mapping = ROOT / "reasoning/evidence/n350_doi_check.tsv"
++        if mapping.exists():
++            with mapping.open() as fh:
++                source = next((r for r in csv.DictReader(fh, delimiter="\t") if r["key"] == key), None)
++            if (source and source["source_pdf"] == entry["source_pdf"]
++                    and source["doi"].lower() == previous["doi"].lower()):
++                entry = dict(entry, doi=previous["doi"], citation=previous["citation"])
++                del entry["source_pdf"]
+     m[key] = entry
+     mp.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
