@@ -9659,7 +9659,7 @@
     "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
-    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt (2047-2066) STNIDDKLKKRLERIKSSRK; Ac / NH2.",
+    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
     "transcription_method": "Table 2 from the text layer, every value checked on 200-dpi renders of page 4.",
     "ionic_strength_derivation": "20 mM sodium phosphate pH 5.5 + 150 mM NaCl (buffer_I) for the water CD; NMR and DPC rows I 0.",
     "source_table": "Table 2, CD (b) in H2O.",
@@ -9672,7 +9672,7 @@
     "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
-    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt (2047-2066) STNIDDKLKKRLERIKSSRK; Ac / NH2.",
+    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
     "transcription_method": "Table 2 from the text layer, every value checked on 200-dpi renders of page 4.",
     "ionic_strength_derivation": "20 mM sodium phosphate pH 5.5 + 150 mM NaCl (buffer_I) for the water CD; NMR and DPC rows I 0.",
     "source_table": "Table 2, NMR dHalpha / dCalpha in H2O.",
@@ -9684,7 +9684,7 @@
     "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
-    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt (2047-2066) STNIDDKLKKRLERIKSSRK; Ac / NH2.",
+    "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
     "transcription_method": "Table 2 from the text layer, every value checked on 200-dpi renders of page 4.",
     "ionic_strength_derivation": "20 mM sodium phosphate pH 5.5 + 150 mM NaCl (buffer_I) for the water CD; NMR and DPC rows I 0.",
     "source_table": "Table 2: Dichroweb %, 30 % TFE and DPC rows (CD and NMR).",
@@ -9795,13 +9795,14 @@
   "nmr/2014_mortuza_natcommun5": {
     "citation": "Mortuza, G.B., Cavazza, T., Garcia-Mayoral, M.F., Hermida, D., Peset, I., Pedrero, J.G., Merino, N., Blanco, F.J., Lyngso, J., Bruix, M., Pedersen, J.S., Vernos, I. & Montoya, G. (2014). XTACC3-XMAP215 association reveals an asymmetric interaction promoting microtubule elongation. Nature Communications 5, 5072.",
     "source_pdf": "doc/2014_mortuza_XTACC3-XMAP215-association-reveals-an-asymmetric-interaction-promoting-microtubule-elongation.pdf",
+    "supplement_pdf": "doc/2014_mortuza_supplement.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 2 legend: '(a) Conformational chemical shift pattern by NMR of XMAP-Ct (pH 5.9 and 25 C) ... below: comparison of the Ca conformational chemical shifts of XMAP-Ct (white bars) and pCt (pH 6.1, 5 C; grey bars).' Text: 'helical conformation (12%). Two regions ... residues 5-20 (23%) and 46-61 (38%) ... pCt showed a similar helical propensity (49%)'.",
-    "sequence_note": "Fig. 2a prints '1PAVVSSTDMLHSKLSQLRESREQFQHVELDS NQTYPSTTTSSSASSTNIDDLKKRLERIKSSRK64'.",
+    "sequence_note": "Fig. 2a prints '1PAVVSSTDMLHSKLSQLRESREQFQHVELDS NQTYPSTTTSSSASSTNIDDLKKRLERIKSSRK64' = XMAP215 2002-2065 (SI Supp. Table 1 'P2002-K2065'; identical to UniProt Q9PT63 2002-2065). pCt = 46-64 (not printed; see flags).",
     "transcription_method": "Lower panel by n510_figs.mortuza2014_fig2a (text-label calibration mapped into the image).",
     "source_table": "Text (helicities); Fig. 2a lower panel (Calpha CSDs, residues 46-64).",
     "key_values": "XMAP-Ct 12 % (46-61: 38 %); pCt 49 %; pCt Calpha up to 2.9 ppm (residue 52).",
-    "why_it_matters": "A natural coiled-coil fragment's per-residue helix propensity; its pCt helicity (49 %) disagrees with the same laboratories' later 21-23 % (Partida-Hanon 2017) - a method / sequence question for N351.",
+    "why_it_matters": "A natural coiled-coil fragment's per-residue helix propensity; its pCt helicity (49 %) disagrees with the same laboratories' later 21-23 % (Partida-Hanon 2017, same sequence once its misprinted Lys is removed) - a method question for N351.",
     "n_data_rows": 39
   },
   "nmr/1992_dyson_jmb226_plastocyanin": {
@@ -9851,5 +9852,32 @@
     "why_it_matters": "A natural 26-mer coil reference at pH 1.8 / low salt (the corpus has no melittin), the water end of a 12-alcohol helix-induction study.",
     "reason_unscorable": "Alcohol cosolvent series.",
     "n_data_rows": 65
+  },
+  "2024_sakuma_nsmb31": {
+    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-alpha protein structures. Nature Structural & Molecular Biology 31, 275-282.",
+    "source_pdf": "doc/2024_sakuma_Design-of-complicated-all-alpha-protein-structures.pdf",
+    "supplement_pdf": "doc/2024_sakuma_supplement.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Methods: 'proteins were then dialyzed against phosphate-buffered saline (PBS) buffer, 137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4 and 1.8 mM KH2PO4, at pH 7.4; this buffer was used for all the experiments except NMR structure determination'; 'temperature of the solution samples can be scanned from 30 C to 170 C under 10 bar. Temperature was increased 1 C per minute for ~15 uM protein samples. Fixed wavelength measurements at 222 nm were performed at every 1 C ... Thermal denaturation was measured once.' 'Chemical denaturation with GuHCl was monitored at 222 nm for 2-3 uM protein samples in PBS buffer (pH 7.4) at 25 C in a 1-cm path length cuvette.' Elsa: 'the tag-cleaved protein ... had nearly identical denaturation temperature (the second row in Fig. 5c, 106 C) as the original sample with the C-terminal His tag (Supplementary Fig. 12, 105 C)'.",
+    "sequence_note": "SI Supplementary Table 1: m + design + slehhhhhh (lower case = non-design); stored upper case with Met1 (removal not stated). Checked against the SI Fig. 6 Ala-scan lists (63 / 63 positions, G1 numbering). The TEV-cleaved Elsa (Fig. 5c row 2) has unprinted flanks: unscorable rows carry design residues G1-G90 only.",
+    "ionic_strength_derivation": "PBS: buffer_I(7.4, phosphate 11.8 mM, NaCl + KCl 139.7 mM) = 0.166 M; GuHCl not included.",
+    "transcription_method": "Vector paths (PyMuPDF): Fig. 5c / 5d by n510_figs.sakuma2024_fig5 (red filled markers, 141 per melt / 40 per titration; y from each panel's tick segments, x from the axis labels; melt T by marker index), SI Fig. 12 by n510_figs.sakuma2024_sfig12 (tick segments both axes). Digitised midpoints match the printed Tm values.",
+    "source_table": "Fig. 5c (melts, 5 tagged designs), SI Fig. 12 (tagged Elsa melt), Fig. 5d (0 M GuHCl points).",
+    "key_values": "30 C: Chantal 21.7e3, Rei 18.9e3, Gogy 28.3e3, Nomur 23.7e3, Mussoc 21.1e3, tagged Elsa 20.4e3; 170 C 2.1-4.7e3; 0 M GuHCl at 25 C differs from the 30-C melt start by up to 25 % (Rei 23.5e3 vs 18.9e3, Gogy 23.3e3 vs 28.3e3).",
+    "why_it_matters": "Folded designed helical bundles with printed construct sequences, measured to 170 C: an upper bound on what a helix-coil model should give for proteins whose helicity is held by tertiary packing; the two independent water measurements (25 C titration start vs 30 C melt start) disagree by up to 25 %, a measure of the concentration / cell calibration spread.",
+    "n_data_rows": 179
+  },
+  "unscorable/2024_sakuma_nsmb31": {
+    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-alpha protein structures. Nature Structural & Molecular Biology 31, 275-282.",
+    "source_pdf": "doc/2024_sakuma_Design-of-complicated-all-alpha-protein-structures.pdf",
+    "supplement_pdf": "doc/2024_sakuma_supplement.pdf",
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Methods: 'proteins were then dialyzed against phosphate-buffered saline (PBS) buffer, 137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4 and 1.8 mM KH2PO4, at pH 7.4; this buffer was used for all the experiments except NMR structure determination'; 'temperature of the solution samples can be scanned from 30 C to 170 C under 10 bar. Temperature was increased 1 C per minute for ~15 uM protein samples. Fixed wavelength measurements at 222 nm were performed at every 1 C ... Thermal denaturation was measured once.' 'Chemical denaturation with GuHCl was monitored at 222 nm for 2-3 uM protein samples in PBS buffer (pH 7.4) at 25 C in a 1-cm path length cuvette.' Elsa: 'the tag-cleaved protein ... had nearly identical denaturation temperature (the second row in Fig. 5c, 106 C) as the original sample with the C-terminal His tag (Supplementary Fig. 12, 105 C)'.",
+    "sequence_note": "SI Supplementary Table 1: m + design + slehhhhhh (lower case = non-design); stored upper case with Met1 (removal not stated). Checked against the SI Fig. 6 Ala-scan lists (63 / 63 positions, G1 numbering). The TEV-cleaved Elsa (Fig. 5c row 2) has unprinted flanks: unscorable rows carry design residues G1-G90 only.",
+    "ionic_strength_derivation": "PBS: buffer_I(7.4, phosphate 11.8 mM, NaCl + KCl 139.7 mM) = 0.166 M; GuHCl not included.",
+    "transcription_method": "Vector paths (PyMuPDF): Fig. 5c / 5d by n510_figs.sakuma2024_fig5 (red filled markers, 141 per melt / 40 per titration; y from each panel's tick segments, x from the axis labels; melt T by marker index), SI Fig. 12 by n510_figs.sakuma2024_sfig12 (tick segments both axes). Digitised midpoints match the printed Tm values.",
+    "source_table": "Fig. 5c row 2 (TEV-cleaved Elsa), Fig. 5d (GuHCl > 0; whole Elsa titration).",
+    "reason_unscorable": "GuHCl denaturant; the TEV-cleaved Elsa melt and the Elsa titration have unprinted flanking residues (sample not identified for Fig. 5d).",
+    "n_data_rows": 264
   }
 }
