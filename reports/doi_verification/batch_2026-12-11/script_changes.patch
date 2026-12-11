@@ -1,0 +1,16 @@
+--- a/reasoning/evidence/n350_citations.py
++++ b/reasoning/evidence/n350_citations.py
+@@ -530,6 +530,13 @@
+                and c["year_ok"] and c["volume_ok"] and c["page_ok"] and (not fp or fp_ok))
+     c["accepted_because"] = ACCEPT.get(doi, "") if not c["ok"] else ""
+     c["ok"] = c["ok"] or (doi in ACCEPT and c["title_vs_crossref"] >= 0.8 and c["authors_vs_crossref"])
++    if (doi == "10.1002/bip.360340507" and c["fp_found"]
++            and c["fp_authors_missing"] == "Carreño;Andreu;Blanco;Herranz"
++            and c["title_vs_crossref"] == c["fp_title"] == 1.0
++            and c["authors_vs_crossref"] and c["year_ok"] and c["volume_ok"] and c["page_ok"]):
++        c["ok"] = True
++        c["accepted_because"] = ("Rendered first page confirms all seven authors. The PDF text layer omits "
++                                 "the first byline line. See batch_2026-12-11/authors_bidirectional_check.tsv.")
+     if doi in FIRST_PAGE_VERSION_DIFFERENCES:
+         missing, note = FIRST_PAGE_VERSION_DIFFERENCES[doi]
+         if (c["fp_found"] and c["fp_authors_missing"] == missing and c["fp_title"] >= 0.8

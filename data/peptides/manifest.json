@@ -9451,8 +9451,8 @@
     "doi": "10.1021/acsabm.5c00474"
   },
   "1989_chakrabartty_jbc264": {
-    "citation": "Chakrabartty, A., Ananthanarayanan, V.S. & Hew, C.L. (1989). Structure-function relationships in a winter flounder antifreeze polypeptide. I. Stabilization of an alpha-helical antifreeze polypeptide by charged-group and hydrophobic interactions. Journal of Biological Chemistry 264, 11307-11312.",
-    "source_pdf": "doc/1989_chakrabartty_Structure-function-relationships-in-a-winter-flounder-antifreeze-polypeptide-I-Stabilization-of-an-alpha-helical-antifreeze-polypeptide-by-charged-group-and-hydrophobic-interactions.pdf",
+    "citation": "Chakrabartty, A., Ananthanarayanan, V.S. & Hew, C.L. (1989). Structure-Function Relationships in a Winter Flounder Antifreeze Polypeptide I. Stabilization of an α-Helical Antifreeze Polypeptide by Charged-Group and Hydrophobic Interactions. Journal of Biological Chemistry 264, 11307-11312.",
+    "doi": "10.1016/s0021-9258(18)60465-x",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Standard conditions for CD measurements were 0.05-0.50 mg/ml of peptide in 100 mM NH4HCO3, pH 8.5. For measurements made at various pH values, the peptides were dissolved in 100 mM NaCl, 1 mM sodium citrate, 1 mM sodium phosphate, and 1 mM sodium borate'; Table III footnote a: 'Measured at 3.0 C, pH 8.5, 0.10 M NH4HCO3.'",
     "sequence_note": "Table I (page 2, read on a 200-dpi render): D TASDAAAAAAL TAANAKAAAEL TAANAAAAAAA TAR (D1-R37 = HPLC-6) and the truncations T2, D5, EL12 (Glu + L12-R37), L12, E22 (Glu + L23-R37), L23; 'All peptides were synthesized as COOH-terminal amides'; no N-acetylation (the alpha-amine titration is discussed).",
@@ -9465,8 +9465,8 @@
     "n_data_rows": 169
   },
   "2001_fisinger_protsci10": {
-    "citation": "Fisinger, S., Serrano, L. & Lacroix, E. (2001). Computational estimation of specific side chain interaction energies in alpha helices. Protein Science 10, 809-818.",
-    "source_pdf": "doc/2001_fisinger_Computational-estimation-of-specific-side-chain-interaction-energies-in-alpha-helices.pdf",
+    "citation": "Fisinger, S., Serrano, L. & Lacroix, E. (2001). Computational estimation of specific side chain interaction energies in α helices. Protein Science 10, 809-818.",
+    "doi": "10.1110/ps.34901",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Peptide concentrations were 10 uM and spectra were recorded in 5 mM sodium acetate (pH 5) at 278 K, in a cuvette with a 5-mm path.' 'Helical populations ... estimated as indicated in Equation (2) (Chen et al. 1974) from the mean residue ellipticity at 222 nm, averaged over three separate experiments, taking into account the peptide length (n being the number of peptide bonds). No significant concentration dependence ... 10-500 uM.' Table 3 title: 'at pH 5 and 278 K'.",
     "sequence_note": "Methods: 'AA, Ac-SAAARAAAAAARAAAKGY-Am; AI ...; FA ...; KA ...; TA ...; FI ...; KI ...; TI ...' (host Ac-SAAAR AXiAAAYi+4RAAAKGY-Am).",
@@ -9480,7 +9480,7 @@
   },
   "1989_waltho_febslett250": {
     "citation": "Waltho, J.P., Feher, V.A., Lerner, R.A. & Wright, P.E. (1989). Conformation of a T cell stimulating peptide in aqueous solution. FEBS Letters 250, 400-404.",
-    "source_pdf": "doc/1989_waltho_Conformation-of-a-T-cell-stimulating-peptide-in-aqueous-solution.pdf",
+    "doi": "10.1016/0014-5793(89)80764-1",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'NMR samples in the concentration range 10 uM to 10 mM were prepared in 95% H2O/5% D2O or 100% D2O, and the pH adjusted to 4.0. CD samples ranged from 2 uM to 2 mM.' Results: 'The CD spectra of Mb-beta in aqueous solution show negative ellipticity at 222 nm (theta_m = -2800 deg cm2 dmol-1) ... on addition of 9 M guanidinium hydrochloride theta_m increases to +2400 ... On substitution of Tyr 146 by lysine and acetylation of the N-terminus ... (theta_m = -10 700 deg cm2 dmol-1)'.",
     "sequence_note": "Fig. 2: NKALELFRKDIAAKYKELGYQG = sperm whale Mb 132-153 ('18 residues of the H-helix and the 4 C-terminal residues'); Y146 = position 15.",
@@ -9492,7 +9492,7 @@
   },
   "unscorable/1989_waltho_febslett250": {
     "citation": "Waltho, J.P., Feher, V.A., Lerner, R.A. & Wright, P.E. (1989). Conformation of a T cell stimulating peptide in aqueous solution. FEBS Letters 250, 400-404.",
-    "source_pdf": "doc/1989_waltho_Conformation-of-a-T-cell-stimulating-peptide-in-aqueous-solution.pdf",
+    "doi": "10.1016/0014-5793(89)80764-1",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'NMR samples in the concentration range 10 uM to 10 mM were prepared in 95% H2O/5% D2O or 100% D2O, and the pH adjusted to 4.0. CD samples ranged from 2 uM to 2 mM.' Results: 'The CD spectra of Mb-beta in aqueous solution show negative ellipticity at 222 nm (theta_m = -2800 deg cm2 dmol-1) ... on addition of 9 M guanidinium hydrochloride theta_m increases to +2400 ... On substitution of Tyr 146 by lysine and acetylation of the N-terminus ... (theta_m = -10 700 deg cm2 dmol-1)'.",
     "sequence_note": "Fig. 2: NKALELFRKDIAAKYKELGYQG = sperm whale Mb 132-153 ('18 residues of the H-helix and the 4 C-terminal residues'); Y146 = position 15.",
@@ -9503,7 +9503,7 @@
   },
   "1999_luisi_jmb287": {
     "citation": "Luisi, D.L., Wu, W.-J. & Raleigh, D.P. (1999). Conformational analysis of a set of peptides corresponding to the entire primary sequence of the N-terminal domain of the ribosomal protein L9: evidence for stable native-like secondary structure in the unfolded state. Journal of Molecular Biology 287, 395-407.",
-    "source_pdf": "doc/1999_luisi_Conformational-analysis-of-a-set-of-peptides-corresponding-to-the-entire-primary-sequence-of-the-N-terminal-domain-of-the-ribosomal-protein-L9-evidence-for-stable-native-like-secondary-structure-in-the-unfolded-state.pdf",
+    "doi": "10.1006/jmbi.1999.2595",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Far-UV spectra were recorded over the range of 190 to 250 nm at 4 C ... Samples for wavelength scans were prepared in H2O at pH 5.4.' Results: 'The mean residue ellipticity at 222 nm is -17,900 at pH 5.4 and 4 C which corresponds to 53 % helicity'; 'The value of theta222 measured at pH 5.4, 4 C is -10,000, which corresponds to approximately 32 % helix.'",
     "sequence_note": "Fig. 1b: MKVIFLKDVKG KGKKGEIKNVAD GYANNFLFKQG LAIEATPA ... residues 1-56; peptides 1-11 (beta-1, free N, C-amide), 12-23, 24-34, 35-42, 40-56 (alpha-2), 41-56 (alpha-2B); masses checked (docstring).",
@@ -9516,8 +9516,8 @@
     "n_data_rows": 7
   },
   "nmr/1984_rico_bbrc123": {
-    "citation": "Rico, M., Gallego, E., Santoro, J., Bermejo, F.J., Nieto, J.L. & Herranz, J. (1984). On the fundamental role of the Glu 2- ... Arg 10+ salt bridge in the folding of isolated ribonuclease A S-peptide. Biochemical and Biophysical Research Communications 123, 757-763.",
-    "source_pdf": "doc/1984_rico_On-the-fundamental-role-of-the-Glu-2-Arg-10-salt-bridge-in-the-folding-of-isolated-ribonuclease-A-S-peptide.pdf",
+    "citation": "Rico, M., Gallego, E., Santoro, J., Bermejo, F.J., Nieto, J.L. & Herranz, J. (1984). On the Fundamental Role of the Glu 2⁻…Arg 10⁺ Salt Bridge in the Folding of Isolated Ribonuclease A S-Peptide. Biochemical and Biophysical Research Communications 123, 757-763.",
+    "doi": "10.1016/0006-291x(84)90294-8",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Spectra were taken between -7 C and 65 C in 5 degree steps, on samples 5 mM, 1 M NaCl and pH 5.4'. Table 1: 'Helix molar fractions, at 0 C, for S-peptide and analogues for 5 mM solutions in D2O, 1 M NaCl and pH 5.4'.",
     "sequence_note": "S-peptide = RNase A 1-19 (KETAAAKFERQHMDSSTSA, as nmr/1986_rico_biopolymers25); 2-19 / 3-19 by subtractive Edman degradation; free termini.",
@@ -9529,8 +9529,8 @@
     "n_data_rows": 46
   },
   "unscorable/1984_rico_bbrc123_nmr": {
-    "citation": "Rico, M., Gallego, E., Santoro, J., Bermejo, F.J., Nieto, J.L. & Herranz, J. (1984). On the fundamental role of the Glu 2- ... Arg 10+ salt bridge in the folding of isolated ribonuclease A S-peptide. Biochemical and Biophysical Research Communications 123, 757-763.",
-    "source_pdf": "doc/1984_rico_On-the-fundamental-role-of-the-Glu-2-Arg-10-salt-bridge-in-the-folding-of-isolated-ribonuclease-A-S-peptide.pdf",
+    "citation": "Rico, M., Gallego, E., Santoro, J., Bermejo, F.J., Nieto, J.L. & Herranz, J. (1984). On the Fundamental Role of the Glu 2⁻…Arg 10⁺ Salt Bridge in the Folding of Isolated Ribonuclease A S-Peptide. Biochemical and Biophysical Research Communications 123, 757-763.",
+    "doi": "10.1016/0006-291x(84)90294-8",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Spectra were taken between -7 C and 65 C in 5 degree steps, on samples 5 mM, 1 M NaCl and pH 5.4'. Table 1: 'Helix molar fractions, at 0 C, for S-peptide and analogues for 5 mM solutions in D2O, 1 M NaCl and pH 5.4'.",
     "sequence_note": "S-peptide = RNase A 1-19 (KETAAAKFERQHMDSSTSA, as nmr/1986_rico_biopolymers25); 2-19 / 3-19 by subtractive Edman degradation; free termini.",
@@ -9541,8 +9541,8 @@
     "n_data_rows": 63
   },
   "unscorable/1989_chakrabartty_jbc264": {
-    "citation": "Chakrabartty, A., Ananthanarayanan, V.S. & Hew, C.L. (1989). Structure-function relationships in a winter flounder antifreeze polypeptide. I. Stabilization of an alpha-helical antifreeze polypeptide by charged-group and hydrophobic interactions. Journal of Biological Chemistry 264, 11307-11312.",
-    "source_pdf": "doc/1989_chakrabartty_Structure-function-relationships-in-a-winter-flounder-antifreeze-polypeptide-I-Stabilization-of-an-alpha-helical-antifreeze-polypeptide-by-charged-group-and-hydrophobic-interactions.pdf",
+    "citation": "Chakrabartty, A., Ananthanarayanan, V.S. & Hew, C.L. (1989). Structure-Function Relationships in a Winter Flounder Antifreeze Polypeptide I. Stabilization of an α-Helical Antifreeze Polypeptide by Charged-Group and Hydrophobic Interactions. Journal of Biological Chemistry 264, 11307-11312.",
+    "doi": "10.1016/s0021-9258(18)60465-x",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 5 caption: 'B, the effect of acetonitrile on the mean residue ellipticity (222 nm) of Asp1-Arg37. The pH was 8.5 and the other conditions were the same as in A' (A: 0.05 mg/ml, 0.1 cm, 3 C).",
     "sequence_note": "Native winter-flounder AFP HPLC-6 (Table I), C-amide.",
@@ -9552,8 +9552,8 @@
     "n_data_rows": 9
   },
   "1998_myers_protsci7": {
-    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T1. Protein Science 7, 383-388.",
-    "source_pdf": "doc/1998_myers_Trifluoroethanol-effects-on-helix-propensity-and-electrostatic-interactions-in-the-helical-peptide-from-ribonuclease-T1.pdf",
+    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T₁. Protein Science 7, 383-388.",
+    "doi": "10.1002/pro.5560070219",
     "conditions_verified_against_source": true,
     "conditions_quote": "Materials and methods (page 5, read on a 220-dpi render): 'Each 1-mL sample contained 30 uM peptide in CD buffer (1 mM each of potassium phosphate, borate, and citrate) in a 0.5-cm pathlength cuvette, maintained at 0 C ... For samples containing TFE, the pH was adjusted according to the procedure described previously (Nelson & Kallenbach, 1986). The cysteine-containing peptide was measured in CD buffer containing 10 mM DTT'. Fig. 1: 'Comparison of the fractional helicity of the peptides with the indicated residue in (A) 0% (v/v) TFE, (B) 15% (v/v) TFE, and (C) 40% (v/v) TFE.'",
     "sequence_note": "'S S D V S T A Q A A A Y K L H E D' (RNase T1 13-29; the underlined Ala 23 replaces Gly); 'the N and C termini are blocked with acetyl and carboxamide groups'; guest at residue 21 (peptide position 9).",
@@ -9566,8 +9566,8 @@
     "n_data_rows": 40
   },
   "unscorable/1998_myers_protsci7": {
-    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T1. Protein Science 7, 383-388.",
-    "source_pdf": "doc/1998_myers_Trifluoroethanol-effects-on-helix-propensity-and-electrostatic-interactions-in-the-helical-peptide-from-ribonuclease-T1.pdf",
+    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T₁. Protein Science 7, 383-388.",
+    "doi": "10.1002/pro.5560070219",
     "conditions_verified_against_source": true,
     "conditions_quote": "Materials and methods (page 5, read on a 220-dpi render): 'Each 1-mL sample contained 30 uM peptide in CD buffer (1 mM each of potassium phosphate, borate, and citrate) in a 0.5-cm pathlength cuvette, maintained at 0 C ... For samples containing TFE, the pH was adjusted according to the procedure described previously (Nelson & Kallenbach, 1986). The cysteine-containing peptide was measured in CD buffer containing 10 mM DTT'. Fig. 1: 'Comparison of the fractional helicity of the peptides with the indicated residue in (A) 0% (v/v) TFE, (B) 15% (v/v) TFE, and (C) 40% (v/v) TFE.'",
     "sequence_note": "'S S D V S T A Q A A A Y K L H E D' (RNase T1 13-29; the underlined Ala 23 replaces Gly); 'the N and C termini are blocked with acetyl and carboxamide groups'; guest at residue 21 (peptide position 9).",
@@ -9579,8 +9579,8 @@
     "n_data_rows": 80
   },
   "2005_dandrea_pnas102": {
-    "citation": "D'Andrea, L.D., Iaccarino, G., Fattorusso, R., Sorriento, D., Carannante, C., Capasso, D., Trimarco, B. & Pedone, C. (2005). Targeting angiogenesis: structural characterization and biological properties of a de novo engineered VEGF mimicking peptide. Proceedings of the National Academy of Sciences of the USA 102, 14215-14220.",
-    "source_pdf": "doc/2005_d-andrea_Targeting-angiogenesis-structural-characterization-and-biological-properties-of-a-de-novo-engineered-VEGF-mimicking-peptide.pdf",
+    "citation": "D'Andrea, L.D., Iaccarino, G., Fattorusso, R., Sorriento, D., Carannante, C., Capasso, D., Trimarco, B. & Pedone, C. (2005). Targeting angiogenesis: Structural characterization and biological properties of a de novo engineered VEGF mimicking peptide. Proceedings of the National Academy of Sciences 102, 14215-14220.",
+    "doi": "10.1073/pnas.0505047102",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'CD spectra were collected on a Jasco 715 instrument by using a 1 mm path-length quartz cuvette (Hellma) at 20 C in 10 mM phosphate buffer, pH 7.1. Peptide concentrations were 21.8 uM (QK) and 43.4 uM (VEGF15).' Fig. 1 legend: '(b) CD spectra of QK (solid line) and VEGF15 (dashed line) in 10 mM phosphate (pH 7.1) at 20 C.'",
     "sequence_note": "Fig. 1a: 'VEGF15 Ac-KVKFMDVYQRSYCHP-amide', 'QK Ac-KLTWQELYQLKYKGI-amide' (numbering = VEGF).",
@@ -9592,8 +9592,8 @@
     "n_data_rows": 2
   },
   "2008_diana_chemeurj14": {
-    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural determinants of the unusual helix stability of a de novo engineered vascular endothelial growth factor (VEGF) mimicking peptide. Chemistry - A European Journal 14, 4164-4166.",
-    "source_pdf": "doc/2008_diana_Structural-determinants-of-the-unusual-helix-stability-of-a-de-novo-engineered-vascular-endothelial-growth-factor-VEGF-mimicking-peptide.pdf",
+    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural Determinants of the Unusual Helix Stability of a De Novo Engineered Vascular Endothelial Growth Factor (VEGF) Mimicking Peptide. Chemistry – A European Journal 14, 4164-4166.",
+    "doi": "10.1002/chem.200800180",
     "conditions_verified_against_source": true,
     "conditions_quote": "Text: 'the CD analysis ... indicates that QK retains 79 and 65 % of its room temperature helix content at 343 and 368 K'. Fig. 4 legend: 'a) CD spectra of peptide QK, QK10A, QK4-15 and QK1-12 at 298 K'. Fig. 1 legend: 'b) CD spectra of QK peptide at 298 K, 343 K and 368 K'. Buffer and concentrations: Supporting Information (not in doc/).",
     "sequence_note": "'Ac-KLTWQELYQLKYKGI-NH2'; 'Leu10 was replaced by an alanine, in QK10A, and N- and C-capping sequences were deleted, respectively, in QK4-15 and QK1-12' (sequences of the truncations from Ziaco et al. 2012).",
@@ -9605,8 +9605,8 @@
     "n_data_rows": 4
   },
   "unscorable/2008_diana_chemeurj14": {
-    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural determinants of the unusual helix stability of a de novo engineered vascular endothelial growth factor (VEGF) mimicking peptide. Chemistry - A European Journal 14, 4164-4166.",
-    "source_pdf": "doc/2008_diana_Structural-determinants-of-the-unusual-helix-stability-of-a-de-novo-engineered-vascular-endothelial-growth-factor-VEGF-mimicking-peptide.pdf",
+    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural Determinants of the Unusual Helix Stability of a De Novo Engineered Vascular Endothelial Growth Factor (VEGF) Mimicking Peptide. Chemistry – A European Journal 14, 4164-4166.",
+    "doi": "10.1002/chem.200800180",
     "conditions_verified_against_source": true,
     "conditions_quote": "Text: 'the CD analysis ... indicates that QK retains 79 and 65 % of its room temperature helix content at 343 and 368 K'. Fig. 4 legend: 'a) CD spectra of peptide QK, QK10A, QK4-15 and QK1-12 at 298 K'. Fig. 1 legend: 'b) CD spectra of QK peptide at 298 K, 343 K and 368 K'. Buffer and concentrations: Supporting Information (not in doc/).",
     "sequence_note": "'Ac-KLTWQELYQLKYKGI-NH2'; 'Leu10 was replaced by an alanine, in QK10A, and N- and C-capping sequences were deleted, respectively, in QK4-15 and QK1-12' (sequences of the truncations from Ziaco et al. 2012).",
@@ -9617,8 +9617,8 @@
     "n_data_rows": 3
   },
   "2010_diana_chemeurj16": {
-    "citation": "Diana, D., Ziaco, B., Scarabelli, G., Pedone, C., Colombo, G., D'Andrea, L.D. & Fattorusso, R. (2010). Structural analysis of a helical peptide unfolding pathway. Chemistry - A European Journal 16, 5400-5407.",
-    "source_pdf": "doc/2010_diana_Structural-analysis-of-a-helical-peptide-unfolding-pathway.pdf",
+    "citation": "Diana, D., Ziaco, B., Scarabelli, G., Pedone, C., Colombo, G., D'Andrea, L.D. & Fattorusso, R. (2010). Structural Analysis of a Helical Peptide Unfolding Pathway. Chemistry – A European Journal 16, 5400-5407.",
+    "doi": "10.1002/chem.200903428",
     "conditions_verified_against_source": true,
     "conditions_quote": "Experimental: '... 1 mm path length quartz cuvette (Hellma) in 10 mm phosphate buffer pH 7.1. The peptide concentration was 78 uM'. Results: 'QKL10A thermal unfolding has been investigated by following the variation of the mean residue ellipticity, [theta], at 222 nm in the 288-353 K range (Figure 1). The thermal melting curve is reversible'.",
     "sequence_note": "'acetyl-KLTWQELYQAKYKGI-amide, QKL10A'.",
@@ -9631,7 +9631,7 @@
   },
   "unscorable/1999_luisi_jmb287": {
     "citation": "Luisi, D.L., Wu, W.-J. & Raleigh, D.P. (1999). Conformational analysis of a set of peptides corresponding to the entire primary sequence of the N-terminal domain of the ribosomal protein L9: evidence for stable native-like secondary structure in the unfolded state. Journal of Molecular Biology 287, 395-407.",
-    "source_pdf": "doc/1999_luisi_Conformational-analysis-of-a-set-of-peptides-corresponding-to-the-entire-primary-sequence-of-the-N-terminal-domain-of-the-ribosomal-protein-L9-evidence-for-stable-native-like-secondary-structure-in-the-unfolded-state.pdf",
+    "doi": "10.1006/jmbi.1999.2595",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 3 legend: 'Far-UV CD spectra of alpha-1 at low concentration (75 uM) and at high concentration (500 uM).' Text: 'this peptide self-associates above 100 uM'.",
     "sequence_note": "alpha-1 = L9 24-34 GYANNFLFKQG (Ac / NH2).",
@@ -9641,8 +9641,8 @@
     "n_data_rows": 1
   },
   "2005_yamazaki_biopolymers80": {
-    "citation": "Yamazaki, T., Furuya, H., Watanabe, T., Miyachi, S., Nishiuchi, Y., Nishio, H. & Abe, A. (2005). Quantitative analysis of helix-coil transition of block copolypeptide, Glu12-Ala12, by combined use of CD and NMR spectroscopy. Biopolymers 80, 225-232.",
-    "source_pdf": "doc/2005_yamazaki_Quantitative-analysis-of-helix-coil-transition-of-block-copolypeptide-Glu12-Ala12-by-combined-use-of-CD-and-NMR-spectroscopy.pdf",
+    "citation": "Yamazaki, T., Furuya, H., Watanabe, T., Miyachi, S., Nishiuchi, Y., Nishio, H. & Abe, A. (2005). Quantitative analysis of helix–coil transition of block copolypeptide, Glu₁₂–Ala₁₂, by combined use of CD and NMR spectroscopy. Biopolymers (Peptide Science) 80, 225-232.",
+    "doi": "10.1002/bip.20206",
     "conditions_verified_against_source": true,
     "conditions_quote": "Materials and Methods: 'CD spectra were recorded ... using 1-mm path-length cell over the temperature range 20-60 C. ... The peptide concentration was 0.01% (wt/v), corresponding to 40 uM, in 0.1M NaCl aqueous solution. The pH of the solutions was adjusted by the addition of a small amount of HCl or NaOH.' Fig. 1: '(B) The pH-induced helix-coil transition curve monitored by CD at 222 nm'; '(A) ... the CD spectrum of Glu12 in 0.1M NaCl (pH 5.0) at 20 C is shown in a broken line.' Fig. 4: '(B) Thermal unfolding curves monitored by CD at 222 nm: pH 2.03 (black), 3.04 (blue), 4.00 (red), 5.03 (green), 5.29 (pink), 5.52 (aqua), and 6.00 (orange).'",
     "sequence_note": "Glu12-Ala12 (EEEEEEEEEEEEAAAAAAAAAAAA) from Fmoc-Glu(OtBu) / Fmoc-Ala on Wang-PEG resin; mass verified.",
@@ -9655,8 +9655,8 @@
     "n_data_rows": 127
   },
   "2017_partidahanon_biopolymers": {
-    "citation": "Partida-Hanon, A., Trevino, M.A., Mompean, M., Jimenez, M.A. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers, e23039.",
-    "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
+    "citation": "Partida-Hanon, A., Treviño, M.A., Mompeán, M., Jiménez, M.Á. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers 107, e23039.",
+    "doi": "10.1002/bip.23039",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
     "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
@@ -9668,8 +9668,8 @@
     "n_data_rows": 4
   },
   "nmr/2017_partidahanon_biopolymers": {
-    "citation": "Partida-Hanon, A., Trevino, M.A., Mompean, M., Jimenez, M.A. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers, e23039.",
-    "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
+    "citation": "Partida-Hanon, A., Treviño, M.A., Mompeán, M., Jiménez, M.Á. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers 107, e23039.",
+    "doi": "10.1002/bip.23039",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
     "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
@@ -9680,8 +9680,8 @@
     "n_data_rows": 7
   },
   "unscorable/2017_partidahanon_biopolymers": {
-    "citation": "Partida-Hanon, A., Trevino, M.A., Mompean, M., Jimenez, M.A. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers, e23039.",
-    "source_pdf": "doc/2017_partida-hanon_Structural-insight-into-the-XTACC3-XMAP215-interaction-from-CD-and-NMR-studies-on-model-peptides.pdf",
+    "citation": "Partida-Hanon, A., Treviño, M.A., Mompeán, M., Jiménez, M.Á. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers 107, e23039.",
+    "doi": "10.1002/bip.23039",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.2: 'All measurements were carried out in triplicate at 5 C and the cuvette path lengths were 0.1 cm ... peptide samples were prepared at a concentration of 30 uM and characterized under three different solvent conditions: (i) 20 mM sodium phosphate pH 5.5, 150 mM NaCl; (ii) 30% TFE, 20 mM sodium phosphate pH 5.5, 150 mM NaCl; and (iii) 20 mM DPC micelles pH 3, 5.5, and 10.' Table 2 title: 'from CD (5 C) and NMR (5 C in H2O, and 25 C in TFE and DPC)'; footnotes a 'Dichroweb', b 'Rohl & Baldwin's method', d '40 C'.",
     "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
@@ -9693,7 +9693,7 @@
   },
   "2002_neidigh_nsb9": {
     "citation": "Neidigh, J.W., Fesinmeyer, R.M. & Andersen, N.H. (2002). Designing a 20-residue protein. Nature Structural Biology 9, 425-430.",
-    "source_pdf": "doc/2002_neidigh_Designing-a-20-residue-protein.pdf",
+    "doi": "10.1038/nsb798",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'CD samples were prepared by dissolving weighed amounts ... directly in 15 mM aqueous phosphate (pH 5.9-7.05) or phosphate-acetate (pH 3-4.5) buffer ... CD spectra were recorded in 1 and 10 mm path length cells (25-70 and 2-10 uM peptide concentrations, respectively)'. Fig. 2b: 'CD-monitored melts for TC5b in pH 7 aqueous buffer with and without the addition of 30% TFE or guanidine-HCl (6.3 M)'. Table 1 footnote 4: 'The aqueous values for EX4 are for 30:70 glycol:buffer (pH 5.9) at 320 K. All other shift measures were obtained at 280 K.'",
     "sequence_note": "Table 1 (residues 11-39 numbering; TC5b = NLYIQWLKDGGPSSGRPPPS); termini printed only for EX4 / TC1a.",
@@ -9706,7 +9706,7 @@
   },
   "unscorable/2002_neidigh_nsb9": {
     "citation": "Neidigh, J.W., Fesinmeyer, R.M. & Andersen, N.H. (2002). Designing a 20-residue protein. Nature Structural Biology 9, 425-430.",
-    "source_pdf": "doc/2002_neidigh_Designing-a-20-residue-protein.pdf",
+    "doi": "10.1038/nsb798",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'CD samples were prepared by dissolving weighed amounts ... directly in 15 mM aqueous phosphate (pH 5.9-7.05) or phosphate-acetate (pH 3-4.5) buffer ... CD spectra were recorded in 1 and 10 mm path length cells (25-70 and 2-10 uM peptide concentrations, respectively)'. Fig. 2b: 'CD-monitored melts for TC5b in pH 7 aqueous buffer with and without the addition of 30% TFE or guanidine-HCl (6.3 M)'. Table 1 footnote 4: 'The aqueous values for EX4 are for 30:70 glycol:buffer (pH 5.9) at 320 K. All other shift measures were obtained at 280 K.'",
     "sequence_note": "Table 1 (residues 11-39 numbering; TC5b = NLYIQWLKDGGPSSGRPPPS); termini printed only for EX4 / TC1a.",
@@ -9717,8 +9717,8 @@
     "n_data_rows": 59
   },
   "1998_hirota_jmb275": {
-    "citation": "Hirota, N., Mizuno, K. & Goto, Y. (1998). Group additive contributions to the alcohol-induced alpha-helix formation of melittin: implication for the mechanism of the alcohol effects on proteins. Journal of Molecular Biology 275, 365-378.",
-    "source_pdf": "doc/1998_hirota_Group-additive-contributions-to-the-alcohol-induced-alpha-helix-formation-of-melittin-implication-for-the-mechanism-of-the-alcohol-effects-on-proteins.pdf",
+    "citation": "Hirota, N., Mizuno, K. & Goto, Y. (1998). Group additive contributions to the alcohol-induced α-helix formation of melittin: implication for the mechanism of the alcohol effects on proteins. Journal of Molecular Biology 275, 365-378.",
+    "doi": "10.1006/jmbi.1997.1468",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Typically, 50 ul of protein solution at a peptide concentration of 1 mg/ml, dissolved in deionized water, was mixed with 450 ul of 20 mM HCl (pH 1.8) containing various concentrations of alcohols.' Fig. 1: 'melittin in the presence of EtOH in 20 mM HCl and 20 C'. Two-state fit: '[theta]U = -2200, and [theta]F = -21,300'.",
     "sequence_note": "Introduction: 'NH3+-G-I-G-A-V-L-K-V-L-T-T-G-L-P-A-L-I-S-W-I-K-R-K-R-Q-Q-CONH2'.",
@@ -9730,8 +9730,8 @@
     "n_data_rows": 1
   },
   "nmr/2008_diana_chemeurj14": {
-    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural determinants of the unusual helix stability of a de novo engineered vascular endothelial growth factor (VEGF) mimicking peptide. Chemistry - A European Journal 14, 4164-4166.",
-    "source_pdf": "doc/2008_diana_Structural-determinants-of-the-unusual-helix-stability-of-a-de-novo-engineered-vascular-endothelial-growth-factor-VEGF-mimicking-peptide.pdf",
+    "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural Determinants of the Unusual Helix Stability of a De Novo Engineered Vascular Endothelial Growth Factor (VEGF) Mimicking Peptide. Chemistry – A European Journal 14, 4164-4166.",
+    "doi": "10.1002/chem.200800180",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 1 legend: 'a) Halpha chemical shift deviations from random-coil values (DdHa) of QK at 298 and 343 K. The continuous line represents the CSI threshold'. Fig. 4 legend: 'b) Deviation of Halpha chemical shifts of QK10A mutant peptide from random-coil values (DdHa) at 298 K and 343 K.' Sample conditions: Supporting Information (not in doc/).",
     "sequence_note": "QK Ac-KLTWQELYQLKYKGI-NH2; QK10A = L10A.",
@@ -9743,7 +9743,7 @@
   },
   "nmr/2012_ziaco_bbrc424": {
     "citation": "Ziaco, B., Diana, D., Capasso, D., Palumbo, R., Celentano, V., Di Stasi, R., Fattorusso, R. & D'Andrea, L.D. (2012). C-terminal truncation of Vascular Endothelial Growth Factor mimetic helical peptide preserves structural and receptor binding properties. Biochemical and Biophysical Research Communications 424, 290-294.",
-    "source_pdf": "doc/2012_ziaco_C-terminal-truncation-of-Vascular-Endothelial-Growth-Factor-mimetic-helical-peptide-preserves-structural-and-receptor-binding-properties.pdf",
+    "doi": "10.1016/j.bbrc.2012.06.109",
     "conditions_verified_against_source": true,
     "conditions_quote": "2.3: 'NMR spectroscopic samples were prepared by dissolving the lyophilized peptide (1 mg) in (H2O/D2O 9:1 v/v, 0.6 ml) ... at 298 K'; thermal series 298-343 K (2D-TOCSY). Fig. 1: 'Halpha chemical shift deviations from random coil values (DdHa) of the QK1-12 at 298 and 343 K'.",
     "sequence_note": "2.1: 'QK1-12 (Acetyl-KLTWQELYQLKY-amide)'.",
@@ -9754,8 +9754,8 @@
     "n_data_rows": 17
   },
   "1997_myers_biochem36": {
-    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1997). Helix propensities are identical in proteins and peptides. Biochemistry 36, 10923-10929.",
-    "source_pdf": "doc/1997_myers_Helix-propensities-are-identical-in-proteins-and-peptides.pdf",
+    "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1997). Helix Propensities Are Identical in Proteins and Peptides. Biochemistry 36, 10923-10929.",
+    "doi": "10.1021/bi9707180",
     "conditions_verified_against_source": true,
     "conditions_quote": "Experimental: 'Samples contained 30 uM peptide in CD buffer (1 mM each of potassium phosphate, borate, and citrate) in a 0.5 cm path length cuvette, maintained at 0 C ... The CD signal at 222 nm was monitored until it reached a plateau and averaged for 100 s. CD spectra of the peptides were recorded in a 0.1 cm cuvette in CD buffer.' Table 2 footnote a: 'Potassium phosphate, 1 mM; potassium citrate, 1 mM; potassium borate, 1 mM; 0 C.' Fig. 2: 'wild-type, pH 2.5 (dotted line), wild-type* (G23A) at pH 7.0 (dashed line) and pH 2.5 (solid line). All three were measured at 0 C'.",
     "sequence_note": "RNase T1 13-29 'SSDVSTAQAAGYKLHED' (wild type, Gly23) and wt* (G23A); guest at residue 21 (peptide position 9); Ac / NH2 (as Myers 1997 PNAS / 1998).",
@@ -9768,8 +9768,8 @@
     "n_data_rows": 83
   },
   "2007_streicher_biochem46": {
-    "citation": "Streicher, W.W. & Makhatadze, G.I. (2007). Unfolding thermodynamics of Trp-cage, a 20 residue miniprotein, studied by differential scanning calorimetry and circular dichroism spectroscopy. Biochemistry 46, 2876-2880.",
-    "source_pdf": "doc/2007_streicher_Unfolding-thermodynamics-of-Trp-cage-a-20-residue-miniprotein-studied-by-differential-scanning-calorimetry-and-circular-dichroism-spectroscopy.pdf",
+    "citation": "Streicher, W.W. & Makhatadze, G.I. (2007). Unfolding Thermodynamics of Trp-Cage, a 20 Residue Miniprotein, Studied by Differential Scanning Calorimetry and Circular Dichroism Spectroscopy. Biochemistry 46, 2876-2880.",
+    "doi": "10.1021/bi602424x",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'The Trp-cage peptide (NLYIQWLKDGGPSSGRPPPS) was synthesized using standard Fmoc chemistry ... The peptide was equilibrated into either 20 mM sodium phosphate or 20 mM sodium cacodylate, both at pH 7.0'; CD 'from 2 to 97 C at 5 C increments ... concentrations were ~0.1 mg/mL in 20 mM sodium phosphate or 20 mM sodium cacodylate, pH 7.0'. Fig. 1B: 'Thermal unfolding of Trp-cage monitored using far-UV CD at 222 nm'.",
     "sequence_note": "Methods: NLYIQWLKDGGPSSGRPPPS (TC5b); termini not stated.",
@@ -9781,8 +9781,8 @@
     "n_data_rows": 20
   },
   "nmr/2010_diana_chemeurj16": {
-    "citation": "Diana, D., Ziaco, B., Scarabelli, G., Pedone, C., Colombo, G., D'Andrea, L.D. & Fattorusso, R. (2010). Structural analysis of a helical peptide unfolding pathway. Chemistry - A European Journal 16, 5400-5407.",
-    "source_pdf": "doc/2010_diana_Structural-analysis-of-a-helical-peptide-unfolding-pathway.pdf",
+    "citation": "Diana, D., Ziaco, B., Scarabelli, G., Pedone, C., Colombo, G., D'Andrea, L.D. & Fattorusso, R. (2010). Structural Analysis of a Helical Peptide Unfolding Pathway. Chemistry – A European Journal 16, 5400-5407.",
+    "doi": "10.1002/chem.200903428",
     "conditions_verified_against_source": true,
     "conditions_quote": "Experimental: 'spectra of QKL10A (1 mm in an aqueous solution at pH 5.6) were carried out' ... 'every 5 K in the 288-343 K range'. Fig. 3: 'QKL10A Halpha chemical shifts plotted versus temperature. a) ... W4 (green), A10 (black), K11 (blue), and Y12 (red) ... b) ... E6 (black), L7 (green), Y8 (red), and Q9 (blue) ... c) ... Q5'.",
     "sequence_note": "'acetyl-KLTWQELYQAKYKGI-amide, QKL10A'.",
@@ -9793,8 +9793,8 @@
     "n_data_rows": 105
   },
   "nmr/2014_mortuza_natcommun5": {
-    "citation": "Mortuza, G.B., Cavazza, T., Garcia-Mayoral, M.F., Hermida, D., Peset, I., Pedrero, J.G., Merino, N., Blanco, F.J., Lyngso, J., Bruix, M., Pedersen, J.S., Vernos, I. & Montoya, G. (2014). XTACC3-XMAP215 association reveals an asymmetric interaction promoting microtubule elongation. Nature Communications 5, 5072.",
-    "source_pdf": "doc/2014_mortuza_XTACC3-XMAP215-association-reveals-an-asymmetric-interaction-promoting-microtubule-elongation.pdf",
+    "citation": "Mortuza, G.B., Cavazza, T., Garcia-Mayoral, M.F., Hermida, D., Peset, I., Pedrero, J.G., Merino, N., Blanco, F.J., Lyngsø, J., Bruix, M., Pedersen, J.S., Vernos, I. & Montoya, G. (2014). XTACC3–XMAP215 association reveals an asymmetric interaction promoting microtubule elongation. Nature Communications 5, 5072.",
+    "doi": "10.1038/ncomms6072",
     "supplement_pdf": "doc/2014_mortuza_supplement.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. 2 legend: '(a) Conformational chemical shift pattern by NMR of XMAP-Ct (pH 5.9 and 25 C) ... below: comparison of the Ca conformational chemical shifts of XMAP-Ct (white bars) and pCt (pH 6.1, 5 C; grey bars).' Text: 'helical conformation (12%). Two regions ... residues 5-20 (23%) and 46-61 (38%) ... pCt showed a similar helical propensity (49%)'.",
@@ -9807,7 +9807,7 @@
   },
   "nmr/1992_dyson_jmb226_plastocyanin": {
     "citation": "Dyson, H.J., Sayre, J.R., Merutka, G., Shin, H.-C., Lerner, R.A. & Wright, P.E. (1992). Folding of peptide fragments comprising the complete sequence of proteins. Models for initiation of protein folding. II. Plastocyanin. Journal of Molecular Biology 226, 819-835.",
-    "source_pdf": "doc/1992_dyson_Folding-of-peptide-fragments-comprising-the-complete-sequence-of-proteins-Models-for-initiation-of-protein-folding-II-Plastocyanin.pdf",
+    "doi": "10.1016/0022-2836(92)90634-v",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Both the N- and C-termini were unblocked in all peptides. Samples for n.m.r. spectroscopy ... in 90% 1H2O/10% 2H2O ... The sample pH was adjusted with solutions of NaOH and HCl to between 4.5 and 5.5. Final peptide concentrations were typically 1 to 5 mM'; 'Dioxan was used as an internal standard and assigned a chemical shift of 3.75 p.p.m.' Table 2 headers: '<peptide> 278K pH <x>'.",
     "sequence_note": "Each peptide's residues as listed in Table 2 (= Table 1 spans of French bean plastocyanin 1-99; Cys84 -> Thr in Pc16 / Pc17 / Pc19, Pc16a keeps Cys84).",
@@ -9818,8 +9818,8 @@
     "n_data_rows": 451
   },
   "unscorable/1994_jimenez_biopolymers34_nmr": {
-    "citation": "Jimenez, M.A., Carreno, C., Andreu, D., Blanco, F.J., Herranz, J., Rico, M. & Nieto, J.L. (1994). Helix formation by the phospholipase A2 38-59 fragment: influence of chain shortening and dimerization monitored by NMR chemical shifts. Biopolymers 34, 647-661.",
-    "source_pdf": "doc/1994_jimenez_Helix-formation-by-the-phospholipase-A2-38-59-fragment-influence-of-chain-shortening-and-dimerization-monitored-by-nmr-chemical-shifts.pdf",
+    "citation": "Jiménez, M.A., Carreño, C., Andreu, D., Blanco, F.J., Herranz, J., Rico, M. & Nieto, J.L. (1994). Helix formation by the phospholipase A₂ 38–59 fragment: Influence of chain shortening and dimerization monitored by NMR chemical shifts. Biopolymers 34, 647-661.",
+    "doi": "10.1002/bip.360340507",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table I: '1H Chemical Shifts (delta, ppm from TSP) of the Phospholipase 38-59 Fragment in Aqueous Solution and in 6M Urea (in Italics); Conditions: pH 2.5, 22 C'. Table II: '... and Its Truncated Peptides in TFE/H2O 3 : 7 by Volume (Conditions: pH 2.5, 22 C)'. Table III: '(Conditions: 22 C, pH 3.0, D2O; Delta-delta = delta(6M urea) - delta(D2O); Delta-delta in ppm x 10^2)'. Fig. 2: 'Circular dichroism spectra of the phospholipase 38-59 fragment in different experimental conditions (22 C)'.",
     "sequence_note": "Fig. 1: VDELDRAAETHDNCYRDAKNLD (38-59; residues 44 / 45 'were Cys in the native sequence'); succinylated N-termini; Cys51(Acm) in the monomers.",
@@ -9829,8 +9829,8 @@
     "n_data_rows": 340
   },
   "unscorable/1994_jimenez_biopolymers34": {
-    "citation": "Jimenez, M.A., Carreno, C., Andreu, D., Blanco, F.J., Herranz, J., Rico, M. & Nieto, J.L. (1994). Helix formation by the phospholipase A2 38-59 fragment: influence of chain shortening and dimerization monitored by NMR chemical shifts. Biopolymers 34, 647-661.",
-    "source_pdf": "doc/1994_jimenez_Helix-formation-by-the-phospholipase-A2-38-59-fragment-influence-of-chain-shortening-and-dimerization-monitored-by-nmr-chemical-shifts.pdf",
+    "citation": "Jiménez, M.A., Carreño, C., Andreu, D., Blanco, F.J., Herranz, J., Rico, M. & Nieto, J.L. (1994). Helix formation by the phospholipase A₂ 38–59 fragment: Influence of chain shortening and dimerization monitored by NMR chemical shifts. Biopolymers 34, 647-661.",
+    "doi": "10.1002/bip.360340507",
     "conditions_verified_against_source": true,
     "conditions_quote": "Table I: '1H Chemical Shifts (delta, ppm from TSP) of the Phospholipase 38-59 Fragment in Aqueous Solution and in 6M Urea (in Italics); Conditions: pH 2.5, 22 C'. Table II: '... and Its Truncated Peptides in TFE/H2O 3 : 7 by Volume (Conditions: pH 2.5, 22 C)'. Table III: '(Conditions: 22 C, pH 3.0, D2O; Delta-delta = delta(6M urea) - delta(D2O); Delta-delta in ppm x 10^2)'. Fig. 2: 'Circular dichroism spectra of the phospholipase 38-59 fragment in different experimental conditions (22 C)'.",
     "sequence_note": "Fig. 1: VDELDRAAETHDNCYRDAKNLD (38-59; residues 44 / 45 'were Cys in the native sequence'); succinylated N-termini; Cys51(Acm) in the monomers.",
@@ -9840,8 +9840,8 @@
     "n_data_rows": 3
   },
   "unscorable/1998_hirota_jmb275": {
-    "citation": "Hirota, N., Mizuno, K. & Goto, Y. (1998). Group additive contributions to the alcohol-induced alpha-helix formation of melittin: implication for the mechanism of the alcohol effects on proteins. Journal of Molecular Biology 275, 365-378.",
-    "source_pdf": "doc/1998_hirota_Group-additive-contributions-to-the-alcohol-induced-alpha-helix-formation-of-melittin-implication-for-the-mechanism-of-the-alcohol-effects-on-proteins.pdf",
+    "citation": "Hirota, N., Mizuno, K. & Goto, Y. (1998). Group additive contributions to the alcohol-induced α-helix formation of melittin: implication for the mechanism of the alcohol effects on proteins. Journal of Molecular Biology 275, 365-378.",
+    "doi": "10.1006/jmbi.1997.1468",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'Typically, 50 ul of protein solution at a peptide concentration of 1 mg/ml, dissolved in deionized water, was mixed with 450 ul of 20 mM HCl (pH 1.8) containing various concentrations of alcohols.' Fig. 1: 'melittin in the presence of EtOH in 20 mM HCl and 20 C'. Two-state fit: '[theta]U = -2200, and [theta]F = -21,300'.",
     "sequence_note": "Introduction: 'NH3+-G-I-G-A-V-L-K-V-L-T-T-G-L-P-A-L-I-S-W-I-K-R-K-R-Q-Q-CONH2'.",
@@ -9854,8 +9854,8 @@
     "n_data_rows": 65
   },
   "2024_sakuma_nsmb31": {
-    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-alpha protein structures. Nature Structural & Molecular Biology 31, 275-282.",
-    "source_pdf": "doc/2024_sakuma_Design-of-complicated-all-alpha-protein-structures.pdf",
+    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-α protein structures. Nature Structural & Molecular Biology 31, 275-282.",
+    "doi": "10.1038/s41594-023-01147-9",
     "supplement_pdf": "doc/2024_sakuma_supplement.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'proteins were then dialyzed against phosphate-buffered saline (PBS) buffer, 137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4 and 1.8 mM KH2PO4, at pH 7.4; this buffer was used for all the experiments except NMR structure determination'; 'temperature of the solution samples can be scanned from 30 C to 170 C under 10 bar. Temperature was increased 1 C per minute for ~15 uM protein samples. Fixed wavelength measurements at 222 nm were performed at every 1 C ... Thermal denaturation was measured once.' 'Chemical denaturation with GuHCl was monitored at 222 nm for 2-3 uM protein samples in PBS buffer (pH 7.4) at 25 C in a 1-cm path length cuvette.' Elsa: 'the tag-cleaved protein ... had nearly identical denaturation temperature (the second row in Fig. 5c, 106 C) as the original sample with the C-terminal His tag (Supplementary Fig. 12, 105 C)'.",
@@ -9868,8 +9868,8 @@
     "n_data_rows": 179
   },
   "unscorable/2024_sakuma_nsmb31": {
-    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-alpha protein structures. Nature Structural & Molecular Biology 31, 275-282.",
-    "source_pdf": "doc/2024_sakuma_Design-of-complicated-all-alpha-protein-structures.pdf",
+    "citation": "Sakuma, K., Kobayashi, N., Sugiki, T., Nagashima, T., Fujiwara, T., Suzuki, K., Kobayashi, N., Murata, T., Kosugi, T., Tatsumi-Koga, R. & Koga, N. (2024). Design of complicated all-α protein structures. Nature Structural & Molecular Biology 31, 275-282.",
+    "doi": "10.1038/s41594-023-01147-9",
     "supplement_pdf": "doc/2024_sakuma_supplement.pdf",
     "conditions_verified_against_source": true,
     "conditions_quote": "Methods: 'proteins were then dialyzed against phosphate-buffered saline (PBS) buffer, 137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4 and 1.8 mM KH2PO4, at pH 7.4; this buffer was used for all the experiments except NMR structure determination'; 'temperature of the solution samples can be scanned from 30 C to 170 C under 10 bar. Temperature was increased 1 C per minute for ~15 uM protein samples. Fixed wavelength measurements at 222 nm were performed at every 1 C ... Thermal denaturation was measured once.' 'Chemical denaturation with GuHCl was monitored at 222 nm for 2-3 uM protein samples in PBS buffer (pH 7.4) at 25 C in a 1-cm path length cuvette.' Elsa: 'the tag-cleaved protein ... had nearly identical denaturation temperature (the second row in Fig. 5c, 106 C) as the original sample with the C-terminal His tag (Supplementary Fig. 12, 105 C)'.",

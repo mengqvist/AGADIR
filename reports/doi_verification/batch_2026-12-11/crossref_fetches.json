@@ -1,0 +1,142 @@
+[
+  {
+    "doi": "10.1016/s0021-9258(18)60465-x",
+    "url": "https://api.crossref.org/works/10.1016/s0021-9258%2818%2960465-x",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1016_s0021-9258_18_60465-x.json",
+    "retrieved_utc": "2026-12-11T19:45:01.184743+00:00",
+    "sha256": "eb95c3e362abb29594e466484b48bda32bf3f15e623d120383fdbfd2555012e1"
+  },
+  {
+    "doi": "10.1110/ps.34901",
+    "url": "https://api.crossref.org/works/10.1110/ps.34901",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1110_ps.34901.json",
+    "retrieved_utc": "2026-12-11T19:45:01.170931+00:00",
+    "sha256": "45d07f67b01e1c8922af2d73809317a30b49c652e5c07132ef1aba7285205de1"
+  },
+  {
+    "doi": "10.1016/0006-291x(84)90294-8",
+    "url": "https://api.crossref.org/works/10.1016/0006-291x%2884%2990294-8",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1016_0006-291x_84_90294-8.json",
+    "retrieved_utc": "2026-12-11T19:45:01.597399+00:00",
+    "sha256": "2764324b27645910dfa62f255cd089a6018c259f43b6a2bbd9da90b0472f6841"
+  },
+  {
+    "doi": "10.1073/pnas.0505047102",
+    "url": "https://api.crossref.org/works/10.1073/pnas.0505047102",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1073_pnas.0505047102.json",
+    "retrieved_utc": "2026-12-11T19:45:01.693245+00:00",
+    "sha256": "2e170e6d3852d773d4edff9b38ba09d005f53c9b24aed32fb61f7dbbd008552e"
+  },
+  {
+    "doi": "10.1002/chem.200800180",
+    "url": "https://api.crossref.org/works/10.1002/chem.200800180",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_chem.200800180.json",
+    "retrieved_utc": "2026-12-11T19:45:01.613129+00:00",
+    "sha256": "cac7e134674a9cb0d1c3f689cf4384e5c9fea3bdb03e57dc8d46a539f6507c3e"
+  },
+  {
+    "doi": "10.1002/chem.200903428",
+    "url": "https://api.crossref.org/works/10.1002/chem.200903428",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_chem.200903428.json",
+    "retrieved_utc": "2026-12-11T19:45:01.962336+00:00",
+    "sha256": "355fc921ee04b21131c1c4ed883280e3dee1fbc8222e0ef8fbf05375595e5c5f"
+  },
+  {
+    "doi": "10.1002/bip.20206",
+    "url": "https://api.crossref.org/works/10.1002/bip.20206",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_bip.20206.json",
+    "retrieved_utc": "2026-12-11T19:45:02.012125+00:00",
+    "sha256": "d1b89b71c2f0effc91901718d59adeb579a0e437a6e7f0682ce8398c89d0e473"
+  },
+  {
+    "doi": "10.1006/jmbi.1997.1468",
+    "url": "https://api.crossref.org/works/10.1006/jmbi.1997.1468",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1006_jmbi.1997.1468.json",
+    "retrieved_utc": "2026-12-11T19:45:02.168619+00:00",
+    "sha256": "5db4b9fe2a61f457454b6bd707f5db7bd13155c46e4bdfb8c66d29798801cbc5"
+  },
+  {
+    "doi": "10.1016/j.bbrc.2012.06.109",
+    "url": "https://api.crossref.org/works/10.1016/j.bbrc.2012.06.109",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1016_j.bbrc.2012.06.109.json",
+    "retrieved_utc": "2026-12-11T19:45:02.407712+00:00",
+    "sha256": "c4b77ab4faec0e8647455b946cb69496d69ab771e357feca4b537f1bccfc8050"
+  },
+  {
+    "doi": "10.1016/0014-5793(89)80764-1",
+    "url": "https://api.crossref.org/works/10.1016/0014-5793(89)80764-1",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1016_0014-5793_89_80764-1.json",
+    "retrieved_utc": "2026-12-11T19:45:51.474653+00:00",
+    "sha256": "3cb07cfd751eba24905da4d79ddbcbe49f81dea98beb4d1298c7ea4792f80957"
+  },
+  {
+    "doi": "10.1006/jmbi.1999.2595",
+    "url": "https://api.crossref.org/works/10.1006/jmbi.1999.2595",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1006_jmbi.1999.2595.json",
+    "retrieved_utc": "2026-12-11T19:45:52.277025+00:00",
+    "sha256": "d6c13451ce7ebac865f832a8508bd983902c3bb0c48fb32ca01537e87876756f"
+  },
+  {
+    "doi": "10.1002/pro.5560070219",
+    "url": "https://api.crossref.org/works/10.1002/pro.5560070219",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_pro.5560070219.json",
+    "retrieved_utc": "2026-12-11T19:45:53.365092+00:00",
+    "sha256": "677198abfc74603101924743a0eb52fb76f84511b71edd9ebbff1e6257fcea78"
+  },
+  {
+    "doi": "10.1002/bip.23039",
+    "url": "https://api.crossref.org/works/10.1002/bip.23039",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_bip.23039.json",
+    "retrieved_utc": "2026-12-11T19:45:54.343570+00:00",
+    "sha256": "df0cc6ad69b7aa6f4c27fe7a63cb568556bcb9e03a6a7977050cff8465bb9a77"
+  },
+  {
+    "doi": "10.1038/nsb798",
+    "url": "https://api.crossref.org/works/10.1038/nsb798",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1038_nsb798.json",
+    "retrieved_utc": "2026-12-11T19:45:55.530821+00:00",
+    "sha256": "d648df7d030c210069f00fcac47778b0da9c5113b1e8f1dcf8c025f00c2558e1"
+  },
+  {
+    "doi": "10.1021/bi9707180",
+    "url": "https://api.crossref.org/works/10.1021/bi9707180",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1021_bi9707180.json",
+    "retrieved_utc": "2026-12-11T19:45:56.310537+00:00",
+    "sha256": "66e9bba7aea8dd6fbfcdf3b48b01f009fc843bd0a83921b0a8b7c81b473c6481"
+  },
+  {
+    "doi": "10.1021/bi602424x",
+    "url": "https://api.crossref.org/works/10.1021/bi602424x",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1021_bi602424x.json",
+    "retrieved_utc": "2026-12-11T19:45:57.072252+00:00",
+    "sha256": "75be1ca12fcd7c5c3c51d18e22c3736c01eed92af7133abd0fe6bcda38f1c2a3"
+  },
+  {
+    "doi": "10.1038/ncomms6072",
+    "url": "https://api.crossref.org/works/10.1038/ncomms6072",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1038_ncomms6072.json",
+    "retrieved_utc": "2026-12-11T19:45:58.026928+00:00",
+    "sha256": "2d1e94b8f12c9ba01d948ecf684c432f492bff5849770f16b6c0c72d9a063e58"
+  },
+  {
+    "doi": "10.1016/0022-2836(92)90634-v",
+    "url": "https://api.crossref.org/works/10.1016/0022-2836(92)90634-v",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1016_0022-2836_92_90634-v.json",
+    "retrieved_utc": "2026-12-11T19:45:58.977014+00:00",
+    "sha256": "d8b4efbc9f81e4caaf9f5221d99a9ef06d5eaa730ead7a854cc23491e231f48e"
+  },
+  {
+    "doi": "10.1002/bip.360340507",
+    "url": "https://api.crossref.org/works/10.1002/bip.360340507",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1002_bip.360340507.json",
+    "retrieved_utc": "2026-12-11T19:45:59.792681+00:00",
+    "sha256": "856a8e0d0a0c727158f2d77317ff9f5e5b6fceb7fa7f98a21f1ac9922c3a1203"
+  },
+  {
+    "doi": "10.1038/s41594-023-01147-9",
+    "url": "https://api.crossref.org/works/10.1038/s41594-023-01147-9",
+    "record_path": "reports/doi_verification/batch_2026-12-11/crossref_records/10.1038_s41594-023-01147-9.json",
+    "retrieved_utc": "2026-12-11T19:46:00.784166+00:00",
+    "sha256": "5cfde93da0f71fae816d11b1d7b243dd93526044829e398a068f146c02da0ab8"
+  }
+]
