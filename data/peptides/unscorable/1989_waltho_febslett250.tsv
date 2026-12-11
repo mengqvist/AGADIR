@@ -1,0 +1,2 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Mb-beta (Mb 132-153)	NKALELFRKDIAAKYKELGYQG			22	4.0	22.0	0.0	minus_theta222_GdmCl	-2400		deg cm2 dmol-1	text p. 4	printed (text);read_from_page_image;T_assumed_22C: no temperature stated (N370 rev 4: stored at 22 C, OPT-IN);9 M guanidinium hydrochloride: [theta] +2,400 (stored as minus_theta = -2,400)

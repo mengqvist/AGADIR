@@ -1,0 +1,4 @@
+peptide_id	sequence	ncap	ccap	n_res	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+PLA2 38-59	VDELDRAAETHDNXYRDAKNLD	Sc		22	2.5	22.0	0.0	minus_theta222	4740		deg cm2 dmol-1	Fig. 2	digitised (Fig. 2 at 222 nm, +-0.2e3);22 C;pH 2.5 (the NMR condition; not restated for CD);water (dashed);Cys51 = S-acetamidomethyl (X);C-terminus not stated (stored free)
+PLA2 38-59	VDELDRAAETHDNXYRDAKNLD	Sc		22	2.5	22.0	0.0	minus_theta222_urea	3130		deg cm2 dmol-1	Fig. 2	digitised (Fig. 2 at 222 nm, +-0.2e3);22 C;pH 2.5 (the NMR condition; not restated for CD);6 M urea (dotted);Cys51 = S-acetamidomethyl (X);C-terminus not stated (stored free)
+PLA2 38-59	VDELDRAAETHDNXYRDAKNLD	Sc		22	2.5	22.0	0.0	minus_theta222_30pct_TFE	14780		deg cm2 dmol-1	Fig. 2	digitised (Fig. 2 at 222 nm, +-0.2e3);22 C;pH 2.5 (the NMR condition; not restated for CD);30 % TFE (solid);Cys51 = S-acetamidomethyl (X);C-terminus not stated (stored free)
