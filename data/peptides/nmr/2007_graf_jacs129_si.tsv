@@ -1,0 +1,13 @@
+peptide_id	sequence	ncap	ccap	n_res	position	residue	pH	T_C	ionic_strength_M	quantity	value	error	unit	source_table	flags
+Ala3	AAA			3	2	A	2.0	6.85	0.0	3J_HNHa_Hz	5.41	0.02	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');280 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	11.85	0.0	3J_HNHa_Hz	5.48	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');285 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	16.85	0.0	3J_HNHa_Hz	5.55	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');290 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	21.85	0.0	3J_HNHa_Hz	5.62	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');295 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	31.85	0.0	3J_HNHa_Hz	5.76	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');305 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	36.85	0.0	3J_HNHa_Hz	5.83	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');310 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	41.85	0.0	3J_HNHa_Hz	5.9	0.01	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');315 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	46.85	0.0	3J_HNHa_Hz	5.94	0.02	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');320 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	56.85	0.0	3J_HNHa_Hz	6.14	0.03	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');330 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	61.85	0.0	3J_HNHa_Hz	6.15	0.04	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');335 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	66.85	0.0	3J_HNHa_Hz	6.19	0.04	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');340 K;printed (SI text layer)
+Ala3	AAA			3	2	A	2.0	71.85	0.0	3J_HNHa_Hz	6.26	0.03	Hz	Table S5	water pH 2 with 10 % D2O (HCl;free termini ('free of any N- or C-terminal modifications');345 K;printed (SI text layer)
