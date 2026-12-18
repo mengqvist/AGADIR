@@ -11146,48 +11146,48 @@
     "n_data_rows": 7
   },
   "2018_poosapati_jmb430": {
-    "citation": "Poosapati, A., Gregory, E., Borcherds, W.M., Chemes, L.B. & Daughdrill, G.W. (2018). Uncoupling the folding and binding of an intrinsically disordered protein. Journal of Molecular Biology 430, 2389-2402.",
-    "source_pdf": "doc/2018_poosapati_Uncoupling-the-folding-and-binding-of-an-intrinsically-disordered-protein.pdf",
+    "citation": "Poosapati, A., Gregory, E., Borcherds, W.M., Chemes, L.B. & Daughdrill, G.W. (2018). Uncoupling the Folding and Binding of an Intrinsically Disordered Protein. Journal of Molecular Biology 430, 2389-2402.",
+    "doi": "10.1016/j.jmb.2018.05.045",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Far-UV CD spectra were measured using a JASCO J-815 spectropolarimeter at 25 C. Protein solution at a concentration of 1mg/mL in 50 mM sodium phosphate, 50 mM sodium chloride, pH 6.8 was placed in a 0.1 mm path length cell'. 'The cDNA for human WT c-Myb TAD (residues 275-327) sub-cloned into a modified pRSET-A vector with N-terminal GB1 and six-histidine tags'. Table 1: '%Helicity of unbound c-Myb TAD ... %Helicity of WT and mutant c-Myb assessed by CD and NMR.'",
     "notes": "Poosapati 2018 main Table 1. Original of the compiled 'c-myb' row (0.234): that row's value is not Table 1's WT (CD 20.81 %, NMR 21.4 %) and its origin inside this paper is unclear; the compiled row is flagged as a re-publication and the printed WT is scored in its place. The SI NMR tables are stored as unscorable/2018_poosapati_jmb_si_nmr (N530); Table S1's 'HEL,NMR' is the delta2D per-residue helicity defined here.",
     "n_data_rows": 19
   },
   "nmr/2018_poosapati_jmb430": {
-    "citation": "Poosapati, A., Gregory, E., Borcherds, W.M., Chemes, L.B. & Daughdrill, G.W. (2018). Uncoupling the folding and binding of an intrinsically disordered protein. Journal of Molecular Biology 430, 2389-2402.",
-    "source_pdf": "doc/2018_poosapati_Uncoupling-the-folding-and-binding-of-an-intrinsically-disordered-protein.pdf",
+    "citation": "Poosapati, A., Gregory, E., Borcherds, W.M., Chemes, L.B. & Daughdrill, G.W. (2018). Uncoupling the Folding and Binding of an Intrinsically Disordered Protein. Journal of Molecular Biology 430, 2389-2402.",
+    "doi": "10.1016/j.jmb.2018.05.045",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Far-UV CD spectra were measured using a JASCO J-815 spectropolarimeter at 25 C. Protein solution at a concentration of 1mg/mL in 50 mM sodium phosphate, 50 mM sodium chloride, pH 6.8 was placed in a 0.1 mm path length cell'. 'The cDNA for human WT c-Myb TAD (residues 275-327) sub-cloned into a modified pRSET-A vector with N-terminal GB1 and six-histidine tags'. Table 1: '%Helicity of unbound c-Myb TAD ... %Helicity of WT and mutant c-Myb assessed by CD and NMR.'",
     "notes": "Poosapati 2018 main Table 1, '%Helicity (NMR)' column (delta2D on ncIDP-referenced shifts, averaged over the assigned residues). Not scored.",
     "n_data_rows": 6
   },
   "2014_rogers_jacs136": {
-    "citation": "Rogers, J.M., Wong, C.T. & Clarke, J. (2014). Coupled folding and binding of the disordered protein PUMA does not require particular residual structure. Journal of the American Chemical Society 136, 5197-5200.",
-    "source_pdf": "doc/2014_rogers_Coupled-Folding-and-Binding-of-the-Disordered-Protein-PUMA-Does-Not-Require-Particular-Residual-Structure.pdf",
+    "citation": "Rogers, J.M., Wong, C.T. & Clarke, J. (2014). Coupled Folding and Binding of the Disordered Protein PUMA Does Not Require Particular Residual Structure. Journal of the American Chemical Society 136, 5197-5200. Supporting Information, Table S1.",
+    "doi": "10.1021/ja4125065",
     "conditions_verified_against_source": true,
     "conditions_quote": "'All experiments were carried out in 50 mM sodium phosphate pH 7.0.' 'CD spectra were taken using Chirascan (Applied Photophysics), using a 2 mm path length cuvette. Estimates for the percentage helicity (%helix) were calculated using the average mean residue ellipticity at 222 nm, obtained using three concentrations of peptide'. Table S1: 'Experimental (measured by CD) and AGADIR predictions for the total/global residual helical content for unbound PUMA and PUMA mutants.'",
     "notes": "Rogers 2014 SI Table S1 (15 PUMA peptides). Same peptide and lab as the Crabtree 2018 set (2018_crabtree_jbc293_si): the shared wild type reads 21.1 % here and 20.1 % there, so these are separate measurements, not a re-print. No CD temperature is printed in either paper.",
     "n_data_rows": 15
   },
   "1994_zhou_protpeptlett1": {
-    "citation": "Zhou, N.E., Monera, O.D., Kay, C.M. & Hodges, R.S. (1994). alpha-Helical propensities of amino acids in the hydrophobic face of an amphipathic alpha-helix. Protein and Peptide Letters 1, 114-119.",
-    "source_pdf": "doc/1994_zhou_alpha-Helical-propensities-of-amino-acids-in-the-hydrophobic-face-of-an-amphipathic-alpha-helix.pdf",
+    "citation": "Zhou, N.E., Monera, O.D., Kay, C.M. & Hodges, R.S. (1994). α-Helical Propensities of Amino Acids in the Hydrophobic Face of an Amphipathic α-Helix. Protein & Peptide Letters 1, 114-119.",
+    "doi": "10.2174/0929866501666220424135225",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Circular dichroism spectroscopy was conducted under benign conditions (1 mg peptide per ml of 0.1M KCl/50 mM phosphate buffer at pH 7.0) and in the presence of an alpha-helix inducing solvent (1 mg peptide per ml of 50% TFE in the same phosphate buffer). The ellipticity of each peptide solution was scanned from 190 nm to 250 nm at 5 C.' Table 1 footnotes: '1 The molar ellipticity of the peptide analogs at 220 nm. 2 In 50 mM phosphate/0.1M KCl, pH 7.0. 3 In an equal mixture of 50 mM phosphate/0.1M KCl, pH 7.0, and trifluoroethanol (1:1, v/v).'",
     "notes": "Zhou 1994 Table 1: the complete 20-amino-acid scale in the Hodges single-stranded amphipathic host Ac-EAEKAAKE-X-EKAAKEAEK-amide. Three of the twenty (X = Ala / Leu / Gly) are the AA9 / AL9 / AG9 rows of 1993_zhou_biochem32 rounded to the nearest 50, so they are flagged as re-published and the 1993 paper keeps them. The PDF was image-only and was OCR'd in place (N531 §1); every number in this table was read from the page image. Both printed columns are stored per peptide: the benign [theta]220 and the printed fH, which the authors define against each peptide's own 50 % TFE spectrum.",
     "n_data_rows": 40
   },
   "unscorable/1994_zhou_protpeptlett1_tfe": {
-    "citation": "Zhou, N.E., Monera, O.D., Kay, C.M. & Hodges, R.S. (1994). alpha-Helical propensities of amino acids in the hydrophobic face of an amphipathic alpha-helix. Protein and Peptide Letters 1, 114-119.",
-    "source_pdf": "doc/1994_zhou_alpha-Helical-propensities-of-amino-acids-in-the-hydrophobic-face-of-an-amphipathic-alpha-helix.pdf",
+    "citation": "Zhou, N.E., Monera, O.D., Kay, C.M. & Hodges, R.S. (1994). α-Helical Propensities of Amino Acids in the Hydrophobic Face of an Amphipathic α-Helix. Protein & Peptide Letters 1, 114-119.",
+    "doi": "10.2174/0929866501666220424135225",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Circular dichroism spectroscopy was conducted under benign conditions (1 mg peptide per ml of 0.1M KCl/50 mM phosphate buffer at pH 7.0) and in the presence of an alpha-helix inducing solvent (1 mg peptide per ml of 50% TFE in the same phosphate buffer). The ellipticity of each peptide solution was scanned from 190 nm to 250 nm at 5 C.' Table 1 footnotes: '1 The molar ellipticity of the peptide analogs at 220 nm. 2 In 50 mM phosphate/0.1M KCl, pH 7.0. 3 In an equal mixture of 50 mM phosphate/0.1M KCl, pH 7.0, and trifluoroethanol (1:1, v/v).'",
     "notes": "Zhou 1994 Table 1, the 50 % TFE column (cosolvent - unscorable). The paper uses each peptide's own TFE value as its 100 % helix reference.",
     "n_data_rows": 20
   },
   "2018_dahal_jmb430": {
-    "citation": "Dahal, L., Kwan, T.O.C., Hollins, J.J. & Clarke, J. (2018). Promiscuous and selective: how intrinsically disordered BH3 proteins interact with their pro-survival partner MCL-1. Journal of Molecular Biology 430, 2468-2477.",
-    "source_pdf": "doc/2018_dahal_Promiscuous-and-selective-How-intrinsically-disordered-BH3-proteins-interact-with-their-pro-survival-partner-MCL-1.pdf",
+    "citation": "Dahal, L., Kwan, T.O.C., Hollins, J.J. & Clarke, J. (2018). Promiscuous and Selective: How Intrinsically Disordered BH3 Proteins Interact with Their Pro-survival Partner MCL-1. Journal of Molecular Biology 430, 2468-2477.",
+    "doi": "10.1016/j.jmb.2018.04.004",
     "conditions_verified_against_source": true,
     "conditions_quote": "'All biophysical experiments were carried out in 50mM sodium phosphate buffer (0.05% Tween20), pH 7.0.' 'CD spectra (190-260 nm) were recorded in a 2mm path-length cuvette at 25 C using a ChiraScan CD spectrometer ... estimate for percentage helicities were calculated using average mean ellipticity at 222nm using the methods described previously19.' Fig. 1 legend: '(B) Percentage residual helicity calculated from mean residual elipticity (MRE) data obtained from Circular Dichorism (CD), see Methods; is shown for the eight N-terminally TAMRA labeled BH3 peptides.' Text: 'the percentage helicities of the BH3 peptides calculated from MRE value at 222 nm19, ranges between approximately 9-63% (Fig 1B)'.",
     "sequence_note": "Fig. 1A prints all eight 35-mers; each equals the compiled row of the same name (asserted by the writer). PUMA is the M144A pseudo-wild-type used by this laboratory.",
@@ -11200,8 +11200,8 @@
     "n_data_rows": 8
   },
   "2004_green_biochem43": {
-    "citation": "Green, T.B., Ganesh, O., Perry, K., Smith, L., Phylip, L.H., Logan, T.M., Hagen, S.J., Dunn, B.M. & Edison, A.S. (2004). IA3, an aspartic proteinase inhibitor from Saccharomyces cerevisiae, is intrinsically unstructured in solution. Biochemistry 43, 4071-4081.",
-    "source_pdf": "doc/2004_green_IA3-an-Aspartic-Proteinase-Inhibitor-from-Saccharomyces-cerevisiae-Is-Intrinsically-Unstructured-in-Solution.pdf",
+    "citation": "Green, T.B., Ganesh, O., Perry, K., Smith, L., Phylip, L.H., Logan, T.M., Hagen, S.J., Dunn, B.M. & Edison, A.S. (2004). IA₃, an Aspartic Proteinase Inhibitor from Saccharomyces cerevisiae, Is Intrinsically Unstructured in Solution. Biochemistry 43, 4071-4081.",
+    "doi": "10.1021/bi034823n",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Far-UV CD data were collected on an Aviv-202 circular dichroism spectrometer. IA3 (~6 microM) was dissolved in deionized H2O, and the cell path length, scan speed, and resolution were 1 mm, 0.5 nm/s, and 0.1 nm, respectively. To monitor temperature-dependent structural changes, CD data were collected at 5, 15, 25, 45, and 55 C. ... Trifluoroethanol (TFE) was added in 5% increments to ~30 microM IA3 in water. To keep the concentration of IA3 constant, a new sample was used for each TFE point using the same parameters described above.' Fig. 3 legend: '(A) CD spectra of IA3 as a function of TFE concentration (0-45%) at 25 C.'",
     "sequence_note": "Not printed. UniProt P01094 (68 aa), verified at all 43 residues labelled in main Fig. 4A; the construct also carries a C-terminal Leu-Glu-(His)6 tag that the stored sequence omits.",
@@ -11213,8 +11213,8 @@
     "n_data_rows": 1
   },
   "unscorable/2004_green_biochem43_tfe": {
-    "citation": "Green, T.B., Ganesh, O., Perry, K., Smith, L., Phylip, L.H., Logan, T.M., Hagen, S.J., Dunn, B.M. & Edison, A.S. (2004). IA3, an aspartic proteinase inhibitor from Saccharomyces cerevisiae, is intrinsically unstructured in solution. Biochemistry 43, 4071-4081.",
-    "source_pdf": "doc/2004_green_IA3-an-Aspartic-Proteinase-Inhibitor-from-Saccharomyces-cerevisiae-Is-Intrinsically-Unstructured-in-Solution.pdf",
+    "citation": "Green, T.B., Ganesh, O., Perry, K., Smith, L., Phylip, L.H., Logan, T.M., Hagen, S.J., Dunn, B.M. & Edison, A.S. (2004). IA₃, an Aspartic Proteinase Inhibitor from Saccharomyces cerevisiae, Is Intrinsically Unstructured in Solution. Biochemistry 43, 4071-4081.",
+    "doi": "10.1021/bi034823n",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Far-UV CD data were collected on an Aviv-202 circular dichroism spectrometer. IA3 (~6 microM) was dissolved in deionized H2O, and the cell path length, scan speed, and resolution were 1 mm, 0.5 nm/s, and 0.1 nm, respectively. To monitor temperature-dependent structural changes, CD data were collected at 5, 15, 25, 45, and 55 C. ... Trifluoroethanol (TFE) was added in 5% increments to ~30 microM IA3 in water. To keep the concentration of IA3 constant, a new sample was used for each TFE point using the same parameters described above.' Fig. 3 legend: '(A) CD spectra of IA3 as a function of TFE concentration (0-45%) at 25 C.'",
     "sequence_note": "Not printed. UniProt P01094 (68 aa), verified at all 43 residues labelled in main Fig. 4A; the construct also carries a C-terminal Leu-Glu-(His)6 tag that the stored sequence omits.",
@@ -11227,8 +11227,8 @@
     "n_data_rows": 9
   },
   "2016_aleksis_biochimie123": {
-    "citation": "Aleksis, R., Jaudzems, K., Muceniece, R. & Liepinsh, E. (2016). Lunasin is a redox sensitive intrinsically disordered peptide with two transiently populated alpha-helical regions. Biochimie 123, 23-31.",
-    "source_pdf": "doc/2016_aleksis_Lunasin-is-a-redox-sensitive-intrinsically-disordered-peptide-with-two-transiently-populated-alpha-helical-regions.pdf",
+    "citation": "Aleksis, R., Jaudzems, K., Muceniece, R. & Liepinsh, E. (2016). Lunasin is a redox sensitive intrinsically disordered peptide with two transiently populated α-helical regions. Peptides 85, 56-62.",
+    "doi": "10.1016/j.peptides.2016.09.006",
     "conditions_verified_against_source": true,
     "conditions_quote": "'The amino acid sequences of the recombinant peptides are SKWQHQQDSCRKQLQGVNLTPCEKHIMEKIQGRGDDDDDDDDD and GVNLTPCEKHIMEKIQGRGDDDDDDDDD for the full length lunasin and truncated form, respectively.' '... exchanged into NMR buffer (10 mM Citric acid, 10 mM sodium phosphate pH 3.5, 0.03 % NaN3 or 20 mM sodium phosphate pH 6.5, 1x protease inhibitor cocktail ..., 0.03 % NaN3)'. 'The reduced peptide was obtained by adding DTT to a final concentration of 2 mM.' 'All data were acquired with peptide concentrations of 0.1-0.15 mg/mL in the same solution conditions as NMR samples ... CD spectra were collected at 298 K using a quartz cuvette with path length of 1 mm.' Fig. 2 legend: '(A) CD spectra of oxidized lunasin at pH 3.5 (blue), reduced lunasin at pH 3.5 (green), oxidized lunasin at pH 6.5 (red) and reduced lunasin at pH 6.5 (purple).'",
     "sequence_note": "Printed in Methods 2.1; every residue labelled in the Fig. 2D HSQC agrees.",
@@ -11240,8 +11240,8 @@
     "n_data_rows": 2
   },
   "unscorable/2016_aleksis_biochimie123_oxidized": {
-    "citation": "Aleksis, R., Jaudzems, K., Muceniece, R. & Liepinsh, E. (2016). Lunasin is a redox sensitive intrinsically disordered peptide with two transiently populated alpha-helical regions. Biochimie 123, 23-31.",
-    "source_pdf": "doc/2016_aleksis_Lunasin-is-a-redox-sensitive-intrinsically-disordered-peptide-with-two-transiently-populated-alpha-helical-regions.pdf",
+    "citation": "Aleksis, R., Jaudzems, K., Muceniece, R. & Liepinsh, E. (2016). Lunasin is a redox sensitive intrinsically disordered peptide with two transiently populated α-helical regions. Peptides 85, 56-62.",
+    "doi": "10.1016/j.peptides.2016.09.006",
     "conditions_verified_against_source": true,
     "conditions_quote": "'The amino acid sequences of the recombinant peptides are SKWQHQQDSCRKQLQGVNLTPCEKHIMEKIQGRGDDDDDDDDD and GVNLTPCEKHIMEKIQGRGDDDDDDDDD for the full length lunasin and truncated form, respectively.' '... exchanged into NMR buffer (10 mM Citric acid, 10 mM sodium phosphate pH 3.5, 0.03 % NaN3 or 20 mM sodium phosphate pH 6.5, 1x protease inhibitor cocktail ..., 0.03 % NaN3)'. 'The reduced peptide was obtained by adding DTT to a final concentration of 2 mM.' 'All data were acquired with peptide concentrations of 0.1-0.15 mg/mL in the same solution conditions as NMR samples ... CD spectra were collected at 298 K using a quartz cuvette with path length of 1 mm.' Fig. 2 legend: '(A) CD spectra of oxidized lunasin at pH 3.5 (blue), reduced lunasin at pH 3.5 (green), oxidized lunasin at pH 6.5 (red) and reduced lunasin at pH 6.5 (purple).'",
     "sequence_note": "Printed in Methods 2.1; every residue labelled in the Fig. 2D HSQC agrees.",
@@ -11254,8 +11254,8 @@
     "n_data_rows": 2
   },
   "2008_barua_peds21": {
-    "citation": "Barua, B., Lin, J.C., Williams, V.D., Kummler, P., Neidigh, J.W. & Andersen, N.H. (2008). The Trp-cage: optimizing the stability of a globular miniprotein. Protein Engineering, Design and Selection 21, 171-185.",
-    "source_pdf": "doc/2008_barua_The-Trp-cage-optimizing-the-stability-of-a-globular-miniprotein.pdf",
+    "citation": "Barua, B., Lin, J.C., Williams, V.D., Kummler, P., Neidigh, J.W. & Andersen, N.H. (2008). The Trp-cage: optimizing the stability of a globular miniprotein. Protein Engineering Design and Selection 21, 171-185.",
+    "doi": "10.1093/protein/gzm082",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Stock peptide solutions for CD experiments were prepared in 10 mM phosphate buffer at the appropriate pH. ... CD samples with concentrations of 20-30 microM were prepared by dilution of the stock solution. Spectra were recorded on a Jasco J715 instrument in cells with a path-length of 0.1 cm.' 'CD melts are presented as plots of mean residue molar ellipticity at 222.5-223.6 nm ([theta]223) versus temperature.' Fig. 5 legend: '(a) CD-monitored pH titration of fold stability for TC5a at 25 C ... (b) Structure melting monitored at the 223 nm CD minimum; the unfolded baseline assumed for calculating fraction folded values (see Methods) is also given. The systems illustrated, in order of increasing stability, are: L7A-TC10b, TC5a at pH 2.5, TC5a at pH 7 and TC10b.'",
     "sequence_note": "Table I prints the sequences; TC5a = NLFIQWLKDGGPSSGRPPPS and TC10b = DAYAQWLKDGGPSSGRPPPS, both 20-mers of the TC5b (2002_neidigh_nsb9) series.",
@@ -11267,8 +11267,8 @@
     "n_data_rows": 46
   },
   "2018_bugge_structure26_rst": {
-    "citation": "Bugge, K., Staby, L., Kemplen, K.R., O'Shea, C., Bendsen, S.K., Jensen, M.K., Olsen, J.G., Skriver, K. & Kragelund, B.B. (2018). Structure of radical-induced cell death1 hub domain reveals a common alpha-alpha scaffold for disorder in transcriptional networks. Structure 26, 734-746.",
-    "source_pdf": "doc/2018_bugge_Structure-of-Radical-Induced-Cell-Death1-Hub-Domain-Reveals-a-Common-alpha-alpha-Scaffold-for-Disorder-in-Transcriptional-Networks.pdf",
+    "citation": "Bugge, K., Staby, L., Kemplen, K.R., O'Shea, C., Bendsen, S.K., Jensen, M.K., Olsen, J.G., Skriver, K. & Kragelund, B.B. (2018). Structure of Radical-Induced Cell Death1 Hub Domain Reveals a Common αα-Scaffold for Disorder in Transcriptional Networks. Structure 26, 734-746.e7.",
+    "doi": "10.1016/j.str.2018.03.013",
     "conditions_verified_against_source": true,
     "conditions_quote": "'Far-UV CD spectra of RCD1-RST499-572 and RCD1-RST487-589 were recorded on a Jasco 810 spectropolarimeter in the range from 190-250 nm at 25 C. Samples contained 15 microM protein in 10 mM Na2HPO4/NaH2PO4 (pH 7.0). ... a quartz cuvette with a 1 mm path length ... All spectra were smoothed by applying a Fast Fourier Transform filter (Jasco software). Helicity was calculated from q222nm as described (Rohl and Baldwin, 1997).' Results: 'The far-UV CD spectra showed comparable helicity for the two variants (36 and 41 helical residues for RCD1-RST499-572 and RCD1-RST487-589, respectively) (Figure 1B)'.",
     "sequence_note": "Construct boundaries from the paper; residues from UniProt Q8RY59, verified at M541, R551, R560 and I563 through the paper's own mutants, and by 487-589 being the protein's C-terminus.",
@@ -11280,8 +11280,8 @@
     "n_data_rows": 2
   },
   "unscorable/2026_hughes_si_s1_replot": {
-    "citation": "Hughes, R.M. et al. (2026). Supplementary material (Figure S1), re-plotting Garcia-Garcia, C. & Draper, D.E. (2003).",
-    "source_pdf": "doc/2026_hughes_supplement.pdf",
+    "citation": "Hughes, R.G., Li, K., Gleich, A., Oas, T.G. & Schmidler, S.C. (2026). The effect of osmolytes on peptide helicity: Experiments and predictions. Protein Science 35, e70424. Supplementary Figure S1, re-plotting Garcia-Garcia, C. & Draper, D.E. (2003).",
+    "doi": "10.1002/pro.70424",
     "conditions_verified_against_source": true,
     "conditions_quote": "Fig. S1 caption: 'The observed helicity vs. temperature data for the peptide MDAQTRRRERRAEKQAQWKAAN in various [TMAO] from the previous study of Garcia-Garcia and Draper (Garcia-Garcia and Draper, 2003). The curves are the predictions for these conditions and sequence by the model described in the manuscript.' The supplement states no buffer, pH, salt or concentration for this dataset.",
     "sequence_note": "Printed in the Fig. S1 caption; the peptide is in no other corpus set.",
