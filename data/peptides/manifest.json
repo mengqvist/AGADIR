@@ -1032,7 +1032,8 @@
     "why_it_matters": "The corpus's only Cys-terminated helices: an ionising Cys at the N-terminus (four designs: plain, Gly-Gly flank, Pro at N1, capping box + hydrophobic staple) and at the C-terminus (HC). It tests the Lacroix 1998 Cys N-cap rule (charged Cys 1 kcal/mol more favourable, which Lacroix et al. took from this paper) and the end-charge law on a thiolate, with an Ac/Am host whose only other charges are three Arg.",
     "flags_note": "digitised; seeded; printed; hh_plateau = a Henderson-Hasselbalch plateau (Table 3), stored at pH 4.0 or 10.0, 2.4-3.7 units from the fitted pKa, so equal to the value at that pH within 0.5 %; hh_limit = not scored (25 C plateaus, which the figures already carry; and CH, see validation); thiol_SH / thiol_S- = the plateau's thiol state; fig4_only_point = a CH point that only Fig. 4 shows; aromatic_cd = CAP-CH's Phe, Table 3 footnote b: 'Values not corrected for the aromatic contribution to the CD signal at 222 nm of the phenylalanine residue, which results in an underestimation of helical content.'",
     "values_note": "Figure rows: -[theta]222 in deg cm2 dmol-1 (axis '-[Theta]222 x 10^-3'), abscissa rounded to 0.05 pH. Table 3 rows: helix percent as printed ('corrected for the temperature and the chain-length dependence of the CD signal').",
-    "error_note": "Table 3: 'The error in the determination of helical content resulting from uncertainty in concentration determination is estimated to be about 5%.' Digitisation about +-0.05 x 10^3."
+    "error_note": "Table 3: 'The error in the determination of helical content resulting from uncertainty in concentration determination is estimated to be about 5%.' Digitisation about +-0.05 x 10^3.",
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 3's three NMR titrations are in nmr/1995_kortemme_jmb253_fig3 (38 points, both peptide concentrations) and Table 4's five apparent pKa values in unscorable/1995_kortemme_jmb253_table4_pka."
   },
   "2024_zavrtanik_jmb436": {
     "citation": "Zavrtanik, U., Medved, T., Purič, S., Vranken, W., Lah, J. & Hadži, S. (2024). Leucine motifs stabilize residual helical structure in disordered proteins. Journal of Molecular Biology 436, 168444.",
@@ -12625,5 +12626,48 @@
     "not_stored": "The 40 % TFE-d3 and 6 M urea media of Methods (c): the paper prints no shift table or figure for either, only the statement that random-coil shifts in 6 M urea are essentially identical to the unstructured heptapeptide's. Figs 1 and 3 (H-exchange kinetics) stay unread - their fitted helix contents are already in the parent set.",
     "guard_conversion": "nmr/ - not scored.",
     "n_data_rows": 26
+  },
+  "nmr/1995_kortemme_jmb253_fig3": {
+    "citation": "Kortemme, T. & Creighton, T.E. (1995). Ionisation of cysteine residues at the termini of model α-helical peptides. Relevance to unusual thiol pK_a values in proteins of the thioredoxin family. Journal of Molecular Biology 253, 799-812.",
+    "source_pdf": "doc/1995_kortemme_Ionisation-of-cysteine-residues-at-the-termini-of-model-alpha-helical-peptides.pdf",
+    "source_table": "Fig. 3 (p. 7): (a) CysCbH, (b) CysCaH and (c) acetyl-methyl shifts of peptide CH against pH, at both peptide concentrations.",
+    "transcription_method": "reasoning/evidence/scripts/n560_kortemme_fig3.py - 400 dpi render (the page is a 3360 x 8367 one-bit scan, so that is near native), markers() run twice per panel with and without fill_holes to separate the open 0.2 mM squares from the filled 2 mM ones.",
+    "validation": "Three independent checks. (1) The pH grid recovered from the three panels agrees to better than 0.02 (5.91/5.92, 6.31, 6.47, 6.56, 6.93, 7.11, 7.40, 7.75, 7.97, 8.15, 8.35, 8.82, 9.00, 9.18, 9.88), and panel (b)'s pH values are a subset of it. (2) The fill test finds no open squares in panel (b) and fewer points, which is what the text says: 'The resonances of the CysCa proton could not be followed over the entire pH range because of signal overlap, nor for the lower concentration sample because of the low intensity of the signal.' (3) A Henderson-Hasselbalch fit to the digitised points alone returns pKa 7.62, 7.63 and 7.71, against Table 4's printed 7.60, 7.68 and 7.62.",
+    "caps": "Ac- and -NH2 (Table 1).",
+    "n_peptides": 1,
+    "temperature_C": 25.0,
+    "ionic_strength_derivation": "DERIVED per row from Fig. 3's OWN solution: buffer_I(pH, phosphate=0.003). The CD measurements' 1 mM each phosphate/borate/citrate, 0.1 mM EDTA and 0 or 1 M KCl belong to a different experiment.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 38,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 3 legend: 'pH dependence of the chemical shifts of the CysCb protons (a), the CysCa protons (b) and the methyl protons of the acetyl group (c) in the peptide CH. Conditions were 25 C, 3 mM potassium phosphate, 10% (v/v) 2H2O, and a peptide concentration of 0.2 mM (open squares) or 2 mM (filled squares). Lines represent the fit to one apparent pKa value using the Henderson-Hasselbalch equation. A single curve was fitted to the data from the measurements at the two different concentrations.'",
+    "conversion_quote": "Text: 'Data points obtained from samples with tenfold different concentrations (0.2 and 2 mM) could be fitted to the same single ionisation transition, indicating that helix formation was not produced by aggregation.'",
+    "conversion_note": "Stored as measured shifts in ppm. Table 4 notes the NMR pKa values are 'Not corrected for isotope effects'.",
+    "flags_note": "digitised; which concentration each point belongs to; the two coincident points; the phosphate-only solution; the digitised pH.",
+    "why_it_matters": "The corpus already has this ionisation by CD, where it appears as helix content against pH. Here it is the same transition seen at the atom that carries the charge, which separates 'the helix changed' from 'the thiol ionised' - and the two concentrations make the no-aggregation control part of the data rather than an assertion in the text.",
+    "not_stored": "Nothing else of Fig. 3.",
+    "guard_conversion": "nmr/ - not scored.",
+    "n_data_rows": 38
+  },
+  "unscorable/1995_kortemme_jmb253_table4_pka": {
+    "citation": "Kortemme, T. & Creighton, T.E. (1995). Ionisation of cysteine residues at the termini of model α-helical peptides. Relevance to unusual thiol pK_a values in proteins of the thioredoxin family. Journal of Molecular Biology 253, 799-812.",
+    "source_pdf": "doc/1995_kortemme_Ionisation-of-cysteine-residues-at-the-termini-of-model-alpha-helical-peptides.pdf",
+    "source_table": "Table 4, 'Apparent pKa values of the cysteine thiol group in the peptide CH obtained from different probes at 25 C' - all five probes.",
+    "reason_unscorable": "A fitted ionisation constant, not an ellipticity or a helix content.",
+    "transcription_method": "Printed; read from the text layer and checked against a page render.",
+    "validation": "The three NMR values are the ones a Henderson-Hasselbalch fit to the digitised Fig. 3 points reproduces (7.62, 7.63, 7.71 against 7.60, 7.68, 7.62); the [theta]222 value belongs to the Fig. 2 titration already in the corpus.",
+    "caps": "Ac- and -NH2.",
+    "n_peptides": 1,
+    "temperature_C": 25.0,
+    "n_printed_rows": 5,
+    "n_digitised_rows": 0,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Table 4 title: 'Apparent pKa values of the cysteine thiol group in the peptide CH obtained from different probes at 25 C'. Footnote: 'Errors in brackets are the ones given by the fitting. An additional error of 0.03 is estimated to arise from the pH determination and must be considered in the comparison of values obtained by different methods, but not for comparison of the NMR data with each other, since they were determined simultaneously.'",
+    "conversion_note": "Stored as printed, unit 'pKa'. The corpus's only other pKa rows (pKa_alpha_amino in 1993_chakrabartty_pnas90) leave the unit empty; write_set requires one, so these carry it.",
+    "flags_note": "the probe; the printed fitting error; the isotope-effect caveat; and that the ionic strength is left EMPTY because the five probes do not share one solution.",
+    "why_it_matters": "Five independent measurements of the same quantity - how much a helix N terminus shifts a thiol pKa - two of them optical and three magnetic. A model that gets pH-dependent helicity from charges has to reproduce this shift, and the spread between probes (0.11) is the honest error bar on it.",
+    "not_stored": "Nothing else of Table 4.",
+    "guard_conversion": "unscorable/ - not scored (a fitted pKa).",
+    "n_data_rows": 5
   }
 }
