@@ -3433,14 +3433,15 @@
     "doi": "10.1016/s0021-9258(19)49413-1",
     "conditions_quote": "Methods: 'Buffers used for sample preparation under aqueous conditions consisted of 10 mM sodium phosphate and 10 mM sodium chloride, pH 7.0.' Fig. 1: 'Circular dichroism spectra of peptides in aqueous buffer, pH 7.0 (a), 90% TFE, pH 7.0 (b), and 100 mM SDS, pH 7.0 (c). Spectra were recorded at 25 C ... Peptide concentration was 30 uM for each peptide sample.' Text: 'peptides ALA and AAA are able to form partially helical structure, whereas both peptides ALG and AGA remain essentially random under the same conditions.'",
     "conditions_verified_against_source": true,
-    "source_table": "Fig. 1a at 222 nm (25 C, pH 7.0); TFE/SDS panels not stored.",
+    "source_table": "Fig. 1a at 222 nm (25 C, pH 7.0).",
     "sequence_note": "Table I primary sequences (300-dpi render): ALA SKSKALAALAWALAKSKSKS, AAA SKSKAAAAAAWAAAKSKSKS, AGA SKSKAGAAGAWAGAKSKSKS, ALG SKSKALGALGWALGKSKSKS (termini free as in Li & Deber 1992).",
     "conversion_quote": "None applied; stored theta converts on the common frame (Scholtz with T).",
     "ionic_strength_derivation": "10 mM sodium phosphate + 10 mM NaCl, pH 7.0 (buffer_I) = 0.0277 M.",
     "transcription_method": "extract_n370_tables.li1993 docstring.",
     "validation": "ALG reads +0.4 (+-0.5) vs the 1992 Table's -0.74 for the same sequence (agrees within the read); ALA reads -6.05 vs the 1992 Table's -10.2 for the same sequence and buffer (same lab): a 4.2e3 (~13-point) re-measurement difference, recorded, both kept.",
     "why_it_matters": "A same-lab repeat of Li & Deber 1992's 3A host that disagrees by ~13 points, and an all-Ala (AAA) segment that is less helical than the Leu-containing ALA in water.",
-    "n_data_rows": 4
+    "n_data_rows": 4,
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 1b (90 % TFE) and Fig. 1c (100 mM SDS) are digitised into unscorable/1993_li_jbc268_fig1bc. Still not stored: Fig. 2, the vesicle suspensions, which the paper itself declines to read quantitatively, and Fig. 3's dye leakage."
   },
   "1993_merutka_biochem32": {
     "citation": "Merutka, G., Morikis, D., Brüschweiler, R. & Wright, P.E. (1993). NMR evidence for multiple conformations in a highly helical model peptide. Biochemistry 32, 13089-13097.",
@@ -12382,5 +12383,29 @@
     "not_stored": "The fitted curve through the markers; the concentration series (10-1000 uM in water, 20 % and 40 % TFE, 'not shown'); the NMR assignments in 20 % TFE and the ultracentrifugation and cross-linking data (not helicity).",
     "guard_conversion": "unscorable/ - not scored (cosolvent).",
     "n_data_rows": 9
+  },
+  "unscorable/1993_li_jbc268_fig1bc": {
+    "citation": "Li, S.C. & Deber, C.M. (1993). Peptide environment specifies conformation. Helicity of hydrophobic segments compared in aqueous, organic, and membrane environments. Journal of Biological Chemistry 268, 22975-22978.",
+    "source_pdf": "doc/1993_li_Peptide-environment-specifies-conformation-Helicity-of-hydrophobic-segments-compared-in-aqueous-organic-and-membrane-environments.pdf",
+    "source_table": "Fig. 1b (90 % TFE) and Fig. 1c (100 mM SDS), p. 22976, read at 222 nm.",
+    "reason_unscorable": "90 % TFE (cosolvent) and 100 mM SDS (micelle-bound peptide); neither is represented by the model. Panel a of the same figure is the corpus' main set 1993_li_jbc268.",
+    "transcription_method": "600 dpi render (pymupdf, p. 22976, clip Rect(300,420,580,545)) covering all three panels; each trace read as a dark run in the 222 nm column, with the label leaders traced on a magnified crop to assign the peptides.",
+    "validation": "Panel a is already in the corpus, so it calibrates the other two: read with this geometry its four traces give -5.66, -5.03, -6.69 and -0.18, and a single +0.63 offset turns them into the stored -6.05, -5.03 and +0.4 (two traces coincide) to within 0.05. The same offset is applied to panels b and c. Two further checks from the paper's own words: the SDS order 'ALA > ALG - AAA > AGA' matches the assignment stored here, and AGA's TFE value is 29 % below the band against the text's '25 % less helical'.",
+    "caps": "Free termini, as the parent set (Li & Deber 1992).",
+    "n_peptides": 4,
+    "pH": 7.0,
+    "temperature_C": 25.0,
+    "ionic_strength_derivation": "SDS rows: 10 mM sodium phosphate + 10 mM NaCl, pH 7.0 = 0.0277 M (buffer_I), the buffer the Methods say the SDS solutions were made in; the 100 mM SDS itself is NOT counted. TFE rows: left empty - the paper states the buffer for the aqueous and SDS samples only, and the 90 % TFE sample's composition is never given. Nothing is carried over from the aqueous panel.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 8,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 1 legend: 'Circular dichroism spectra of peptides in aqueous buffer, pH 7.0 (a), 90% TFE, pH 7.0 (b), and 100 mM SDS, pH 7.0 (c). Spectra were recorded at 25 C.' Methods: 'Buffers used for sample preparation under aqueous conditions consisted of 10 mM sodium phosphate and 10 mM sodium chloride, pH 7.0. Sodium dodecyl sulfate (SDS) solutions were prepared in the same buffer.'",
+    "conversion_quote": "'taking ellipticity at 222 nm to represent peptide helicity' - the paper converts nothing, and neither does this set.",
+    "conversion_note": "Stored as -[theta]222 in deg cm2 dmol-1, the same quantity as the parent set.",
+    "flags_note": "digitised; the cosolvent or micelle in every row; the empty ionic strength of the TFE rows and its reason; the shared value of the three TFE traces that coincide.",
+    "why_it_matters": "The same four peptides the corpus already holds in water, measured in two other environments, which is what makes this paper a test rather than four more numbers: in water all four are near-coil (AGA and ALG actually positive at 222 nm), in 90 % TFE three of them reach the same high helicity and only AGA lags, and in SDS the order follows hydrophobicity (ALA > ALG ~ AAA > AGA) and CONTRADICTS both the aqueous order and the Chou-Fasman propensity order. A propensity-based re-implementation should reproduce the aqueous panel and cannot be expected to reproduce the SDS one; storing both with that label is the point.",
+    "not_stored": "Fig. 2 (CD in 2 mM egg PG and egg PA vesicle suspensions): the paper disclaims a quantitative reading of it - 'possible environmental heterogeneity prevents quantitative comparison of their conformations' - and gives only the order ALA > AAA > ALG > AGA. Also Fig. 3 (dye leakage) and the Trp fluorescence, neither a helicity measurement.",
+    "guard_conversion": "unscorable/ - not scored (cosolvent and micelle).",
+    "n_data_rows": 8
   }
 }
