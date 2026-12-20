@@ -11294,7 +11294,7 @@
   },
   "1998_myers_protsci7_si": {
     "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T₁. Protein Science 7, 383-388. Supporting Information.",
-    "source_pdf": "doc/1998_myers_supplement.doc",
+    "doi": "10.1002/pro.5560070219",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Table 1: 'Measured Helical Contents (-[theta]222 values) of all Peptides'; footnote a: 'Mean residue ellipticity at 222 nm, calculated from measured CD signal as described in Materials and Methods. The units of mean residue ellipticity are deg cm2 dmol-1. Each measurement was made in triplicate at 0 C in a buffer consisting of 1 mM potassium phosphate, 1 mM potassium citrate, and 1 mM potassium borate at either pH 2.5 or 7.0.' Parent Methods: 'Each 1-mL sample contained 30 uM peptide in CD buffer ... in a 0.5-cm pathlength cuvette, maintained at 0 C'.",
     "sequence_note": "'S S D V S T A Q A A A Y K L H E D' (RNase T1 13-29; the underlined Ala 23 replaces Gly); 'the N and C termini are blocked with acetyl and carboxamide groups'; guest at residue 21 (peptide position 9).",
@@ -11310,7 +11310,7 @@
   },
   "unscorable/1998_myers_protsci7_si": {
     "citation": "Myers, J.K., Pace, C.N. & Scholtz, J.M. (1998). Trifluoroethanol effects on helix propensity and electrostatic interactions in the helical peptide from ribonuclease T₁. Protein Science 7, 383-388. Supporting Information.",
-    "source_pdf": "doc/1998_myers_supplement.doc",
+    "doi": "10.1002/pro.5560070219",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Table 1: 'Measured Helical Contents (-[theta]222 values) of all Peptides'; footnote a: 'Mean residue ellipticity at 222 nm, calculated from measured CD signal as described in Materials and Methods. The units of mean residue ellipticity are deg cm2 dmol-1. Each measurement was made in triplicate at 0 C in a buffer consisting of 1 mM potassium phosphate, 1 mM potassium citrate, and 1 mM potassium borate at either pH 2.5 or 7.0.' Parent Methods: 'Each 1-mL sample contained 30 uM peptide in CD buffer ... in a 0.5-cm pathlength cuvette, maintained at 0 C'.",
     "sequence_note": "'S S D V S T A Q A A A Y K L H E D' (RNase T1 13-29; the underlined Ala 23 replaces Gly); 'the N and C termini are blocked with acetyl and carboxamide groups'; guest at residue 21 (peptide position 9).",
@@ -11326,7 +11326,7 @@
   },
   "unscorable/2019_wu_chembiochem_si": {
     "citation": "Wu, P.-Y., Chen, C.-Y., Li, J.-H., Lin, J.-K., Chen, T.-H., Huang, S.-J., Huang, S.-L. & Cheng, R.P. (2019). Effects of Arginine Deimination and Citrulline Side-Chain Length on Peptide Secondary Structure Formation. ChemBioChem 20, 2118-2124. Supporting Information.",
-    "source_pdf": "doc/2019_wu_supplement.pdf",
+    "doi": "10.1002/cbic.201900231",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Table S1: 'CD signal at 222 nm and fraction helix (fhelix) of Ala-based peptides KXaa9 and KXaa14'. SI Circular Dichroism Spectroscopy: 'appropriate amounts of peptide stock solution was added to pH 7 buffer (1 mM citrate, 1 mM borate, and 1 mM phosphate with 1 M NaCl) to give a peptide concentration around 80 uM. The CD signal at 222 nm was measured at 0 oC ... using a 1 mm pathlength cell.'",
     "sequence_note": "Table 1: 'KXaa9 Ac Tyr Gly Gly Lys (Ala)4 Xaa (Ala Ala Ala Ala Lys)2 NH2; KXaa14 Ac Tyr Gly Gly (Lys Ala Ala Ala Ala)2 Xaa (Ala)4 Lys NH2'; Xaa = Aup, Aub, Cit, Auh.",
@@ -11342,7 +11342,7 @@
   },
   "unscorable/2006_wang_biopolymers83_si": {
     "citation": "Wang, M., Shan, L. & Wang, J. (2006). Two peptide fragments G55–I72 and K97–A109 from staphylococcal nuclease exhibit different behaviors in conformational preferences for helix formation. Biopolymers 83, 268-279. Supporting Information.",
-    "source_pdf": "doc/2006_wang_supplement.doc",
+    "doi": "10.1002/bip.20558",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Table 1: 'The CDPro derived secondary structure content of SNase-alpha1 and SNase-alpha2 in both H2O and TFE-H2O mixture' (columns TFE % (v/v), Helix, Strand, Turn, Unrd). Parent Methods supply pH 5.0 and the temperature; the SI prints neither.",
     "sequence_note": "SNase-alpha1 GPEASAFTKKMVENAKKI (G55-I72), SNase-alpha2 KMVNEALVRQGLA (K97-A109); free termini. nmr/ positions are 1-based in each sequence (flags give SNase numbering).",
@@ -11358,7 +11358,7 @@
   },
   "unscorable/2004_job_angew43_si": {
     "citation": "Job, G.E., Heitmann, B., Kennedy, R.J., Walker, S.M. & Kemp, D.S. (2004). Calibrated Calculation of Polyalanine Fractional Helicities from Circular Dichroism Ellipticities. Angewandte Chemie International Edition 43, 5649-5651. Supporting Information.",
-    "source_pdf": "doc/2004_job_supplement.pdf",
+    "doi": "10.1002/anie.200460536",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI: 'At 201 nm, at 2 oC in water, values of pairs of n and [theta_Molar]lambda,n are, in units of 10-3deg cm2 dm-1: 9, -254.3; 10, -255.6; ...'; 'The following averaged 1HN chemical shifts are observed in water at 2 oC'; 'For this series, the average values of FHNHi are'; 'An optimal pH for NH -> ND exchange for all alanine NH resonances was found to lie in the range of 4.5-4.8'.",
     "sequence_note": "Figure 1b: 'Ac-Trp-Lys5-Inp2-tL-bAspHel-Ala_n-beta-tL-Inp2-Lys5-NH2, n = 4-11; n = 12-24, n even. Only residues of the blue Ala_n core are helical.' SI series 3: 'Ac-bAspHel-Ala_n-beta-Acc-Lys2-Trp-NH2, n even, 8-16' (Acc = trans-4-aminocyclohexanecarboxylic acid).",
@@ -11374,7 +11374,7 @@
   },
   "unscorable/2008_davis_biopolymers90_si": {
     "citation": "Davis, R.B., Jr. & Lecomte, J.T.J. (2008). Structural propensities in the heme binding region of apocytochrome b₅. I. Free peptides. Peptide Science 90, 544-555. Supporting Information.",
-    "source_pdf": "doc/2008_davis_supplement.doc",
+    "doi": "10.1002/bip.20996",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI: 'FIGURE S1 Far-UV CD spectra of BLP-42 in various water/TFE mixtures. Spectra were collected at 5 C with sample concentrations of 30 uM.' Parent Methods: 'CD spectra were collected at a pH of ~5 ... The temperature was set at 5C ... Samples were prepared by mixing of unbuffered aqueous peptide solutions at pH 3.5 with 80% TFE peptide solutions of equal peptide concentration.'",
     "sequence_note": "Fig. 3 alignment (rat microsomal cyt b5): BLP-42 = Leu32-Thr73, BLP-21N = Leu32-Gly52, BLP-22C = Gly52-Thr73, D60R and N57P variants of BLP-22C (render-checked). 'Polyamide linker-polyethyleneglycol-polystyrene (PAL-PEG-PS) resin was used, resulting in C-terminally amidated peptides.' N-terminus not stated.",
@@ -11390,7 +11390,7 @@
   },
   "nmr/2004_cao_protsci13_si": {
     "citation": "Cao, W., Bracken, C., Kallenbach, N.R. & Lu, M. (2004). Helix formation and the unfolded state of a 52-residue helical protein. Protein Science 13, 177-189. Supporting Information.",
-    "source_pdf": "doc/2004_cao_supplement.pdf",
+    "doi": "10.1110/ps.03383004",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Tables 1-3: '1H, 15N and 13C chemical shifts for Ala-14 at -5 C / 15 C / 40 C'; Table 1 footnote '* 50mM Sodium Phosphate, pH 5.8.'; Table 4: '3JHNHa of Ala-14 at -5 C, 15 C and 40 C'. Parent Methods: 'sample buffer (50 mM sodium phosphate at pH 5.8, 0.05% sodium azide in 90% H2O/10% D2O) ... Protein concentrations were approximately 6 mg/mL.'",
     "sequence_note": "Ala-14 (Fig. 1A): SSNAKADQASSDAQTANAKADQASNDANAARSDAQAAKDDAARANQRADNAA (52).",
@@ -11405,7 +11405,7 @@
   },
   "nmr/1999_padmanabhan_protsci8_si": {
     "citation": "Padmanabhan, S., Jiménez, M.A. & Rico, M. (1999). Folding propensities of synthetic peptide fragments covering the entire sequence of phage 434 Cro protein. Protein Science 8, 1675-1688. Supporting Information.",
-    "source_pdf": "doc/1999_padmanabhan_supplement.doc",
+    "doi": "10.1110/ps.8.8.1675",
     "conditions_verified_against_source": true,
     "conditions_quote": "Appendix table titles, e.g. 'Table 1A. 1H NMR Chemical Shifts (relative to TSP) of Peptide 1Cro in 9:1 H2O:2H2O, pH 6.0 (25 mM KH2PO4), 100 mM KCl, 1mM DTT, 0.01% NaN3, 2 C.'; 'Table 2A ... in 40% TFE-d3, pH 6.0 ...'; 'Table 3A ... in 7M Urea, 10% 2H2O, pH 6.0 ...'.",
     "sequence_note": "Table 1: 1Cro MQTLSERLKKRRIALKY*-amide, 2Cro Y*KMTQTELATKAGVK-amide, 3Cro Y*KQQSIQLIEAGVTKR-amide, 4Cro TKRPRFLY*EIAMALNS*D, 5Cro AMALNCDPVWLQYGTKRGKA-amide (434 Cro 1-16, 16-29, 29-43, 42-57, 51-70; Y* non-native; in 4Cro Y* replaces F and S* replaces C). Free N-termini.",
@@ -11419,7 +11419,7 @@
   },
   "unscorable/1999_padmanabhan_protsci8_si_nmr": {
     "citation": "Padmanabhan, S., Jiménez, M.A. & Rico, M. (1999). Folding propensities of synthetic peptide fragments covering the entire sequence of phage 434 Cro protein. Protein Science 8, 1675-1688. Supporting Information.",
-    "source_pdf": "doc/1999_padmanabhan_supplement.doc",
+    "doi": "10.1110/ps.8.8.1675",
     "conditions_verified_against_source": true,
     "conditions_quote": "Appendix table titles, e.g. 'Table 1A. 1H NMR Chemical Shifts (relative to TSP) of Peptide 1Cro in 9:1 H2O:2H2O, pH 6.0 (25 mM KH2PO4), 100 mM KCl, 1mM DTT, 0.01% NaN3, 2 C.'; 'Table 2A ... in 40% TFE-d3, pH 6.0 ...'; 'Table 3A ... in 7M Urea, 10% 2H2O, pH 6.0 ...'.",
     "sequence_note": "Table 1: 1Cro MQTLSERLKKRRIALKY*-amide, 2Cro Y*KMTQTELATKAGVK-amide, 3Cro Y*KQQSIQLIEAGVTKR-amide, 4Cro TKRPRFLY*EIAMALNS*D, 5Cro AMALNCDPVWLQYGTKRGKA-amide (434 Cro 1-16, 16-29, 29-43, 42-57, 51-70; Y* non-native; in 4Cro Y* replaces F and S* replaces C). Free N-termini.",
@@ -11434,7 +11434,7 @@
   },
   "nmr/1995_viguera_biochem34_si": {
     "citation": "Viguera, A.R. & Serrano, L. (1995). Side-chain interactions between sulfur-containing amino acids and phenylalanine in α-helices. Biochemistry 34, 8771-8779. Supporting Information.",
-    "source_pdf": "doc/1995_viguera_supplement_2.pdf",
+    "doi": "10.1021/bi00027a028",
     "conditions_verified_against_source": true,
     "conditions_quote": "Supplement: 'Supplementary material for microfilm edition. Table 1. Chemical shifts of the proton resonances in the FC peptide at 5oC, 1mM and pH3.0.' (Tables 2-4 the same for FM, CF, MF). Main Methods: 'Single scans ... were obtained at a temperature of 278 K'.",
     "sequence_note": "Main Table 1 hosts (stored CD set): FC YGGSAAEAFAKACAR, FM YGGSAAEAFAKAMAR, CF YGGSAAEACAKAFAR, MF YGGSAAEAMAKAFAR; the supplement's residue labels match these positions.",
@@ -11448,7 +11448,7 @@
   },
   "nmr/2017_partidahanon_biopolymers_si": {
     "citation": "Partida-Hanon, A., Treviño, M.A., Mompeán, M., Jiménez, M.Á. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers 107, e23039. Supporting Information.",
-    "source_pdf": "doc/2017_partida-hanon_supplement.docx",
+    "doi": "10.1002/bip.23039",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI table titles, e.g. 'Table S1. 1H and 13Calpha chemical shifts (ppm from DSS) for peptide TACC-alpha2 in H2O/D2O (9:1 v/v), pH 5.5, 5oC.'; 'in 70% H2O/D2O (9:1 v/v)/30% TFE, pH 5.5, 25oC'; 'in H2O/D2O (9:1 v/v), 20 mM DPC, pH 5.5, 25oC' (Table S9: 40oC); Tables S13-S15 '... in mixture and 70% H2O/D2O (9:1 v/v)/30% TFE'. Paper 2.3: 'NMR samples were prepared by dissolving the lyophilized peptide (1-2 mg) in 0.5 mL of solvent; that is, H2O/D2O (9:1 ratio by volume)'.",
     "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
@@ -11462,7 +11462,7 @@
   },
   "unscorable/2017_partidahanon_biopolymers_si_nmr": {
     "citation": "Partida-Hanon, A., Treviño, M.A., Mompeán, M., Jiménez, M.Á. & Bruix, M. (2017). Structural insight into the XTACC3/XMAP215 interaction from CD and NMR studies on model peptides. Biopolymers 107, e23039. Supporting Information.",
-    "source_pdf": "doc/2017_partida-hanon_supplement.docx",
+    "doi": "10.1002/bip.23039",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI table titles, e.g. 'Table S1. 1H and 13Calpha chemical shifts (ppm from DSS) for peptide TACC-alpha2 in H2O/D2O (9:1 v/v), pH 5.5, 5oC.'; 'in 70% H2O/D2O (9:1 v/v)/30% TFE, pH 5.5, 25oC'; 'in H2O/D2O (9:1 v/v), 20 mM DPC, pH 5.5, 25oC' (Table S9: 40oC); Tables S13-S15 '... in mixture and 70% H2O/D2O (9:1 v/v)/30% TFE'. Paper 2.3: 'NMR samples were prepared by dissolving the lyophilized peptide (1-2 mg) in 0.5 mL of solvent; that is, H2O/D2O (9:1 ratio by volume)'.",
     "sequence_note": "Table 1: TACC-a2 (823-856) VEMGKIIAEFEGTITQILEDSQRQKETAKLELNK; Ct-TACC-a4 wt (897-930) MKIQSLERSLEQKSKENDELTKISDDLILKMEKI; mut D921A/D922A; XMAP-pCt printed '(2047-2066) STNIDDKLKKRLERIKSSRK', stored as the native XMAP215 2047-2065 STNIDDLKKRLERIKSSRK (owner 2026-12-11: the printed string has one Lys more than the protein, which ends at 2065 - UniProt Q9PT63, Mortuza 2014); Ac / NH2.",
@@ -11477,7 +11477,7 @@
   },
   "unscorable/1999_jimenez_protsci8_si_nmr": {
     "citation": "Jimenez, M.A., Evangelio, J.A., Aranda, C., Lopez-Brauet, A., Andreu, D., Rico, M., Lagos, R., Andreu, J.M. & Monasterio, O. (1999). Helicity of α(404–451) and β(394–445) tubulin C-terminal recombinant peptides. Protein Science 8, 788-799. Supporting Information.",
-    "source_pdf": "doc/1999_jimenez_supplement.doc",
+    "doi": "10.1110/ps.8.4.788",
     "conditions_verified_against_source": true,
     "conditions_quote": "Appendix: 'Table ST1. 1H chemical shifts of peptide ARIRAP-b(394-445) in 30%TFE at pH 7.0, 25C. Those of peptide b(412-431) are given between bracketts. (d, ppm from TSP).'; 'Table ST2. 1H chemical shifts of peptide a(404-451) in 30%TFE at pH 7.0, 25C'.",
     "sequence_note": "Fig. 1 (400-dpi render): alpha 404-451 FVHWYVGEGMEEGEFSEAREDMAALEKDYEEVGVDSVEGEGEEEGEEY; beta 394-445 FLHWYTGEGMDEMEFTEAESNMNDLVSEYQQYQDATADEQGEFEEEGEEDEA (numbering checked at T409/E410, L418/V419, Y422/Q423/Q424); the sequencing text's 'FTEEAES' has one E more than Fig. 1 (figure kept). Synthetic alpha(430-445) (Methods print '430-443'; Fig. 1 underlines 430-445, stored) and beta(412-431).",
@@ -11492,7 +11492,7 @@
   },
   "unscorable/2005_saviano_jpeptres65_si_nmr": {
     "citation": "Saviano, M., Isernia, C., Bassarello, C., Di Lello, P., Galdiero, S., Mierke, D.F., Benedetti, E. & Pedone, C. (2005). Conformational analysis by NMR and distance geometry techniques of a peptide mimetic of the third helix of the Antennapedia homeodomain. The Journal of Peptide Research 65, 200-208. Supporting Information.",
-    "source_pdf": "doc/2005_saviano_supplement_2.doc",
+    "doi": "10.1111/j.1399-3011.2005.00226.x",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI table titles: 'Table S2 Proton chemical shifts for the peptide Ac-Glu-Arg-Gln-Ile-Lys-Ile-Ala-Ala-Gln-Asn-Arg-Arg-OH in TFE-d3/H2O (90/10 v/v) at 298K.' (S4 70/30, S6 50/50); 'Table S1 3JNH-CH values [Hz] and NH temperature coefficients [d/T (ppb/K)] ... in TFE-d2 at 298K' (S3 90/10, S5 70/30). Parent Methods: 'in each sample the peptide concentration was 1.15 x 10-5 M'; 'All the spectra were obtained at 298 K'.",
     "sequence_note": "Antp3 Ac-ERQIKIAAQNRR-OH (Antennapedia homeodomain helix III mimetic).",
@@ -11507,7 +11507,7 @@
   },
   "nmr/2024_iebed_chembiochem25_si": {
     "citation": "Iebed, D., Gökler, T., van Ingen, H. & Conibear, A.C. (2024). Phosphorylation of the HMGN1 Nucleosome Binding Domain Decreases Helicity and Interactions with the Acidic Patch. ChemBioChem 25, e202400589. Supporting Information.",
-    "source_pdf": "doc/2024_iebed_supplement.pdf",
+    "doi": "10.1002/cbic.202400589",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI S4: 'Assigned NMR chemical shifts for HMGN1 NBD variants. Chemical shifts (ppm) were assigned in CCPN v3.2.1, from peptide samples (2 mg) prepared in 20 mM potassium phosphate buffer, pH 6.5, with 10% D2O, 10 uM DSS, and 0.01% NaN3 ... with samples at 298 K.'",
     "sequence_note": "Fig. 2: Ac-AKEEPKRRSARLSAKPPAKVEAKPKKAAAK-NH2 (HMGN1 13-42); pS21 / pS25 variants; MWcalc 3283.9 (checked).",
@@ -11521,7 +11521,7 @@
   },
   "unscorable/2024_iebed_chembiochem25_si_nmr": {
     "citation": "Iebed, D., Gökler, T., van Ingen, H. & Conibear, A.C. (2024). Phosphorylation of the HMGN1 Nucleosome Binding Domain Decreases Helicity and Interactions with the Acidic Patch. ChemBioChem 25, e202400589. Supporting Information.",
-    "source_pdf": "doc/2024_iebed_supplement.pdf",
+    "doi": "10.1002/cbic.202400589",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI S4: 'Assigned NMR chemical shifts for HMGN1 NBD variants. Chemical shifts (ppm) were assigned in CCPN v3.2.1, from peptide samples (2 mg) prepared in 20 mM potassium phosphate buffer, pH 6.5, with 10% D2O, 10 uM DSS, and 0.01% NaN3 ... with samples at 298 K.'",
     "sequence_note": "Fig. 2: Ac-AKEEPKRRSARLSAKPPAKVEAKPKKAAAK-NH2 (HMGN1 13-42); pS21 / pS25 variants; MWcalc 3283.9 (checked).",
@@ -11536,7 +11536,7 @@
   },
   "nmr/2008_diana_chemeurj14_si": {
     "citation": "Diana, D., Ziaco, B., Colombo, G., Scarabelli, G., Romanelli, A., Pedone, C., Fattorusso, R. & D'Andrea, L.D. (2008). Structural Determinants of the Unusual Helix Stability of a De Novo Engineered Vascular Endothelial Growth Factor (VEGF) Mimicking Peptide. Chemistry – A European Journal 14, 4164-4166. Supporting Information.",
-    "source_pdf": "doc/2008_diana_supplement.pdf",
+    "doi": "10.1002/chem.200800180",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI Table 1: 'QK Temperature depedence of backbone protons Chemical Shift' (columns 298-343 K). SI Methods: '2D [1H,1H]-TOCSY experiments (1 mM in aqueous solution at pH 5.5) were acquired at 298, 303, 308, 313, 318, 323, 328, 333, 338 and 343 K, acquiring all the spectra consecutively.'",
     "sequence_note": "QK Ac-KLTWQELYQLKYKGI-NH2; QK10A = L10A.",
@@ -11550,7 +11550,7 @@
   },
   "unscorable/1992_reily_jacs114_si_nmr": {
     "citation": "Reily, M.D., Thanabal, V. & Omecinsky, D.O. (1992). Structure-induced carbon-13 chemical shifts: a sensitive measure of transient localized secondary structure in peptides. Journal of the American Chemical Society 114, 6251-6252. Supporting Information.",
-    "source_pdf": "doc/1992_reily_supplement.pdf",
+    "doi": "10.1021/ja00041a056",
     "conditions_verified_against_source": true,
     "conditions_quote": "Supplementary Table 1: 'Ca Chemical Shifts, in ppm downfield from external TMS, of bombesin in 2H2O and increasing amounts of 2,2,2-trifluoroethanol-d3, TFE, at pH 3.1, 298K.'; footnote a: 'The chemical shifts are indirectly referenced to external TMS by setting internal dioxane to 66.6 ppm.'",
     "sequence_note": "Bombesin (14 residues; pE = pyroglutamate; labels under Fig. 2); C-terminal amide (bombesin is amidated; not restated).",
@@ -11565,7 +11565,7 @@
   },
   "nmr/2006_wang_biopolymers83_si": {
     "citation": "Wang, M., Shan, L. & Wang, J. (2006). Two peptide fragments G55–I72 and K97–A109 from staphylococcal nuclease exhibit different behaviors in conformational preferences for helix formation. Biopolymers 83, 268-279. Supporting Information.",
-    "source_pdf": "doc/2006_wang_supplement.doc",
+    "doi": "10.1002/bip.20558",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI table titles: 'Table 2. 1H chemical shifts of SNase-alpha1 in aqueous solution (pH 5.0) at 283 K.'; 'Table 3. Chemical shifts of all 1H resonances and 13Calpha resonances for SNase-alpha1 in a 40% (v/v) TFE-H2O mixture (pH 5.0) at 298 K.' (Tables 4-5 the same for SNase-alpha2).",
     "sequence_note": "SNase-alpha1 GPEASAFTKKMVENAKKI (G55-I72), SNase-alpha2 KMVNEALVRQGLA (K97-A109); free termini. nmr/ positions are 1-based in each sequence (flags give SNase numbering).",
@@ -11579,7 +11579,7 @@
   },
   "unscorable/2006_wang_biopolymers83_si_nmr": {
     "citation": "Wang, M., Shan, L. & Wang, J. (2006). Two peptide fragments G55–I72 and K97–A109 from staphylococcal nuclease exhibit different behaviors in conformational preferences for helix formation. Biopolymers 83, 268-279. Supporting Information.",
-    "source_pdf": "doc/2006_wang_supplement.doc",
+    "doi": "10.1002/bip.20558",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI table titles: 'Table 2. 1H chemical shifts of SNase-alpha1 in aqueous solution (pH 5.0) at 283 K.'; 'Table 3. Chemical shifts of all 1H resonances and 13Calpha resonances for SNase-alpha1 in a 40% (v/v) TFE-H2O mixture (pH 5.0) at 298 K.' (Tables 4-5 the same for SNase-alpha2).",
     "sequence_note": "SNase-alpha1 GPEASAFTKKMVENAKKI (G55-I72), SNase-alpha2 KMVNEALVRQGLA (K97-A109); free termini. nmr/ positions are 1-based in each sequence (flags give SNase numbering).",
@@ -11594,7 +11594,7 @@
   },
   "nmr/2010_diana_chemeurj16_si": {
     "citation": "Diana, D., Ziaco, B., Scarabelli, G., Pedone, C., Colombo, G., D'Andrea, L.D. & Fattorusso, R. (2010). Structural Analysis of a Helical Peptide Unfolding Pathway. Chemistry – A European Journal 16, 5400-5407. Supporting Information.",
-    "source_pdf": "doc/2010_diana_supplement.pdf",
+    "doi": "10.1002/chem.200903428",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI: 'Table S1. 1H assignment and 3JHNHalpha coupling constants of QKL10A peptide at 298 K (left) and 313 K (right).' Parent Experimental: 'spectra of QKL10A (1 mm in an aqueous solution at pH 5.6) were carried out'.",
     "sequence_note": "'acetyl-KLTWQELYQAKYKGI-amide, QKL10A'.",
@@ -11608,7 +11608,7 @@
   },
   "nmr/2005_fesinmeyer_protsci14_si": {
     "citation": "Fesinmeyer, R.M., Peterson, E.S., Dyer, R.B. & Andersen, N.H. (2005). Studies of helix fraying and solvation using ^13C^′ isotopomers. Protein Science 14, 2324-2332. Supporting Information.",
-    "source_pdf": "doc/2005_fesinmeyer_supplement.pdf",
+    "doi": "10.1110/ps.051510705",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI: 'Table 2S: Coil-Peptides Chemical Shift vs. Temperature. 13C=O Chemical Shift (ppm, +-0.01) Ac-GKAAAKG-NH2 ... Ac-GKAVAAKG-NH2' with columns Aq. / 9% HFIP / 30% TFE per labelled site. Parent Methods: 'The samples consisted of ~2 mM peptide in 20 mM phosphate buffer (pH 7.0) with 10% D2O.'",
     "sequence_note": "SI Table 2S headers: the coil reference peptides Ac-GKAAAKG-NH2 (13C' labels at Ala3, Ala4, Ala5) and Ac-GKAVAAKG-NH2 (labels at Ala3, Ala5); the parent's helical peptides are YGG-3A / YGG-3V.",
@@ -11622,7 +11622,7 @@
   },
   "unscorable/2005_fesinmeyer_protsci14_si_nmr": {
     "citation": "Fesinmeyer, R.M., Peterson, E.S., Dyer, R.B. & Andersen, N.H. (2005). Studies of helix fraying and solvation using ^13C^′ isotopomers. Protein Science 14, 2324-2332. Supporting Information.",
-    "source_pdf": "doc/2005_fesinmeyer_supplement.pdf",
+    "doi": "10.1110/ps.051510705",
     "conditions_verified_against_source": true,
     "conditions_quote": "SI: 'Table 2S: Coil-Peptides Chemical Shift vs. Temperature. 13C=O Chemical Shift (ppm, +-0.01) Ac-GKAAAKG-NH2 ... Ac-GKAVAAKG-NH2' with columns Aq. / 9% HFIP / 30% TFE per labelled site. Parent Methods: 'The samples consisted of ~2 mM peptide in 20 mM phosphate buffer (pH 7.0) with 10% D2O.'",
     "sequence_note": "SI Table 2S headers: the coil reference peptides Ac-GKAAAKG-NH2 (13C' labels at Ala3, Ala4, Ala5) and Ac-GKAVAAKG-NH2 (labels at Ala3, Ala5); the parent's helical peptides are YGG-3A / YGG-3V.",
