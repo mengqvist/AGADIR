@@ -12306,5 +12306,29 @@
     "not_stored": "The betaCH, gammaCH and 'others' columns; L8PG-M5, which has CD in Table II but no assignment table; the NOE and H-D exchange figures (Figs 5-9).",
     "guard_conversion": "unscorable/ - not scored (cosolvent).",
     "n_data_rows": 169
+  },
+  "1995_viguera_jmb251_table3": {
+    "citation": "Viguera, A.R. & Serrano, L. (1995). Experimental analysis of the Schellman motif. Journal of Molecular Biology 251, 150-160.",
+    "source_pdf": "doc/1995_viguera_Experimental-Analysis-of-the-Schellman-Motif.pdf",
+    "source_table": "Table 3 ('CD analysis'), p. 158: all five columns (193 nm, 222 nm, minimum, R1, % helix) for all nine peptides. Sequences from the template graphic on p. 152.",
+    "transcription_method": "Page render of p. 158 at 330 dpi for Table 3 and of p. 152 at 330 dpi for the template sequence, which exists only as a graphic and is absent from the OCR text layer. The OCR's numbers were read first and then confirmed cell by cell against the render.",
+    "validation": "9 peptides x 5 columns = 45 rows, the whole table. Two internal checks: each peptide's name is exactly its (X, Y) pair, asserted against the sequence the extractor builds; and the printed % helix recomputes from the printed -[theta]222 on the paper's named frame with l = 19 to within 0.09 points on eight of nine rows (LG +0.37, flagged).",
+    "caps": "FREE N terminus and amidated C terminus: the template graphic prints 'Tyr-...' with no acetyl and ends '-Gly-Gly-NH2'.",
+    "n_peptides": 9,
+    "pH": 7.0,
+    "temperature_C": 5.0,
+    "ionic_strength_M": 0.0887,
+    "ionic_strength_derivation": "DERIVED: 50 mM sodium phosphate at pH 7.0 (ionic_strength.buffer_I) = 0.0887 M. No added salt is named.",
+    "n_printed_rows": 45,
+    "n_digitised_rows": 0,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "CD analysis (Methods, p. 159): 'The CD spectra were acquired in a JASCO-710 dichograph, using the continuous mode with 1 nm bandwidth, one second response and a scan speed of 50 nm/min. The samples were prepared either in 50 mM sodium phosphate buffer (pH 7.0) or at different pH values adjusted with HCl. The temperature of the cuvette was kept constant at 278 K. To check the concentration dependence of the ellipticity at 222 nm, two spectra at 10 [micro]M (5 mm pathlength cuvette) and 0.5 mM (0.1 mm pathlength cuvette) peptide concentrations were done.' (The scan loses the micro sign; the pair of cuvette lengths is what fixes the reading.) Table 3 itself is the pH 7.0 set: the text says the pH 4.0 and 5.0 measurements showed 'no relative significant difference ... with respect to the data obtained at pH 7.0 (data not shown)', so those are not a second table.",
+    "conversion_quote": "Table 3 footnote e: 'Helical content determined by the method of Chen et al. (1974).' Footnote d: 'Ratio R1, which is proportional to the helical content and independent of protein concentration (Bruch et al., 1991).'",
+    "conversion_note": "The frame is NAMED and not printed, as in 1994_munoz_nsb1_table3 - but here it can be recovered from the table. 100 % = -39,500 (1 - 2.57/l) with l = n_res = 19 gives -34,157 and reproduces eight of nine printed percentages to within 0.09 points; l = n_res - 1 = 18 (the convention ASSUMED for the Munoz set) is high by 0.09-0.49 on every row. PCT_FRAME uses l = n_res here. No coil term.",
+    "flags_note": "printed; water; the template-derived sequence with its substitution positions; the named frame and the recovered chain-length convention; LG's suspect printed percentage; the positive 193 nm column.",
+    "why_it_matters": "A C-terminal capping series in water: nine peptides identical but for position 12 and the C''-position residue 17, measured at one pH and temperature, testing the Schellman motif - a C-cap interaction that AGADIR-type models represent, if at all, through capping terms rather than through the i,i+4 hydrophobic pair the paper measures. The paper's conclusion is that the motif contributes LITTLE in aqueous solution (13-18 % helix across the whole series), which is a weak-signal test: a model that invents a large C-cap bonus will fail it. It also settles, for this laboratory, the chain-length convention behind every 'method of Chen et al. (1974)' percentage in the corpus.",
+    "not_stored": "Table 1 (a statistical analysis of the protein database) and Table 2 (residue preferences from the database) - neither is a measurement. Fig. 1 (NOE connectivity summaries), Fig. 2 (the CaH conformational shifts of LG, LA, LM and LF in water, computed against the Merutka et al. 1995 random-coil values and, for LF, corrected for the aromatic ring-current shift) and Fig. 3 (NOESY panels) are a separate NMR digitising job; the paper's pH 4.0 and 5.0 CD measurements are 'data not shown'.",
+    "guard_conversion": "OPT-IN main key (extracted_direct.N560_KEYS) with PCT_FRAME l = n_res; NOT in the default guard until the owner moves it.",
+    "n_data_rows": 45
   }
 }
