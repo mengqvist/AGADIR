@@ -5080,7 +5080,8 @@
     "ionic_strength_derivation": "No buffer named: I_titrant_only.",
     "transcription_method": "n420_figs.maroun1999_fig3 (marker detection, tick calibration).",
     "why_it_matters": "A designed integrase-helix analogue predicted ~25 % by AGADIR and measured ~21 % in water at 25 C.",
-    "n_data_rows": 1
+    "n_data_rows": 1,
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 3's nine TFE points (10-90 %) are digitised into unscorable/1999_maroun_jbc274_fig3_tfe; this set keeps the 0 % point. Still not stored: the fitted curve, the 'not shown' concentration series, and the NMR assignments in 20 % TFE."
   },
   "1999_halsall_jmb293": {
     "citation": "Halsall, A. & Dempsey, C.E. (1999). Intrinsic Helical Propensities and Stable Secondary Structure in a Membrane-bound Fragment (S4) of the Shaker Potassium Channel. Journal of Molecular Biology 293, 901-915.",
@@ -5611,7 +5612,8 @@
     "key_values": "Delta-epsilon222 +1.03 per amide (theta222 ~ +3.4e3) at 2 C: coil.",
     "why_it_matters": "A VAEAK-TSKSR-VAEAK nucleation-context peptide that stays coil in water at 2 C.",
     "n_data_rows": 1,
-    "doi": "10.1016/s0301-4622(02)00173-4"
+    "doi": "10.1016/s0301-4622(02)00173-4",
+    "not_stored": "N560 (round 31, 2026-12-20): the 30, 40, 50 and 60 % TFE points of Fig. 1 are digitised into unscorable/2002_lawrence_biophyschem101_fig1_tfe. Still not stored: the 0/10/20 % and 70/80/90 % curves of Fig. 1, which overlap in pairs at 222 nm and cannot be assigned (the 0 % curve is this set's own row); Fig. 1 away from 222 nm; Table 1 and Figs 2-3 (fitted Lifson-Roig parameters). The paper prints no CD for its other 18 guest peptides."
   },
   "2002_mozsolits_biochem41": {
     "citation": "Mozsolits, H., Unabia, S., Ahmad, A., Morton, C.J., Thomas, W.G. & Aguilar, M.-I. (2002). Electrostatic and Hydrophobic Forces Tether the Proximal Region of the Angiotensin II Receptor (AT(1A)) Carboxyl Terminus to Anionic Lipids. Biochemistry 41, 7830-7840.",
@@ -12330,5 +12332,55 @@
     "not_stored": "Table 1 (a statistical analysis of the protein database) and Table 2 (residue preferences from the database) - neither is a measurement. Fig. 1 (NOE connectivity summaries), Fig. 2 (the CaH conformational shifts of LG, LA, LM and LF in water, computed against the Merutka et al. 1995 random-coil values and, for LF, corrected for the aromatic ring-current shift) and Fig. 3 (NOESY panels) are a separate NMR digitising job; the paper's pH 4.0 and 5.0 CD measurements are 'data not shown'.",
     "guard_conversion": "OPT-IN main key (extracted_direct.N560_KEYS) with PCT_FRAME l = n_res; NOT in the default guard until the owner moves it.",
     "n_data_rows": 45
+  },
+  "unscorable/2002_lawrence_biophyschem101_fig1_tfe": {
+    "citation": "Lawrence, J.R. & Johnson, W.C. (2002). Lifson–Roig nucleation for α-helices in trifluoroethanol: context has a strong effect on the helical propensity of amino acids. Biophysical Chemistry 101-102, 375-385.",
+    "source_pdf": "doc/2002_lawrence_Lifson-Roig-nucleation-for-alpha-helices-in-trifluoroethanol-context-has-a-strong-effect-on-the-helical-propensity-of-amino-acids.pdf",
+    "source_table": "Fig. 1 (p. 379), the 222 nm value of the 30, 40, 50 and 60 % TFE spectra of the X = K host peptide.",
+    "reason_unscorable": "TFE 30-60 % (v/v): a cosolvent the model does not represent. The paper's only aqueous point, 0 % TFE, is already in the corpus' main set.",
+    "transcription_method": "Digitised from a 400 dpi render (pymupdf, p. 379, clip Rect(35,60,300,360)); axis calibration and per-trace reading in this entry's validation field.",
+    "validation": "Axis calibration: y ticks at image rows 246..1387 for Delta-eps +30..-15 (zero at row 1005, coinciding with the plotted zero line); x major ticks at columns 467/694/921/1147/1375 for 180/190/200/210/220 nm; 222 nm at column 1421. Traces read as run centres and averaged over columns 1417-1424 (scatter < 0.02 Delta-eps). INDEPENDENT CHECK: the same procedure reads the 0 % curve at +0.945, against the +1.031 (-3,400 deg cm2 dmol-1) the corpus already holds for that curve from an earlier round - 0.086 Delta-eps, about 280 deg cm2 dmol-1, which is why 400 is carried as the error.",
+    "caps": "Ac- / -NH2, as the parent set.",
+    "n_peptides": 1,
+    "pH": 7.0,
+    "temperature_C": 2.0,
+    "ionic_strength_M": 0.0018,
+    "ionic_strength_derivation": "DERIVED: 1 mM sodium phosphate at pH 7 (ionic_strength.buffer_I) = 0.0018 M, the paper's final buffer concentration. The TFE fraction is not in the ionic strength.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 4,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "'all titrations were carried out at 2 C' ... 'A stock solution of peptide in 10 mM sodium phosphate buffer, pH 7' ... 'The final buffer concentration was 1 mM.' 'Sample concentrations ranged from 0.20 to 0.47 mM in amide'. Results: 'CD spectra were measured for all 19 peptides of the form acetyl-Y-VAEAK-TSXSR-VAEAK-NH2 from 260 to 190 nm at 10% (v/v) intervals of added TFE between 100% 1 mM phosphate buffer and 10% buffer-90% TFE cosolvent. A typical set of spectra for guest X as K is shown in Fig. 1.'",
+    "conversion_quote": "'We took Delta-epsilon(222) equal to +1.0 for the non-helical structure. The value of Delta-epsilon(222) for 100% alpha-helix for this peptide of 17 amides was taken to be -12.2.' No percentage is printed for these spectra; the stored rows are the measured ellipticity only.",
+    "conversion_note": "Delta-epsilon converted to mean residue ellipticity with the standard factor 3298, to match the corpus' existing 0 % row for this peptide (which is stored as -3,400 deg cm2 dmol-1, i.e. Delta-eps +1.031). Nothing else is derived.",
+    "flags_note": "digitised; the TFE level in every row; the order-based assignment; the paper's own Delta-epsilon frame; the 400 unit error from the cross-check against the stored 0 % row.",
+    "why_it_matters": "A single peptide's whole TFE titration at one temperature, which is what a model of TFE action has to reproduce as a SHAPE rather than as one point: the series is flat to 20 %, rises steeply between 20 and 50 %, and saturates by 70 %. The corpus held only the flat end of it.",
+    "not_stored": "Six of the ten curves: the 0, 10 and 20 % spectra (three curves sharing two traces at +0.945 and +0.690, inseparable; the 0 % point is already stored in the main set) and the 70, 80 and 90 % spectra (three curves sharing two traces at -10.30 and -10.57). Fig. 1 away from 222 nm. Table 1 and Figs 2-3 are fitted Lifson-Roig propagation free energies and nucleation parameters - model output, not measurements - and the paper prints no CD at all for its other 18 guest peptides.",
+    "guard_conversion": "unscorable/ - not scored (cosolvent).",
+    "n_data_rows": 4
+  },
+  "unscorable/1999_maroun_jbc274_fig3_tfe": {
+    "citation": "Maroun, R.G., Krebs, D., El Antri, S., Deroussent, A., Lescot, E., Troalen, F., Porumb, H., Goldberg, M.E. & Fermandjian, S. (1999). Self-association and Domains of Interactions of an Amphipathic Helix Peptide Inhibitor of HIV-1 Integrase Assessed by Analytical Ultracentrifugation and NMR Experiments in Trifluoroethanol/H2O Mixtures. Journal of Biological Chemistry 274, 34174-34185.",
+    "source_pdf": "doc/1999_maroun_Self-association-and-Domains-of-Interactions-of-an-Amphipathic-Helix-Peptide-Inhibitor-of-HIV-1-Integrase-Assessed-by-Analytical-Ultracentrifugation-and-NMR-Experiments-in-TrifluoroethanolH2O-Mixtures.pdf",
+    "source_table": "Fig. 3 (p. 34178), the nine TFE points (10-90 % in 10 % steps) of the helix-content titration of EAA26.",
+    "reason_unscorable": "TFE 10-90 % (v/v): a cosolvent the model does not represent. The 0 % point of the same figure is already in the corpus' main set.",
+    "transcription_method": "400 dpi render (pymupdf, p. 34178, clip Rect(230,40,580,260)); the ten filled markers were located by eroding the dark mask with a 7x7 element, which removes the plotted curve and the axes and leaves the discs, then taking each component's centroid.",
+    "validation": "Axis calibration from the printed ticks: x = 312 px at 0 % TFE and 1771 px at 90 % (16.2 px per %); y = 108 px at 80 % helix and 1026 px at 10 % (13.1 px per %). Ten markers were found and they fall within 0.7 % TFE of the ten tick positions (0, 10, ... 90), which is the check that none was missed or invented. INDEPENDENT CHECK: the 0 % marker reads 21.0 % helix against the 21 already stored in 1999_maroun_jbc274.",
+    "caps": "Free termini, as the parent set.",
+    "n_peptides": 1,
+    "pH": 3.5,
+    "temperature_C": 25.0,
+    "ionic_strength_M": 0.0,
+    "ionic_strength_derivation": "As the parent set: the paper prepares the samples in 'aqueous solution at pH 3.5 and in appropriate H2O/TFE mixtures' with no buffer or salt named.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 9,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 3 legend: 'Curve reflecting the effects of H2O/TFE mixtures on the helix content of EAA26 in CD experiments at 25 C. The peptide concentration was maintained at 50 uM. Helix content was estimated by direct reading of Delta-eps at 222 nm (see Materials and Methods).' Methods: 'Samples prepared in aqueous solution at pH 3.5 and in appropriate H2O/TFE mixtures were placed in thermally jacketed cuvettes ... samples were incubated 10 min at the chosen temperature (25 C)'.",
+    "conversion_quote": "'The alpha-helix content was estimated by direct reading of the circular dichroism [Delta-epsilon] at 222 nm' - the laboratory's own rule, helix % = -10 x Delta-eps(222), as recorded for their 2005 paper in the corpus. No ellipticity is printed for these points, so only the percentage is stored.",
+    "conversion_note": "Stored as the paper's percentage. Nothing is recomputed: the underlying Delta-epsilon is not printed.",
+    "flags_note": "digitised; the TFE level in every row; markers not the fitted curve; the non-monotone scatter; 1 % error.",
+    "why_it_matters": "A complete TFE titration of a 26-residue natural-sequence helix (the HIV-1 integrase inhibitor peptide), whose aqueous point the corpus already scores. The shape is the value: 21 % in water, 42 % at 10 % TFE, then a plateau near 65 % from 50 % TFE on, with the whole rise finished by 20 % cosolvent - a much earlier saturation than the alanine-based peptides of P390, which are still climbing at 50 %. The paper also notes that its aqueous value agrees with AGADIR, which is a direct statement about the published model on a peptide the re-implementation can score.",
+    "not_stored": "The fitted curve through the markers; the concentration series (10-1000 uM in water, 20 % and 40 % TFE, 'not shown'); the NMR assignments in 20 % TFE and the ultracentrifugation and cross-linking data (not helicity).",
+    "guard_conversion": "unscorable/ - not scored (cosolvent).",
+    "n_data_rows": 9
   }
 }
