@@ -3814,7 +3814,8 @@
     "ionic_strength_derivation": "5 mM citric acid at pH 5.0 (buffer_I) = 0.0118 M.",
     "transcription_method": "By eye on a 400-dpi crop of Fig. 5 (inset axis 0 to -20e3).",
     "why_it_matters": "A Trp/Phe-rich basic 22-mer that reads ~0 at 222 nm in water although NMR (25 % TFE) shows helix; its spectra do not return to zero above 250 nm.",
-    "n_data_rows": 1
+    "n_data_rows": 1,
+    "not_stored": "N560 (round 31, 2026-12-20): Table 1's assigned 1H and 13C-alpha shifts in 25 % TFE are in unscorable/1993_zhang_proteinsci2_table1_nmr. Still not stored: the beta-proton and side-chain columns (diastereotopic pairs) and the 40 % TFE sample (assigned in the text, no table printed)."
   },
   "unscorable/1993_zhang_proteinsci2_tfe": {
     "citation": "Zhang, M., Yuan, T. & Vogel, H.J. (1993). A peptide analog of the calmodulin-binding domain of myosin light chain kinase adopts an aL-helical structure in aqueous trifluoroethanol. Protein Science 2, 1931-1937.",
@@ -12575,5 +12576,29 @@
     "not_stored": "The markers from 3 M upward (and RN 104's at 3 M): the three curves converge into the baseline there and their markers overlap, so nothing can be assigned - which is the figure's own point. Figs. 5 and 6 (Phe8 ring-proton shifts: several unlabelled lines per panel).",
     "guard_conversion": "unscorable/ - not scored (denaturant).",
     "n_data_rows": 10
+  },
+  "unscorable/1993_zhang_proteinsci2_table1_nmr": {
+    "citation": "Zhang, M., Yuan, T. & Vogel, H.J. (1993). A peptide analog of the calmodulin-binding domain of myosin light chain kinase adopts an aL-helical structure in aqueous trifluoroethanol. Protein Science 2, 1931-1937.",
+    "source_pdf": "doc/1993_zhang_A-peptide-analog-of-the-calmodulin-binding-domain-of-myosin-light-chain-kinase-adopts-an-aL-helical-structure-in-aqueous-trifluoroethanol.pdf",
+    "source_table": "Table 1 (p. 3), 1H and 13C-alpha chemical shifts of the MLCK peptide in H2O/TFE (75 %/25 %) at pH 5.0, 288 K; HN (21 residues), CaH and 13C-alpha (22 each).",
+    "reason_unscorable": "NMR shifts in 25 % TFE - an observable the model does not predict, in a cosolvent it does not represent.",
+    "transcription_method": "Transcribed by eye from a 200 dpi render of p. 3 (pymupdf). The text layer of this scan interleaves the columns and was not used.",
+    "validation": "Each row's residue letter is asserted against the stored sequence KRRWKKNFIAVSAANRFKKISS before writing; the 22 table rows run K1 to S22 in order.",
+    "caps": "Not stated for this peptide (as in the parent set).",
+    "n_peptides": 1,
+    "temperature_C": 15.0,
+    "pH": 5.0,
+    "ionic_strength_derivation": "LEFT EMPTY. The NMR samples carry no buffer and no added salt: 'the pH was adjusted to 5.0 by addition of the proper amount of KOD or DCl'. The 5 mM citric acid buffer named in the Methods belongs to the CD experiment (15 uM peptide) and is not carried across.",
+    "n_printed_rows": 65,
+    "n_digitised_rows": 0,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Table 1 heading: '1H and 13C-alpha chemical shifts of the MLCK peptide in H2O/TFE mixture (75%/25%) at pH 5.0, 288 K'. Methods: 'Two samples, one in 75% H2O/25% TFE and the other in 75% D2O/25% TFE, were used for the majority of the NMR studies. The concentration of the samples was about 5 mM; the pH was adjusted to 5.0 by addition of the proper amount of KOD or DCl; no corrections for isotope effect were made.' and 'The NMR spectra were recorded at 288 K'.",
+    "conversion_quote": "Table 1 footnote a: 'Chemical shifts are expressed in ppm relative to (trimethylsilyl)propionic-d4 acid (TSP) at 0 ppm for 1H and -1.6 ppm for 13C, which corresponds to 67.7 ppm for dioxane.' Footnote b: 'Assignment not obtained.'",
+    "conversion_note": "Stored as measured shifts in ppm; no random-coil reference is subtracted here.",
+    "flags_note": "printed; the TFE fraction; the EMPTY ionic strength and why; the uncorrected meter pH; the D2O origin of the 13C-alpha column.",
+    "why_it_matters": "The corpus had one CD point in water and four in TFE for this peptide. A residue -by-residue CaH and 13C-alpha profile says WHERE the TFE-induced helix sits along the chain, which is what a per-residue helicity model is predicting and what a whole-molecule ellipticity cannot test.",
+    "not_stored": "The beta-proton column and the side-chain 'Others' column: most rows print a diastereotopic PAIR (e.g. K1 '1.92, 1.74') and the corpus's Hb column is single-valued, so storing one of the two or their mean would invent an assignment the table does not make. The 40 % TFE sample is assigned in the text but no table of its shifts is printed.",
+    "guard_conversion": "unscorable/ - not scored (NMR observable, and TFE).",
+    "n_data_rows": 65
   }
 }
