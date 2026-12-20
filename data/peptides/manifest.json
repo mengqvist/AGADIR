@@ -1,4 +1,124 @@
 {
+  "_validation_datasets": {
+    "huygues_despointes_figure_1_data": {
+      "path": "data/validation/huygues_despointes_figure_1_data.json",
+      "format": "json",
+      "citation": "Huyghues-Despointes, B.M.P., Scholtz, J.M. & Baldwin, R.L. (1993). Effect of a single aspartate on helix stability at different positions in a neutral alanine-based peptide. Protein Science 2, 1604-1611.",
+      "doi": "10.1002/pro.5560021006",
+      "source_figure": "Figure 1A (pH 2) and Figure 1B (pH 7.0)",
+      "series": [
+        "figure1ab"
+      ],
+      "provenance_key": "_provenance"
+    },
+    "lacroix_figure_3_data": {
+      "path": "data/validation/lacroix_figure_3_data.json",
+      "format": "json",
+      "citation": "Lacroix, E., Viguera, A.R. & Serrano, L. (1998). Elucidating the folding problem of α-helices: local motifs, long-range electrostatics, ionic-strength dependence and prediction of NMR parameters. Journal of Molecular Biology 284, 173-191.",
+      "doi": "10.1006/jmbi.1998.2145",
+      "source_figure": "Figure 3B",
+      "series": [
+        "figure3b"
+      ],
+      "provenance_key": "_provenance"
+    },
+    "lacroix_figure_4_data": {
+      "path": "data/validation/lacroix_figure_4_data.json",
+      "format": "json",
+      "citation": "Lacroix, E., Viguera, A.R. & Serrano, L. (1998). Elucidating the folding problem of α-helices: local motifs, long-range electrostatics, ionic-strength dependence and prediction of NMR parameters. Journal of Molecular Biology 284, 173-191.",
+      "doi": "10.1006/jmbi.1998.2145",
+      "source_figure": "Figure 4A-H",
+      "series": [
+        "figure4a",
+        "figure4b",
+        "figure4c",
+        "figure4d",
+        "figure4e",
+        "figure4f",
+        "figure4g",
+        "figure4h"
+      ],
+      "provenance_key": "_provenance"
+    },
+    "munoz_1995_figure_3": {
+      "path": "data/validation/munoz_1995_figure_3.json",
+      "format": "json",
+      "citation": "Muñoz, V. & Serrano, L. (1995). Elucidating the Folding Problem of Helical Peptides using Empirical Parameters. III. Temperature and pH Dependence. Journal of Molecular Biology 245, 297-308.",
+      "doi": "10.1006/jmbi.1994.0024",
+      "source_figure": "Figure 3A-C, 3E (Munoz & Serrano 1995-III) + Scholtz et al. 1991 Fig. 2 (six lengths) + Marqusee & Baldwin 1987 Fig. 3a (two peptides); the NPY panels 3D were removed (see removed_panels)",
+      "series": [
+        "figure_3a",
+        "figure_3b",
+        "figure_3c",
+        "figure_3e",
+        "scholtz1991_n14",
+        "scholtz1991_n20",
+        "scholtz1991_n26",
+        "scholtz1991_n32",
+        "scholtz1991_n38",
+        "scholtz1991_n50",
+        "marqusee1987_i4EK",
+        "marqusee1987_i3KE"
+      ],
+      "provenance_key": "_provenance",
+      "additional_source_panels": {
+        "10.1002/bip.360311304": [
+          "scholtz1991_n14",
+          "scholtz1991_n20",
+          "scholtz1991_n26",
+          "scholtz1991_n32",
+          "scholtz1991_n38",
+          "scholtz1991_n50"
+        ],
+        "10.1073/pnas.84.24.8898": [
+          "marqusee1987_i4EK",
+          "marqusee1987_i3KE"
+        ],
+        "10.1021/bi00076a007": [
+          "figure_3a"
+        ],
+        "10.1021/bi00076a008": [
+          "figure_3a"
+        ],
+        "10.1021/bi00002a021": [
+          "figure_3b"
+        ],
+        "10.1006/jmbi.1994.0023": [
+          "figure_3c"
+        ],
+        "10.1016/s0022-2836(05)80172-x": [
+          "figure_3e"
+        ]
+      }
+    },
+    "munoz_1997_figure_4_data": {
+      "path": "data/validation/munoz_1997_figure_4_data.json",
+      "format": "json",
+      "citation": "Muñoz, V. & Serrano, L. (1997). Development of the multiple sequence approximation within the AGADIR model of α-helix formation: Comparison with Zimm-Bragg and Lifson-Roig formalisms. Biopolymers 41, 495-509.",
+      "doi": "10.1002/(sici)1097-0282(19970415)41:5<495::aid-bip2>3.0.co;2-h",
+      "source_figure": "Figure 4A-C",
+      "series": [
+        "figure4A",
+        "figure4B",
+        "figure4C"
+      ],
+      "provenance_key": "_provenance",
+      "additional_source_panels": {
+        "10.1002/bip.360311304": [
+          "figure4C"
+        ],
+        "10.1021/ja00013a079": [
+          "figure4A (16 residues)"
+        ],
+        "10.1021/bi00120a001": [
+          "figure4B"
+        ],
+        "10.1006/jmbi.1994.0023": [
+          "figure4A (5, 10 and 20 residues)"
+        ]
+      }
+    }
+  },
   "_about": "Per-paper provenance for the flat peptide datasets in this directory. One entry per <key>.tsv. Every 'conditions_quote' and 'conversion_quote' is VERBATIM from the source text; anything derived is marked as derived.",
   "_ionic_strength_titrant": "ionic_strength_M is the ionic strength of the stated salt and buffer. Unless an entry sets ionic_strength_includes_titrant, it does not include the HCl or NaOH that brought the sample to its pH; a consumer adds the free acid or base and its counter-ion, 10^-pH + 10^(pH-14) M (pyagadir.validation.titrated_ionic_strength). This matters below pH 3 and above pH 11.",
   "_audit_cycle_87": {
