@@ -534,7 +534,8 @@
     "conversion_note": "Only -[theta]222 is printed; it is stored as printed. extracted_direct.py applies the paper's own conversion (100 % = 36,000, no coil correction). Scholtz 1991's 40,000(1-2.5/n) with +640 coil gives 4-5 points more, with the same contrasts.",
     "error_note": "No per-value error is printed. Materials and Methods: 'The reproducibility of the peptide concentration determinations was +-5%.'",
     "why_it_matters": "The two i+4 peptides are the same sequences as Meuzelaar et al. 2016 EK4/KE4: a second lab's measurement of the Glu/Lys i+4 orientation contrast, at two salt concentrations. The model over-predicts that contrast about 3x (reasoning/nodes/N107.md, N109.md).",
-    "concentration_caveat": "POSSIBLE SYSTEMATIC OFFSET (flagged 2026-10-16, N173). The same laboratory's next paper, Marqusee, Robbins & Baldwin 1989 (PNAS 86, 5286; 1989_marqusee_pnas86), measured peptide concentration by tyrosine absorbance instead of ninhydrin analysis and wrote: 'Results obtained by ninhydrin analysis were on average 10-20% lower than those obtained by tyrosine absorbance (this corresponds approximately to 10-20% higher values of mean residue ellipticity). Therefore, values from our previous studies are probably too high and are less accurate than those given here.' Its ref. 9 is this paper. The -[theta]222 values here may therefore be 10-20% too large in magnitude (an overall scale, the same for every row if the bias was uniform). Not corrected: the size for each peptide is not given, and the stored values remain as printed."
+    "concentration_caveat": "POSSIBLE SYSTEMATIC OFFSET (flagged 2026-10-16, N173). The same laboratory's next paper, Marqusee, Robbins & Baldwin 1989 (PNAS 86, 5286; 1989_marqusee_pnas86), measured peptide concentration by tyrosine absorbance instead of ninhydrin analysis and wrote: 'Results obtained by ninhydrin analysis were on average 10-20% lower than those obtained by tyrosine absorbance (this corresponds approximately to 10-20% higher values of mean residue ellipticity). Therefore, values from our previous studies are probably too high and are less accurate than those given here.' Its ref. 9 is this paper. The -[theta]222 values here may therefore be 10-20% too large in magnitude (an overall scale, the same for every row if the bias was uniform). Not corrected: the size for each peptide is not given, and the stored values remain as printed.",
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 4's pH titration is digitised into 1987_marqusee_pnas84_fig4 (33 markers, OPT-IN). Still not stored: Fig. 5 (NaCl dependence), Fig. 2 (CD spectra at four temperatures) and Fig. 3b; Fig. 3a is in data/validation/munoz_1995_figure_3.json."
   },
   "1999_richardson_biochem38_meara6": {
     "ionic_strength_includes_titrant": true,
@@ -12482,5 +12483,27 @@
     "not_stored": "Fig. 3a, c and d (c and d are another laboratory's peptide, taken from ref. 15).",
     "guard_conversion": "unscorable/ - not scored (denaturant).",
     "n_data_rows": 10
+  },
+  "1987_marqusee_pnas84_fig4": {
+    "citation": "Marqusee, S. & Baldwin, R.L. (1987). Helix stabilization by Glu⁻\\cdotsLys⁺ salt bridges in short peptides of de novo design. Proceedings of the National Academy of Sciences of the United States of America 84, 8898-8902.",
+    "source_pdf": "doc/1987_marqusee_Helix-stabilization-by-Glu-Lys+-salt-bridges-in-short-peptides-of-de-novo-design.pdf",
+    "source_table": "Fig. 4 (p. 8900), pH titration of helicity for the four peptides in 0.01 M NaCl at 1 C; 33 of the 43 markers.",
+    "transcription_method": "600 dpi render (pymupdf, p. 8900, clip Rect(310,440,625,740)); markers by n560_digitise.markers() (erode 7), one calibration per panel from its own printed ticks, merged blobs rejected by area.",
+    "validation": "Against this paper's own Table 1 at pH 7 in 0.01 M NaCl: (i+4)E,K 29,020 vs 29,000; (i+3)E,K 17,690 vs 17,600; (i+3)K,E 8,340 vs 8,500; (i+4)K,E 26,350 vs 25,300. The first three fix the calibration and the fourth is recorded as a disagreement, not corrected. Markers whose blob area shows two or three touching circles (670-1,210 px against 290-350 for one) are not stored: 5 in panel a, 1 in b, 3 in c, 1 in d.",
+    "caps": "Ac- and -NH2, as the Table 1 set.",
+    "n_peptides": 4,
+    "temperature_C": 1.0,
+    "ionic_strength_derivation": "DERIVED per row: buffer_I(pH, phosphate=0.001, citrate=0.001, borate=0.001, nacl=0.01), the Methods buffer at the row's pH - the same derivation the corpus already uses for this paper. The HCl/NaOH that set the pH is not folded in here (the scorer adds it).",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 33,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 4 legend: 'pH titration of helicity for the four peptides in 0.01 M NaCl at 1 C. (a) (i+4)E,K. (b) (i+4)K,E. (c) (i+3)E,K. (d) (i+3)K,E.' Methods: 'CD samples were prepared by diluting stock solutions with a 1 mM sodium citrate/1 mM sodium borate/1 mM sodium phosphate buffer of the indicated NaCl concentration. ... The pH was adjusted with HCl and NaOH.'",
+    "conversion_quote": "None: the figure plots -[theta]222. The paper's own frame ('-[theta]222 = 36,000 for 100% helix in trifluoroethanol/H2O mixtures; S.M., unpublished data') is not applied here.",
+    "conversion_note": "Stored as -[theta]222, the Table 1 set's quantity.",
+    "flags_note": "digitised; the derived ionic strength; the digitised pH; panel b's disagreement with Table 1 and its larger error.",
+    "why_it_matters": "The second pH titration in water this round, and the one that isolates the salt-bridge question the paper was written to answer: four peptides of identical composition differing only in the spacing and orientation of Glu/Lys pairs, titrated from pH 2 to 12. The shapes differ qualitatively - (i+4)E,K and (i+4)K,E are bell-shaped with maxima near neutrality, (i+3)K,E is INVERTED (least helical at neutral pH) and (i+3)E,K rises monotonically - so a re-implementation cannot fit them all with a single charge model, and the four curves together say which direction its error runs.",
+    "not_stored": "Fig. 5 (NaCl dependence: (a) pH titration at 0.01 and 1.0 M NaCl, (b) NaCl dependence at pH 7.1 and 2.25) - a separate pass; Fig. 2 (CD spectra at four temperatures); Fig. 3a (already in data/validation/munoz_1995_figure_3.json) and Fig. 3b (peptide concentration). The 10 merged markers of Fig. 4.",
+    "guard_conversion": "OPT-IN main key (extracted_direct.N560_KEYS): water data, but digitised, so the owner decides whether it joins the guard.",
+    "n_data_rows": 33
   }
 }
