@@ -2029,7 +2029,8 @@
     "flags_note": "dtt for Cys/Met; aromatic_cd=Y (Tyr1) and the F/W/Y guests; La/Ma/Qa sample identity, V internal_conflict (N312).",
     "sample_identity": "N312 (owner, 2026-11-01: 'do A'): the points printed L, M, Q are stored as La, Ma, Qa = Ac-YEAAAEKAXAKEAAAKA-NH2. Stellwagen et al. 1992 (Biopolymers 32, 1193) Methods: 'The three peptides previously synthesized having two antagonistic ion pairs are ... La, Ma, and Qa' and 'The peptides newly synthesized for this study, L, M, N, P, Q, and V ... Peptides N and V were resynthesized because of irregularities in the near-uv spectra of the prior samples.' Supports: levels 15,140/11,970/11,520 vs La/Ma/Qa 13,500/12,400/11,400 (correct L/M/Q 22,100/21,100/20,400); this paper's Fig. 4 'L' pH profile (least helical at neutral pH) is La's (Stellwagen Fig. 2B), opposite to correct L. A deduction: no paper states it. V's replaced sample (10,710 vs 13,700) is stored with internal_conflict (not scored).",
     "why_it_matters": "All 19 central guests of the Stellwagen host at 10 mM NaCl (the corpus has them at no added salt as two-state dG): a salt contrast for every guest (N251) and the propensity scale in one host.",
-    "n_data_rows": 19
+    "n_data_rows": 19,
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 4's pH titration is digitised into 1990_merutka_biochem29_7511_fig4 (38 symbols, OPT-IN). Still not stored: Fig. 3A (peptides A and G vs temperature in 10 mM and 5.0 M NaCl), Fig. 3B (coil-corrected, simulated lines) and Fig. 5."
   },
   "1990_merutka_biochem29_894": {
     "citation": "Merutka, G. & Stellwagen, E. (1990). Positional independence and additivity of amino acid replacements on helix stability in monomeric peptides. Biochemistry 29, 894-898.",
@@ -12407,5 +12408,28 @@
     "not_stored": "Fig. 2 (CD in 2 mM egg PG and egg PA vesicle suspensions): the paper disclaims a quantitative reading of it - 'possible environmental heterogeneity prevents quantitative comparison of their conformations' - and gives only the order ALA > AAA > ALG > AGA. Also Fig. 3 (dye leakage) and the Trp fluorescence, neither a helicity measurement.",
     "guard_conversion": "unscorable/ - not scored (cosolvent and micelle).",
     "n_data_rows": 8
+  },
+  "1990_merutka_biochem29_7511_fig4": {
+    "citation": "Merutka, G., Lipton, W., Shalongo, W., Park, S.H. & Stellwagen, E. (1990). Effect of central-residue replacements on the helical stability of a monomeric peptide. Biochemistry 29, 7511-7515.",
+    "source_pdf": "doc/1990_merutka_Effect-of-central-residue-replacements-on-the-helical-stability-of-a-monomeric-peptide.pdf",
+    "source_table": "Fig. 4 (p. 7513), the pH dependence of [theta]222 at 0 C for peptides T, L, R and E; 38 of the printed symbols.",
+    "transcription_method": "600 dpi render (pymupdf, p. 7513, clip Rect(60,40,300,160)); traces tracked column by column and the open symbols found as peaks in the ink within 14 px of each trace. Script: reasoning/evidence/scripts/n560_merutka_fig4.py, which prints exactly the numbers stored here.",
+    "validation": "Calibration from the printed labels (theta = -5000 - 27.248*(row-23); pH = 3 + (col-799)/74.2) and then anchored on the corpus itself: a single -370 offset puts the pH-7 readings on this paper's own stored Fig. 2 values for T (11,690), E (22,320) and R (23,100), with residuals of 70, 39 and 32. La is the exception, ~600 below its stored value, and is flagged rather than fitted. Every detected symbol was checked by eye against a marked-up render; the seven low-pH points where L and R coincide are dropped.",
+    "caps": "Ac- and -NH2, as the stored Fig. 2 set.",
+    "n_peptides": 4,
+    "temperature_C": 0.0,
+    "ionic_strength_derivation": "DERIVED per row and a LOWER BOUND: buffer_I(pH, phosphate=0.001, nacl=0.010) plus the strong acid or base the pH itself implies (10^-pH below pH 4, 10^(pH-14) above pH 10), because the legend sets the pH by stepwise HCl and KOH. The KCl left behind by the down-then-up titration (of order 40 mM at the high-pH end) is NOT included: the paper does not say how far down the titration went.",
+    "ionic_strength_includes_titrant": true,
+    "n_printed_rows": 0,
+    "n_digitised_rows": 38,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 4 legend: 'Dependence of peptide ellipticity at 222 nm and 0 C on pH. Each peptide was dissolved in a solution containing 10 mM NaCl and 1 mM phosphate buffer, pH 7.0. The pH of the solution was first decreased by stepwise addition of HCl and then returned to neutral pH by addition of KOH, and then the pH was increased by stepwise addition of KOH. The profiles depicted are for peptides T (triangle), L (circle), R (square), and E (inverted triangle).'",
+    "conversion_quote": "None: the figure plots [theta]222 itself. The laboratory's helix frame (corpus _STL_OWN: -35,600 helix, +300 coil at 0 C) is the one registered for the parent set and is not applied here.",
+    "conversion_note": "Stored as -[theta]222, the parent set's quantity.",
+    "flags_note": "digitised; the derived lower-bound ionic strength; the Tyr1 caveat; the La label and its disagreement with Fig. 2; error 300.",
+    "why_it_matters": "The only pH titration of helicity in water among round 31's 35 papers, on a host the corpus already holds at pH 7, with four central residues and a range of pH 1.9 to 13.5. It is a direct test of a re-implementation's titration behaviour rather than its propensity scale: the Glu/Lys salt bridges of the host turn on between pH 3 and 5 and the Lys charge disappears above pH 10, and the four peptides respond differently - R keeps gaining helix to pH 12 while L LOSES helix between pH 3 and 7 and then gains it again above pH 10.",
+    "not_stored": "Fig. 3 (temperature dependence): panel B is corrected data, 'corrected for the thermal coefficient of the coil form', and its lines are 'simulated'; panel A's four series (peptides A and G in 10 mM and in 5.0 M NaCl) are measurements but are left for a later pass. Fig. 5 (CD spectra of peptide P). The 12 or so Fig. 4 symbols the detector missed, and the 7 low-pH points at which L and R coincide.",
+    "guard_conversion": "OPT-IN main key (extracted_direct.N560_KEYS): water data, but digitised and with a derived ionic strength, so the owner decides whether it joins the guard.",
+    "n_data_rows": 38
   }
 }
