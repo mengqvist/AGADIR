@@ -1624,7 +1624,7 @@
     "why_unscorable": "Residue 13 is homoserine lactone (CNBr cleavage at Met13), written X; the C-terminus is the neutral lactone ring (no carboxylate, no amide). The model cannot represent it (as N115 judged Brown & Klee 1971's native C-peptide). The paper also notes the carboxylic-acid form 'has quite different helix-forming properties'.",
     "caps_note": "Free N-terminus (CNBr fragment 1-13 of RNase A; Lys1 alpha-NH3+); no C-terminal cap: the lactone itself is the C-terminus.",
     "flags_note": "digitised; NaCl 0.1 M; buffer=1 mM each Na citrate/phosphate/borate; nonstandard_residue=Hse13 lactone (X); spectrum_read_at_222 + marker_at_nm= (Fig. 1A: the series' own marker at 222 nm, no interpolation); peptide_conc_ug_ml= (Fig. 1B abscissa); seeded (hand seed, then template refinement) and on_drawn_line (Fig. 1B markers sit on the authors' line); overlapped (marker touching another marker; centre from template matching); pH_read= / T_read= (raw abscissa); right_axis / left_axis (Fig. 3 axis read).",
-    "not_stored": "Fig. 1A away from 222 nm (spectra); Fig. 4 (NMR chemical shifts of Thr3 gamma-CH3 and Phe8 ring protons vs pH at 4, 21, 47 C: not helicities). The text's '29% +- 2% helix at pH 5, 1 C' (derived). Brown & Klee 1971's lower-temperature values in methanol/ethylene glycol cited in the text.",
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 4A (Thr3 gamma-CH3 against pH at 47, 21 and 4 C) is digitised into nmr/1982_bierzynski_pnas79_fig4a. Still not stored: Fig. 4B (the Phe8 ring-proton lines, unassignable), Fig. 1A away from 222 nm, the text's '29% +- 2% helix at pH 5, 1 C' (derived) and Brown & Klee 1971's lower values.",
     "corpus_cross_reference": "No row in data/peptides is this molecule: Mitchinson & Baldwin 1986 store the S-peptide(1-15) KETAAAKFERQHMDS (Met13, residues 1-15) and analogues; Shoemaker 1987 and Fairman 1989 store amidated synthetic 13-mer analogues (e.g. Ac-AETAAAKFLRAHA-NH2), none with homoserine lactone. Brown & Klee 1971 (doc/1971_brown_Helix-coil-transition-of-the-isolated-amino-terminus-of-ribonuclease.pdf), the first report on the same C-peptide, is not in the corpus (N115: 'not representable').",
     "why_it_matters": "The first isolated-peptide helix measured in water (C-peptide, 1982): the Glu9-His12+ salt bridge's pH bell (apparent pK 3.3 and 6.5 at 3.1 C) and a melt at two pH values with a van't Hoff dH of -16 kcal/mol. Kept for reference; a model that represented homoserine lactone could score it."
   },
@@ -12505,5 +12505,27 @@
     "not_stored": "Fig. 5 (NaCl dependence: (a) pH titration at 0.01 and 1.0 M NaCl, (b) NaCl dependence at pH 7.1 and 2.25) - a separate pass; Fig. 2 (CD spectra at four temperatures); Fig. 3a (already in data/validation/munoz_1995_figure_3.json) and Fig. 3b (peptide concentration). The 10 merged markers of Fig. 4.",
     "guard_conversion": "OPT-IN main key (extracted_direct.N560_KEYS): water data, but digitised, so the owner decides whether it joins the guard.",
     "n_data_rows": 33
+  },
+  "nmr/1982_bierzynski_pnas79_fig4a": {
+    "citation": "Bierzynski, A., Kim, P.S. & Baldwin, R.L. (1982). A salt bridge stabilizes the helix formed by isolated C-peptide of RNase A. Proceedings of the National Academy of Sciences 79, 2470-2474.",
+    "source_pdf": "doc/1982_bierzynski_A-salt-bridge-stabilizes-the-helix-formed-by-isolated-C-peptide-of-RNase-A.pdf",
+    "source_table": "Fig. 4A (p. 2473), the gamma-CH3 line of threonine-3 against pH at 47, 21 and 4 C; 22 markers.",
+    "reason_unscorable": "An NMR observable (a chemical shift), stored in nmr/ as the corpus does for shifts; it is not a helicity and is not converted to one.",
+    "transcription_method": "600 dpi render (pymupdf, p. 2473, clip Rect(60,40,330,270)); open circles by scipy.ndimage.binary_fill_holes followed by a 9x9 erosion, centroids of the components over 60 px.",
+    "validation": "Each of the three stacked panels prints its own y scale and is calibrated from its own ticks (1.23 at row 325, 1.26 at 581, 1.30 at 962); the three independently measured scales come out at 128, 126.5 and 127.75 px per 0.02 ppm, which is the internal check. The marker counts (4, 9, 9) match the panels by eye. Against another paper in the corpus: nmr/1984_rico_bbrc123 gives 1.3123 for the same Thr3 line in S-peptide at pH 5.4 and 4.5 C, against 1.3026 here at pH 5.06 and 4 C for the shorter C-peptide lactone.",
+    "caps": "None, as the parent set (the C terminus is the homoserine lactone, written X).",
+    "n_peptides": 1,
+    "ionic_strength_derivation": "DERIVED per row: buffer_I(pH, acetate=0.020, nacl=0.1) - the NMR buffer the Methods give ('Samples contained 0.1 M NaCl/20 mM NaOAc'), which is NOT the CD buffer of the parent set (0.1 M NaCl + 1 mM each citrate, phosphate and borate). One paper, two experiments, two buffers.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 22,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 4 legend: 'pH dependence of chemical shifts of C-peptide lactone in 2H2O. (A) gamma CH3 protons of threonine-3 at 47 C (Top), 21 C (Middle), and 4 C (Bottom).' Methods: 'Carbon-bound proton resonances were observed in 2H2O, using Na 2,2-tetradeutero-3-trimethylsilyl propionate as an internal standard ... Corrections were made for the pH dependence of the internal standard signal. pH values refer to meter readings, either in 2H2O or H2O ... Samples contained 0.1 M NaCl/20 mM NaOAc. C-peptide concentrations were 2 mM or less'.",
+    "conversion_quote": "'Exchange between the helical and nonhelical forms of C-peptide is fast on the NMR time scale' - the basis for reading the shift as a population average. No conversion is applied.",
+    "conversion_note": "Stored as the observed shift in ppm.",
+    "flags_note": "digitised; the digitised pH; the NMR buffer, which differs from the parent set's CD buffer; the lactone X; the probe caveat.",
+    "why_it_matters": "The same pH profile as this paper's CD (maximum near pH 5, falling on both sides) seen through a different observable, on the peptide that started the whole helix-in-short-peptides literature. For a re-implementation it is a shape test that does not depend on any helix/coil ellipticity frame: whatever the model's baseline, the pH of the maximum and the asymmetry of the two limbs have to come out right.",
+    "not_stored": "Fig. 4B (the major lines of the phenylalanine-8 ring protons at the three temperatures): several unlabelled traces per panel that overlap, so the lines cannot be assigned to protons.",
+    "guard_conversion": "nmr/ - an observable, never in the guard.",
+    "n_data_rows": 22
   }
 }
