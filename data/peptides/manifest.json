@@ -2158,7 +2158,8 @@
     "flags_note": "reprint=: RN 29 (Table I, Fig. 1, Fig. 4b), RN 24 (Table I, Fig. 2a), RN 21 pH 5.3 <= 1 M (Fig. 4b); same_samples_as=: Table I rows of peptides with a scored titration; print_damaged: RN 77 pH 5.3, RN 24 pH 9.0; hofmeister above 3 M NaCl; tyr_titration on Tyr 8 points above pH 9.0; digitised_by_eye: 8 merged markers.",
     "why_it_matters": "The C-peptide's Phe8-His12+ interaction dissected by replacement (Phe8 -> Ala/Tyr, His12 -> Ala, His11/Ala12 interchange) and by NaCl screening: direct data for the aromatic-His+ increment (N258), His+ near the C-end (N207) and the C-peptide family deficit (N256).",
     "conditions_verified_against_source": true,
-    "n_data_rows": 183
+    "n_data_rows": 183,
+    "not_stored": "N560 (round 31, 2026-12-20): Fig. 7 (TFE) and Fig. 8 (guanidine) are digitised into unscorable/1990_shoemaker_biopolymers29_fig7_tfe and unscorable/1990_shoemaker_biopolymers29_fig8_gdn. Still not stored: Figs. 5-6 (Phe8 ring-proton shifts, unassignable lines), Tables II-III (differences of Table I) and Fig. 8's converged markers above 2 M."
   },
   "1991_padmanabhan_jmb219": {
     "citation": "Padmanabhan, S. & Baldwin, R.L. (1991). Straight-chain non-polar amino acids are good helix-formers in water. Journal of Molecular Biology 219, 135-137.",
@@ -12527,5 +12528,52 @@
     "not_stored": "Fig. 4B (the major lines of the phenylalanine-8 ring protons at the three temperatures): several unlabelled traces per panel that overlap, so the lines cannot be assigned to protons.",
     "guard_conversion": "nmr/ - an observable, never in the guard.",
     "n_data_rows": 22
+  },
+  "unscorable/1990_shoemaker_biopolymers29_fig7_tfe": {
+    "citation": "Shoemaker, K.R., Fairman, R., Schultz, D.A., Robertson, A.D., York, E.J., Stewart, J.M. & Baldwin, R.L. (1990). Side-chain interactions in the C-peptide helix: Phe 8 ⋯ His 12⁺. Biopolymers 29, 1-11.",
+    "source_pdf": "doc/1990_shoemaker_Side-chain-interactions-in-the-C-peptide-helix-Phe-8-His-12-plus.pdf",
+    "source_table": "Fig. 7 (p. 10), the TFE titration of RN 103 at 3 C in 0.1 M NaCl; all nine markers.",
+    "reason_unscorable": "TFE 0-20 mole % (cosolvent) AND no pH is stated for the panel.",
+    "transcription_method": "600 dpi render (pymupdf, p. 10, clip Rect(40,40,330,300)); markers by n560_digitise.markers() (erode 9, area over 1300 px, which separates the discs from the tick marks), error bars as the dark run through each marker's centre column.",
+    "validation": "y ticks 28 to 16 at rows 292-1698 (six intervals, 232-238 px each); x labels 2-22 mol % at columns 932-1968 (five intervals, 205-212 px each). The nine drawn error bars come out at +-0.70 to 0.76 x 10^3, against the paper's own '27,000 +- 700' for the plateau, which is an independent check on the y scale. The zero-TFE marker reads 17,850 against Table I's 16,400 for RN 103 at pH 5.3 - recorded, and NOT used to infer this panel's unstated pH.",
+    "caps": "Ac- and -NH2, as the parent set.",
+    "n_peptides": 1,
+    "temperature_C": 3.0,
+    "ionic_strength_M": 0.1,
+    "ionic_strength_derivation": "0.1 M NaCl alone. The standard buffer (1 mM each Na borate, Na citrate, Na phosphate) cannot be speciated without a pH, and this panel states none.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 9,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 7 legend: 'TFE titration of helix content for peptide RN 103 at 3 C, 0.1M NaCl. See appendix.' Methods: 'standard conditions were 20 uM peptide, 3 C, 0.1M NaCl, and 1 mM each of Na borate, Na citrate, and Na phosphate.'",
+    "conversion_quote": "Appendix: 'the value obtained by extrapolating back to 0% TFE (27,000 +- 700 deg cm2 dmol-1) represents a reasonable value for 100% helix ... this should be a reliable minimum value of -[theta]222 for 100% helix.'",
+    "conversion_note": "Stored as -[theta]222. The 100 % figure above is the paper's own frame and is not applied.",
+    "flags_note": "digitised; the mole-% TFE; the EMPTY pH and why; the NaCl-only ionic strength; the drawn error bar.",
+    "why_it_matters": "This is the titration that the whole Baldwin-laboratory helix scale is calibrated on: the appendix derives -[theta]222 = 27,000 +- 700 for 100 % helix by extrapolating this curve's plateau back to 0 % TFE, and the corpus has been scoring that laboratory's peptides against frames derived from it. Having the nine points and their error bars makes the frame checkable instead of quoted.",
+    "not_stored": "Nothing else of Fig. 7.",
+    "guard_conversion": "unscorable/ - not scored (cosolvent, and no pH).",
+    "n_data_rows": 9
+  },
+  "unscorable/1990_shoemaker_biopolymers29_fig8_gdn": {
+    "citation": "Shoemaker, K.R., Fairman, R., Schultz, D.A., Robertson, A.D., York, E.J., Stewart, J.M. & Baldwin, R.L. (1990). Side-chain interactions in the C-peptide helix: Phe 8 ⋯ His 12⁺. Biopolymers 29, 1-11.",
+    "source_pdf": "doc/1990_shoemaker_Side-chain-interactions-in-the-C-peptide-helix-Phe-8-His-12-plus.pdf",
+    "source_table": "Fig. 8 (p. 10), guanidine unfolding of RN 103 (pH 5.3) and RN 104 (pH 5.3 and 2.0) at 3 C in 0.1 M NaCl; the markers at 0, 1 and 2 M plus RN 103 at 3 M.",
+    "reason_unscorable": "Guanidine hydrochloride - a denaturant the model does not represent.",
+    "transcription_method": "600 dpi render (pymupdf, p. 10, clip Rect(300,30,612,290)); markers by n560_digitise.markers() (erode 7), axes from the printed labels.",
+    "validation": "y ticks 19 to -5 at rows 430-1750 (six intervals, 214-226 px); x labels 0-8 M at columns 741-1697 (four intervals, 235-243 px). The 0 M markers check against Table I at the same pH: 17,180 vs 16,400 (RN 103) and 8,280 vs 8,000 (RN 104).",
+    "caps": "Ac- and -NH2, as the parent set.",
+    "n_peptides": 2,
+    "temperature_C": 3.0,
+    "ionic_strength_derivation": "DERIVED per row: buffer_I(pH, phosphate=0.001, citrate=0.001, borate=0.001, nacl=0.1), the standard buffer of this paper, as for the parent set's rows. The guanidine itself is not counted.",
+    "n_printed_rows": 0,
+    "n_digitised_rows": 10,
+    "conditions_verified_against_source": true,
+    "conditions_quote": "Fig. 8 legend: 'Determination of the baseline curve (for 0% helix content) of -[theta]222 vs M GuHCl. GuHCl-induced unfolding curves are shown at 3 C, 0.1M NaCl, for three cases: strong helix formation (RN 103, pH 5.3), moderate (RN 104, pH 5.3), and weak (RN 104, pH 2.0) helix formation.'",
+    "conversion_quote": "Text: 'the curve of -[theta]222 vs M GuHCl is independent of M GuHCl for P-peptide, an 8-residue fragment of C-peptide, and the horizontal P-peptide curve yielded a value of -[theta]222 = -2,500 +- 500 deg cm2 dmol-1' - the paper's 0 % helix baseline.",
+    "conversion_note": "Stored as -[theta]222.",
+    "flags_note": "digitised; the denaturant concentration; the derived ionic strength; the figure/table scatter behind the 800 error.",
+    "why_it_matters": "The companion to Fig. 7: where that panel fixes this laboratory's 100 % helix value, this one fixes its 0 % baseline, and the corpus scores a great many Baldwin-laboratory peptides on frames descended from both. The three curves also show the baseline being approached from three different starting helicities.",
+    "not_stored": "The markers from 3 M upward (and RN 104's at 3 M): the three curves converge into the baseline there and their markers overlap, so nothing can be assigned - which is the figure's own point. Figs. 5 and 6 (Phe8 ring-proton shifts: several unlabelled lines per panel).",
+    "guard_conversion": "unscorable/ - not scored (denaturant).",
+    "n_data_rows": 10
   }
 }
